@@ -14,7 +14,9 @@ This research investigates the minimum degree of a real polynomial required to r
 
 For a real polynomial $p$, define
 
-$$N_p(y)=\#\{x\in\mathbb{R}:p(x)=y\}.$$
+$$
+N_p(y)=\left|\left\{x\in\mathbb{R}:p(x)=y\right\}\right|.
+$$
 
 Its solution spectrum is
 
