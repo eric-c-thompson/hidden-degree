@@ -1,0 +1,52 @@
+cff-version: "1.2.0"
+
+message: "If you use, reference, or build upon this research, please cite the original publication using the metadata below."
+
+title: "Hidden Degree in Real Polynomial Solution Spectra"
+
+authors:
+  - family-names: "Thompson"
+    given-names: "Eric C."
+
+abstract: >-
+  This research investigates the minimum degree of a real polynomial
+  required to realize a prescribed spectrum of distinct real solution
+  counts. Main results include quadratic extremal hidden degree growth,
+  an exact combinatorial representation through weighted walks,
+  single-cardinality complexity collapse, arithmetic progression
+  obstructions, and connections to extremal additive combinatorics.
+
+url: "https://doi.org/10.5281/zenodo.24839195"
+
+keywords:
+  - hidden degree
+  - polynomial solution spectra
+  - real polynomials
+  - algebraic complexity
+  - extremal combinatorics
+  - additive combinatorics
+  - arithmetic progressions
+  - progression-free sets
+  - structural complexity collapse
+  - real algebraic geometry
+  - Lean 4
+  - formal verification
+
+preferred-citation:
+  type: unpublished
+  title: "Hidden Degree in Real Polynomial Solution Spectra"
+  authors:
+    - family-names: "Thompson"
+      given-names: "Eric C."
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24839196"
+  url: "https://doi.org/10.5281/zenodo.24839196"
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.24839195"
+      description: "Concept DOI encompassing all published versions of the research."
+    - type: doi
+      value: "10.5281/zenodo.24839196"
+      description: "Version-specific DOI for the cited research paper."
