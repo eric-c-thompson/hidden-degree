@@ -12,17 +12,19 @@ How much algebraic complexity can be concealed within a finite set of integers?
 
 This research investigates the minimum degree of a real polynomial required to realize a prescribed spectrum of distinct real solution counts.
 
-For a real polynomial $p$, define
+For a nonconstant real polynomial p, define the number of distinct real solutions at level y:
 
-$$
-N_p(y)=\left|\left\{x\in\mathbb{R}:p(x)=y\right\}\right|.
-$$
+```math
+N_p(y)=\left|\lbrace x\in\mathbb{R}:p(x)=y\rbrace\right|
+```
 
 Its solution spectrum is
 
-$$S(p)=\{N_p(y):y\in\mathbb{R}\}.$$
+```math
+S(p)=\lbrace N_p(y):y\in\mathbb{R}\rbrace
+```
 
-Although every individual fiber contains at most $M$ real solutions, realizing a prescribed spectrum can require a polynomial whose degree grows quadratically in $M$.
+Although every individual fiber contains at most M real solutions, realizing a prescribed spectrum can require a polynomial whose degree grows quadratically in M.
 
 ## Main Results
 
