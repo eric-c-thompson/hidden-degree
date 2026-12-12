@@ -1,0 +1,18 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" imports "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\block-3.txt"
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows0","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows5","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows10","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows15","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows20","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows25","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows30","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows35","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":10,"module":"HiddenDegree.Cap23Rows40","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap23Tables"],"logical":6,"module":"HiddenDegree.Cap23Rows45","total":6}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ComputedRows","HiddenDegree.SuccessiveCaps","HiddenDegree.RowCertificate","HiddenDegree.CapTwentyTwo","HiddenDegree.Cap23Rows0","HiddenDegree.Cap23Rows5","HiddenDegree.Cap23Rows10","HiddenDegree.Cap23Rows15","HiddenDegree.Cap23Rows20","HiddenDegree.Cap23Rows25","HiddenDegree.Cap23Rows30","HiddenDegree.Cap23Rows35","HiddenDegree.Cap23Rows40","HiddenDegree.Cap23Rows45"],"logical":10,"module":"HiddenDegree.CapTwentyThree","total":10}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.CandidateSlice"],"logical":1,"module":"HiddenDegree.Cap24Data0","total":1}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.CandidateSlice"],"logical":1,"module":"HiddenDegree.Cap24Data17","total":1}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.CandidateSlice"],"logical":1,"module":"HiddenDegree.Cap24Data25","total":1}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.CandidateSlice"],"logical":1,"module":"HiddenDegree.Cap24Data33","total":1}
+
+exit code 0

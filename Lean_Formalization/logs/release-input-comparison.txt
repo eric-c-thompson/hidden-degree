@@ -1,0 +1,10 @@
+2026-12-12T03:55:02.563818+00:00
+Five original inputs matched the earlier SHA-256 record in logs/manuscript-inputs.sha256.
+count_five_collapse.pdf
+Hidden_degree_in_real_polynomial_solution_spectra.zip
+Hidden_Degree_in_Real_Polynomial_Solution_Spectra_Computational_Certificates.zip
+Hidden_Degree_in_Real_Polynomial_Solution_Spectra_count_five_figure.py
+Hidden_Degree_in_Real_Polynomial_Solution_Spectra_Thompson.pdf
+Pinned Mathlib commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Manuscript correspondence rows 69, distinct proof groups 71, named proofs 3102.
+exit code 0

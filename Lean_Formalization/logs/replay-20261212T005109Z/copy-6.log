@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" compare HiddenDegree.CutMultiplicity 12 HiddenDegree.EvenShadow 76
+REPLAY {"event":"copy","first":"HiddenDegree.CutMultiplicity","name":"HiddenDegree.Walk.independentWitnessCost.eq_1","second":"HiddenDegree.EvenShadow"}
+
+exit code 0

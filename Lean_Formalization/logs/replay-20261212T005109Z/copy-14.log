@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" compare HiddenDegree.ElementaryDegreeBounds 11 HiddenDegree.EvenLeafDegree 24
+REPLAY {"event":"copy","first":"HiddenDegree.ElementaryDegreeBounds","name":"HiddenDegree.WalkRealization.Represents.eq_1","second":"HiddenDegree.EvenLeafDegree"}
+
+exit code 0

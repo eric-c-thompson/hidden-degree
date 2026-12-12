@@ -1,0 +1,7 @@
+# Third-party mathematical proofs
+
+The simplex fixed-point proof and its combinatorial prerequisite come from Yuwei Lyu and Kai Li's Brouwer repository, copyright 2025 Math_XMUM. This project includes local adaptations of `Gametheory/Scarf.lean` and `Gametheory/Brouwer.lean` from commit `2f583a34e2de7d1463aa4b07f419156bfe2755f5`. [Upstream source at the pinned revision](https://github.com/math-xmum/Brouwer/tree/2f583a34e2de7d1463aa4b07f419156bfe2755f5) · [MIT license](licenses/MathXMUM-MIT.txt)
+
+The two adapted files live under `HiddenDegree/External`. The port narrows imports to the libraries used, adapts finite-set and metric lemmas, uses the strict-order interface of Lean 4.24, and removes abandoned commented-out proof drafts. The trichotomy argument is taken from upstream commit `c938f0f2b355adc9f07666c1c2c4002100406923`. The mathematical statements of Scarf's colorful-room theorem and the standard simplex fixed-point theorem are preserved. [Earlier upstream proof](https://github.com/math-xmum/Brouwer/blob/c938f0f2b355adc9f07666c1c2c4002100406923/Gametheory/Brouwer.lean)
+
+The project rebuilds the port from source. Its declarations are covered by the same per-theorem axiom audit and kernel replay as the polynomial and graph proofs. The fixed-point theorem concerns continuous self-maps of the standard simplex with finitely many coordinates indexed by a positive natural number. Its use in a critical-value construction and the remaining polynomial obligations are recorded separately. [Dependency audit](DEPENDENCY_AUDIT.md)

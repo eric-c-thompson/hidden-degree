@@ -1,0 +1,1720 @@
+$ C:\Users\ethom\AppData\Local\Programs\Python\Python313\python.exe -X utf8 -u "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\.work\run.py" C:\Users\ethom\AppData\Local\Programs\Python\Python313\python.exe -X utf8 -u scripts/windows_verify.py --replay-block-mib 360
+Project source scan passed.
+Compiler 26164 working-set limit 2372 MiB
+lean-version: exit 0
+lake-version: exit 0
+git-version: exit 0
+startup (26164) ended, peak working set 0.04 GiB, min available 3.65 GiB
+clean: exit 0
+Compiler 6876 working-set limit 1926 MiB
+Compiler 6876 working-set limit 2163 MiB
+HiddenDegree.PolynomialFibers (6876) ended, peak working set 1.01 GiB, min available 2.49 GiB
+Compiler 17416 working-set limit 1860 MiB
+Compiler 17416 working-set limit 2073 MiB
+HiddenDegree.PolynomialParity (17416) ended, peak working set 1.22 GiB, min available 2.21 GiB
+Compiler 11512 working-set limit 1990 MiB
+Compiler 11512 working-set limit 2212 MiB
+HiddenDegree.CriticalLevels (11512) ended, peak working set 1.24 GiB, min available 2.31 GiB
+Compiler 4936 working-set limit 2001 MiB
+Compiler 4936 working-set limit 2216 MiB
+HiddenDegree.PolynomialOrientation (4936) ended, peak working set 1.21 GiB, min available 2.32 GiB
+Compiler 22728 working-set limit 1971 MiB
+Compiler 22728 working-set limit 2127 MiB
+HiddenDegree.PolynomialTails (22728) ended, peak working set 1.32 GiB, min available 2.10 GiB
+Compiler 17252 working-set limit 2055 MiB
+Compiler 17252 working-set limit 2367 MiB
+HiddenDegree.PolynomialMidpoint (17252) ended, peak working set 1.38 GiB, min available 2.16 GiB
+Compiler 24552 working-set limit 2155 MiB
+HiddenDegree.Walk (24552) ended, peak working set 0.34 GiB, min available 3.16 GiB
+Compiler 1848 working-set limit 2138 MiB
+Compiler 1848 working-set limit 2353 MiB
+HiddenDegree.CriticalJumps (1848) ended, peak working set 1.38 GiB, min available 2.39 GiB
+Compiler 5572 working-set limit 2295 MiB
+Compiler 5572 working-set limit 2522 MiB
+HiddenDegree.PolynomialSweep (5572) ended, peak working set 1.35 GiB, min available 2.50 GiB
+Compiler 15136 working-set limit 2338 MiB
+Compiler 15136 working-set limit 2498 MiB
+HiddenDegree.FigureTwo (15136) ended, peak working set 0.95 GiB, min available 2.87 GiB
+Compiler 18428 working-set limit 2327 MiB
+HiddenDegree.WalkRealizability (18428) ended, peak working set 0.31 GiB, min available 3.49 GiB
+Compiler 13680 working-set limit 2318 MiB
+HiddenDegree.Parity (13680) ended, peak working set 0.33 GiB, min available 3.47 GiB
+Compiler 9916 working-set limit 2330 MiB
+HiddenDegree.CollapseFamily (9916) ended, peak working set 0.58 GiB, min available 3.22 GiB
+Compiler 2240 working-set limit 2305 MiB
+HiddenDegree.WalkLowerBound (2240) ended, peak working set 0.33 GiB, min available 3.45 GiB
+Compiler 27224 working-set limit 2276 MiB
+Compiler 27224 working-set limit 2433 MiB
+HiddenDegree.CollapseLower (27224) ended, peak working set 0.44 GiB, min available 3.31 GiB
+Compiler 2424 working-set limit 2275 MiB
+Compiler 2424 working-set limit 2416 MiB
+HiddenDegree.CollapseEuler (2424) ended, peak working set 0.62 GiB, min available 3.16 GiB
+Compiler 6064 working-set limit 2319 MiB
+HiddenDegree.CollapseComparison (6064) ended, peak working set 0.87 GiB, min available 2.80 GiB
+Compiler 25352 working-set limit 2112 MiB
+HiddenDegree.CompulsoryCrossings (25352) ended, peak working set 0.84 GiB, min available 2.83 GiB
+Compiler 26456 working-set limit 2118 MiB
+HiddenDegree.ExtremalWitnesses (26456) ended, peak working set 0.43 GiB, min available 3.10 GiB
+Compiler 4768 working-set limit 2113 MiB
+Compiler 4768 working-set limit 2303 MiB
+HiddenDegree.PolynomialBounds (4768) ended, peak working set 1.32 GiB, min available 2.37 GiB
+Compiler 25016 working-set limit 2234 MiB
+Compiler 25016 working-set limit 2462 MiB
+HiddenDegree.CriticalGapPolynomial (25016) ended, peak working set 1.26 GiB, min available 2.55 GiB
+Compiler 24228 working-set limit 2238 MiB
+Compiler 24228 working-set limit 2481 MiB
+HiddenDegree.SimplexRealization (24228) ended, peak working set 1.05 GiB, min available 2.77 GiB
+Compiler 11780 working-set limit 2261 MiB
+Compiler 11780 working-set limit 2502 MiB
+HiddenDegree.External.Scarf (11780) ended, peak working set 1.04 GiB, min available 2.77 GiB
+Compiler 20900 working-set limit 2208 MiB
+Compiler 20900 working-set limit 2497 MiB
+HiddenDegree.External.Brouwer (20900) ended, peak working set 1.17 GiB, min available 2.66 GiB
+Compiler 24168 working-set limit 2245 MiB
+Compiler 24168 working-set limit 2526 MiB
+HiddenDegree.GapRealization (24168) ended, peak working set 1.25 GiB, min available 2.60 GiB
+Compiler 1872 working-set limit 2269 MiB
+Compiler 1872 working-set limit 2521 MiB
+HiddenDegree.CriticalValueRealization (1872) ended, peak working set 1.28 GiB, min available 2.55 GiB
+Compiler 24232 working-set limit 2286 MiB
+Compiler 24232 working-set limit 2487 MiB
+HiddenDegree.PolynomialExamples (24232) ended, peak working set 1.01 GiB, min available 2.80 GiB
+Compiler 17860 working-set limit 2261 MiB
+HiddenDegree.CriticalMatching (17860) ended, peak working set 0.35 GiB, min available 3.40 GiB
+Compiler 27628 working-set limit 2231 MiB
+Compiler 27628 working-set limit 2430 MiB
+HiddenDegree.CutMultiplicity (27628) ended, peak working set 0.88 GiB, min available 2.89 GiB
+Compiler 20176 working-set limit 2214 MiB
+HiddenDegree.MidpointGraphs (20176) ended, peak working set 0.95 GiB, min available 2.81 GiB
+Compiler 11884 working-set limit 2189 MiB
+Compiler 11884 working-set limit 2403 MiB
+HiddenDegree.IncreasingPaths (11884) ended, peak working set 0.89 GiB, min available 2.85 GiB
+Compiler 19248 working-set limit 2129 MiB
+HiddenDegree.SpanningTrees (19248) ended, peak working set 1.01 GiB, min available 2.69 GiB
+Compiler 24840 working-set limit 2308 MiB
+Compiler 24840 working-set limit 2447 MiB
+HiddenDegree.UniformTreeBound (24840) ended, peak working set 1.27 GiB, min available 2.56 GiB
+Compiler 13724 working-set limit 2320 MiB
+Compiler 13724 working-set limit 2528 MiB
+HiddenDegree.ForcedCuts (13724) ended, peak working set 0.84 GiB, min available 3.01 GiB
+Compiler 11996 working-set limit 2275 MiB
+HiddenDegree.ReachableHeights (11996) ended, peak working set 0.86 GiB, min available 2.97 GiB
+Compiler 27560 working-set limit 2257 MiB
+Compiler 27560 working-set limit 2517 MiB
+HiddenDegree.EulerMultiset (27560) ended, peak working set 0.89 GiB, min available 2.95 GiB
+Compiler 17792 working-set limit 2241 MiB
+Compiler 17792 working-set limit 2479 MiB
+HiddenDegree.BranchProfile (17792) ended, peak working set 1.32 GiB, min available 2.49 GiB
+Compiler 11348 working-set limit 2255 MiB
+HiddenDegree.EventProfile (11348) ended, peak working set 0.89 GiB, min available 2.93 GiB
+Compiler 26892 working-set limit 2205 MiB
+HiddenDegree.OrderedRealization (26892) ended, peak working set 1.32 GiB, min available 2.32 GiB
+Compiler 24180 working-set limit 2075 MiB
+Compiler 24180 working-set limit 2280 MiB
+HiddenDegree.WalkRealization (24180) ended, peak working set 1.33 GiB, min available 2.29 GiB
+Compiler 26964 working-set limit 2068 MiB
+HiddenDegree.RoutingUpper (26964) ended, peak working set 1.39 GiB, min available 2.01 GiB
+Compiler 22784 working-set limit 1800 MiB
+Compiler 22784 working-set limit 2203 MiB
+HiddenDegree.FigureTwoSamples (22784) ended, peak working set 0.84 GiB, min available 2.64 GiB
+Compiler 22424 working-set limit 2155 MiB
+Compiler 22424 working-set limit 2378 MiB
+HiddenDegree.PolynomialConsequences (22424) ended, peak working set 1.37 GiB, min available 2.33 GiB
+Compiler 25820 working-set limit 2146 MiB
+Compiler 25820 working-set limit 2377 MiB
+HiddenDegree.ProgressionFreeStars (25820) ended, peak working set 1.40 GiB, min available 2.30 GiB
+Compiler 26460 working-set limit 2159 MiB
+Compiler 26460 working-set limit 2395 MiB
+HiddenDegree.RoutingExtrema (26460) ended, peak working set 1.37 GiB, min available 2.16 GiB
+Compiler 5468 working-set limit 2165 MiB
+Compiler 5468 working-set limit 2389 MiB
+HiddenDegree.Sensitivity (5468) ended, peak working set 1.38 GiB, min available 2.34 GiB
+Compiler 9368 working-set limit 2155 MiB
+Compiler 9368 working-set limit 2363 MiB
+HiddenDegree.EvenShadow (9368) ended, peak working set 1.42 GiB, min available 2.27 GiB
+Compiler 4168 working-set limit 2140 MiB
+Compiler 4168 working-set limit 2354 MiB
+HiddenDegree.NegativeDefect (4168) ended, peak working set 1.40 GiB, min available 2.23 GiB
+Compiler 2504 working-set limit 2147 MiB
+HiddenDegree.FiniteEnumeration (2504) ended, peak working set 0.36 GiB, min available 3.27 GiB
+Compiler 5444 working-set limit 2140 MiB
+HiddenDegree.MaskClosure (5444) ended, peak working set 0.33 GiB, min available 3.29 GiB
+Compiler 7024 working-set limit 2148 MiB
+HiddenDegree.FigureTwoMinimum (7024) ended, peak working set 0.44 GiB, min available 3.18 GiB
+Compiler 7268 working-set limit 2126 MiB
+Compiler 7268 working-set limit 2307 MiB
+HiddenDegree.TentWeights (7268) ended, peak working set 1.38 GiB, min available 2.28 GiB
+Compiler 6700 working-set limit 2111 MiB
+Compiler 6700 working-set limit 2343 MiB
+HiddenDegree.InaccessibleCharging (6700) ended, peak working set 1.40 GiB, min available 2.28 GiB
+Compiler 20876 working-set limit 2102 MiB
+HiddenDegree.Dilation (20876) ended, peak working set 1.33 GiB, min available 2.29 GiB
+Compiler 23064 working-set limit 2141 MiB
+Compiler 23064 working-set limit 2385 MiB
+HiddenDegree.TwoPoleDegree (23064) ended, peak working set 1.49 GiB, min available 2.25 GiB
+Compiler 23288 working-set limit 2134 MiB
+Compiler 23288 working-set limit 2386 MiB
+HiddenDegree.ReachableCoefficient (23288) ended, peak working set 1.38 GiB, min available 2.33 GiB
+Compiler 22692 working-set limit 2007 MiB
+Compiler 22692 working-set limit 2353 MiB
+HiddenDegree.GlobalWitness (22692) ended, peak working set 1.42 GiB, min available 2.29 GiB
+Compiler 7036 working-set limit 2124 MiB
+HiddenDegree.ExtremalCoefficients (7036) ended, peak working set 1.37 GiB, min available 2.13 GiB
+Compiler 8712 working-set limit 1947 MiB
+Compiler 8712 working-set limit 2109 MiB
+HiddenDegree.TentEquality (8712) ended, peak working set 1.44 GiB, min available 2.02 GiB
+Compiler 6840 working-set limit 1872 MiB
+Compiler 6840 working-set limit 2115 MiB
+HiddenDegree.StabilityLoss (6840) ended, peak working set 1.38 GiB, min available 2.10 GiB
+Compiler 17536 working-set limit 1913 MiB
+Compiler 17536 working-set limit 2142 MiB
+HiddenDegree.ReachableStability (17536) ended, peak working set 1.41 GiB, min available 1.95 GiB
+Compiler 5596 working-set limit 1971 MiB
+Compiler 5596 working-set limit 2215 MiB
+HiddenDegree.FiniteEnvelope (5596) ended, peak working set 1.36 GiB, min available 2.19 GiB
+Compiler 11504 working-set limit 2084 MiB
+Compiler 11504 working-set limit 2300 MiB
+HiddenDegree.DilationCoefficient (11504) ended, peak working set 1.34 GiB, min available 2.28 GiB
+Compiler 25544 working-set limit 2048 MiB
+Compiler 25544 working-set limit 2259 MiB
+HiddenDegree.FigureTwoTree (25544) ended, peak working set 1.40 GiB, min available 2.25 GiB
+Compiler 2628 working-set limit 2088 MiB
+Compiler 2628 working-set limit 2305 MiB
+HiddenDegree.PositiveDefect (2628) ended, peak working set 1.37 GiB, min available 2.21 GiB
+Compiler 13456 working-set limit 2186 MiB
+Compiler 13456 working-set limit 2352 MiB
+HiddenDegree.ParityExtrema (13456) ended, peak working set 1.37 GiB, min available 2.32 GiB
+Compiler 11724 working-set limit 2145 MiB
+Compiler 11724 working-set limit 2363 MiB
+HiddenDegree.TernaryStars (11724) ended, peak working set 1.41 GiB, min available 2.29 GiB
+Compiler 22168 working-set limit 2144 MiB
+Compiler 22168 working-set limit 2415 MiB
+HiddenDegree.GridEncoding (22168) ended, peak working set 0.92 GiB, min available 2.81 GiB
+Compiler 9288 working-set limit 2169 MiB
+HiddenDegree.GridPath (9288) ended, peak working set 0.90 GiB, min available 2.83 GiB
+Compiler 14504 working-set limit 2167 MiB
+Compiler 14504 working-set limit 2398 MiB
+HiddenDegree.GridBands (14504) ended, peak working set 0.97 GiB, min available 2.76 GiB
+Compiler 5428 working-set limit 2159 MiB
+Compiler 5428 working-set limit 2406 MiB
+HiddenDegree.LadderHeights (5428) ended, peak working set 0.99 GiB, min available 2.72 GiB
+Compiler 12964 working-set limit 2078 MiB
+HiddenDegree.LadderEdges (12964) ended, peak working set 0.99 GiB, min available 2.68 GiB
+Compiler 27612 working-set limit 2185 MiB
+Compiler 27612 working-set limit 2432 MiB
+HiddenDegree.LadderEntry (27612) ended, peak working set 1.36 GiB, min available 2.48 GiB
+Compiler 21172 working-set limit 2273 MiB
+Compiler 21172 working-set limit 2537 MiB
+HiddenDegree.EntryExample (21172) ended, peak working set 1.40 GiB, min available 2.43 GiB
+Compiler 11568 working-set limit 2273 MiB
+Compiler 11568 working-set limit 2487 MiB
+HiddenDegree.EntryRates (11568) ended, peak working set 1.34 GiB, min available 2.49 GiB
+Compiler 17844 working-set limit 2218 MiB
+Compiler 17844 working-set limit 2426 MiB
+HiddenDegree.EntryTranslation (17844) ended, peak working set 1.32 GiB, min available 2.44 GiB
+Compiler 24268 working-set limit 2012 MiB
+HiddenDegree.GridCap (24268) ended, peak working set 0.88 GiB, min available 2.74 GiB
+Compiler 10964 working-set limit 2025 MiB
+Compiler 10964 working-set limit 2253 MiB
+HiddenDegree.LadderTravel (10964) ended, peak working set 1.41 GiB, min available 2.15 GiB
+Compiler 26000 working-set limit 2003 MiB
+Compiler 26000 working-set limit 2223 MiB
+HiddenDegree.LadderTour (26000) ended, peak working set 1.39 GiB, min available 2.19 GiB
+Compiler 26836 working-set limit 2025 MiB
+Compiler 26836 working-set limit 2257 MiB
+HiddenDegree.LadderDistance (26836) ended, peak working set 1.35 GiB, min available 2.26 GiB
+Compiler 11032 working-set limit 2028 MiB
+Compiler 11032 working-set limit 2310 MiB
+HiddenDegree.GridSaturation (11032) ended, peak working set 1.37 GiB, min available 2.16 GiB
+Compiler 5532 working-set limit 2090 MiB
+Compiler 5532 working-set limit 2331 MiB
+HiddenDegree.GridExtremum (5532) ended, peak working set 1.38 GiB, min available 2.33 GiB
+Compiler 14100 working-set limit 2138 MiB
+Compiler 14100 working-set limit 2426 MiB
+HiddenDegree.GridSizeEstimates (14100) ended, peak working set 1.36 GiB, min available 2.38 GiB
+Compiler 22220 working-set limit 2171 MiB
+Compiler 22220 working-set limit 2394 MiB
+HiddenDegree.RootedPaths (22220) ended, peak working set 1.36 GiB, min available 2.37 GiB
+Compiler 13776 working-set limit 2175 MiB
+Compiler 13776 working-set limit 2398 MiB
+HiddenDegree.RootedTransfer (13776) ended, peak working set 1.34 GiB, min available 2.39 GiB
+Compiler 11144 working-set limit 2160 MiB
+Compiler 11144 working-set limit 2384 MiB
+HiddenDegree.ContinuousBranches (11144) ended, peak working set 1.31 GiB, min available 2.41 GiB
+Compiler 19884 working-set limit 2126 MiB
+Compiler 19884 working-set limit 2370 MiB
+HiddenDegree.ContinuousTurns (19884) ended, peak working set 1.27 GiB, min available 2.43 GiB
+Compiler 2040 working-set limit 2144 MiB
+Compiler 2040 working-set limit 2402 MiB
+HiddenDegree.MatchingContinuousProfiles (2040) ended, peak working set 1.27 GiB, min available 2.46 GiB
+Compiler 21764 working-set limit 2171 MiB
+Compiler 21764 working-set limit 2393 MiB
+HiddenDegree.ContinuousAlternation (21764) ended, peak working set 1.26 GiB, min available 2.46 GiB
+Compiler 9908 working-set limit 2152 MiB
+Compiler 9908 working-set limit 2366 MiB
+HiddenDegree.ContinuousPolarity (9908) ended, peak working set 1.27 GiB, min available 2.44 GiB
+Compiler 4312 working-set limit 2126 MiB
+Compiler 4312 working-set limit 2355 MiB
+HiddenDegree.ContinuousMatching (4312) ended, peak working set 1.28 GiB, min available 2.42 GiB
+Compiler 4476 working-set limit 2124 MiB
+Compiler 4476 working-set limit 2371 MiB
+HiddenDegree.ContinuousRealization (4476) ended, peak working set 1.27 GiB, min available 2.43 GiB
+Compiler 2040 working-set limit 2199 MiB
+Compiler 2040 working-set limit 2406 MiB
+HiddenDegree.TurningPointMinimum (2040) ended, peak working set 1.31 GiB, min available 2.39 GiB
+Compiler 9716 working-set limit 2238 MiB
+Compiler 9716 working-set limit 2455 MiB
+HiddenDegree.FigureOne (9716) ended, peak working set 0.99 GiB, min available 2.78 GiB
+Compiler 26704 working-set limit 2174 MiB
+Compiler 26704 working-set limit 2428 MiB
+HiddenDegree.CappedTerminal (26704) ended, peak working set 1.33 GiB, min available 2.42 GiB
+Compiler 22736 working-set limit 2001 MiB
+HiddenDegree.ReebFibers (22736) ended, peak working set 1.21 GiB, min available 2.38 GiB
+Compiler 18640 working-set limit 2030 MiB
+Compiler 18640 working-set limit 2237 MiB
+HiddenDegree.UpwardEnumeration (18640) ended, peak working set 1.32 GiB, min available 2.22 GiB
+Compiler 20140 working-set limit 2011 MiB
+Compiler 20140 working-set limit 2304 MiB
+HiddenDegree.TerminalBudgets (20140) ended, peak working set 1.31 GiB, min available 2.34 GiB
+Compiler 23748 working-set limit 2104 MiB
+HiddenDegree.BitFamilies (23748) ended, peak working set 0.75 GiB, min available 2.94 GiB
+Compiler 22812 working-set limit 2099 MiB
+Compiler 22812 working-set limit 2360 MiB
+HiddenDegree.PackedTransitions (22812) ended, peak working set 1.32 GiB, min available 2.37 GiB
+Compiler 6664 working-set limit 2058 MiB
+Compiler 6664 working-set limit 2326 MiB
+HiddenDegree.FiniteUpperCertificate (6664) ended, peak working set 1.31 GiB, min available 2.24 GiB
+Compiler 23888 working-set limit 2026 MiB
+Compiler 23888 working-set limit 2202 MiB
+HiddenDegree.FiniteLowerCertificate (23888) ended, peak working set 1.32 GiB, min available 2.29 GiB
+Compiler 23976 working-set limit 2158 MiB
+Compiler 23976 working-set limit 2321 MiB
+HiddenDegree.TerminalProjection (23976) ended, peak working set 1.33 GiB, min available 2.37 GiB
+Compiler 19804 working-set limit 2134 MiB
+Compiler 19804 working-set limit 2348 MiB
+HiddenDegree.ProjectedRecurrence (19804) ended, peak working set 1.33 GiB, min available 2.35 GiB
+Compiler 20012 working-set limit 2117 MiB
+Compiler 20012 working-set limit 2343 MiB
+HiddenDegree.ProjectedCertificate (20012) ended, peak working set 1.31 GiB, min available 2.33 GiB
+Compiler 6220 working-set limit 2130 MiB
+Compiler 6220 working-set limit 2365 MiB
+HiddenDegree.SmallCaps (6220) ended, peak working set 1.35 GiB, min available 2.36 GiB
+Compiler 3348 working-set limit 2106 MiB
+Compiler 3348 working-set limit 2323 MiB
+HiddenDegree.CapsNineToTwelve (3348) ended, peak working set 1.56 GiB, min available 2.09 GiB
+Compiler 15172 working-set limit 2077 MiB
+Compiler 15172 working-set limit 2309 MiB
+HiddenDegree.CapsThirteenToSixteen (15172) ended, peak working set 1.77 GiB, min available 1.89 GiB
+Compiler 13576 working-set limit 2239 MiB
+Compiler 13576 working-set limit 2422 MiB
+HiddenDegree.LadderPhases (13576) ended, peak working set 1.36 GiB, min available 2.39 GiB
+Compiler 26356 working-set limit 2191 MiB
+HiddenDegree.FiniteWitnessGraphs (26356) ended, peak working set 0.35 GiB, min available 3.24 GiB
+Compiler 20140 working-set limit 2069 MiB
+HiddenDegree.FiniteWitnessTravel (20140) ended, peak working set 0.88 GiB, min available 2.81 GiB
+Compiler 27308 working-set limit 2118 MiB
+Compiler 27308 working-set limit 2300 MiB
+HiddenDegree.FiniteWitnessTrees (27308) ended, peak working set 1.00 GiB, min available 2.60 GiB
+Compiler 22380 working-set limit 1994 MiB
+Compiler 22380 working-set limit 2213 MiB
+HiddenDegree.FiniteWitnessBridges (22380) ended, peak working set 1.03 GiB, min available 2.51 GiB
+Compiler 23712 working-set limit 2016 MiB
+Compiler 23712 working-set limit 2181 MiB
+Compiler 23712 working-set limit 2348 MiB
+Compiler 23712 working-set limit 2070 MiB
+Compiler 23712 working-set limit 1830 MiB
+Compiler 23712 working-set limit 1435 MiB
+Compiler 23712 working-set limit 950 MiB
+Compiler 23712 working-set limit 1278 MiB
+HiddenDegree.CapsSeventeenToEighteen (23712) ended, peak working set 1.81 GiB, min available 0.94 GiB
+Compiler 27392 working-set limit 1349 MiB
+Compiler 27392 working-set limit 1656 MiB
+HiddenDegree.ProjectedCaps (27392) ended, peak working set 1.33 GiB, min available 1.83 GiB
+Compiler 14612 working-set limit 1798 MiB
+HiddenDegree.ParentEdgeBudget (14612) ended, peak working set 0.97 GiB, min available 2.21 GiB
+Compiler 22924 working-set limit 1661 MiB
+Compiler 22924 working-set limit 1800 MiB
+HiddenDegree.DoubledTraversal (22924) ended, peak working set 0.81 GiB, min available 2.33 GiB
+Compiler 17928 working-set limit 1546 MiB
+HiddenDegree.OpenCoverTravel (17928) ended, peak working set 0.91 GiB, min available 2.21 GiB
+Compiler 7248 working-set limit 1469 MiB
+HiddenDegree.DoubledCovering (7248) ended, peak working set 1.33 GiB, min available 1.64 GiB
+Compiler 19132 working-set limit 1398 MiB
+Compiler 19132 working-set limit 1627 MiB
+HiddenDegree.DoubledTreeBill (19132) ended, peak working set 1.09 GiB, min available 1.91 GiB
+Compiler 19260 working-set limit 1424 MiB
+Compiler 19260 working-set limit 1660 MiB
+HiddenDegree.TreeWitnessBill (19260) ended, peak working set 1.37 GiB, min available 1.26 GiB
+Compiler 9396 working-set limit 1236 MiB
+Compiler 9396 working-set limit 1679 MiB
+HiddenDegree.Pairing (9396) ended, peak working set 0.85 GiB, min available 2.22 GiB
+Compiler 20600 working-set limit 1501 MiB
+Compiler 20600 working-set limit 1795 MiB
+HiddenDegree.LeafColumns (20600) ended, peak working set 1.43 GiB, min available 1.72 GiB
+Compiler 8316 working-set limit 1579 MiB
+Compiler 8316 working-set limit 1977 MiB
+HiddenDegree.LeafExcursions (8316) ended, peak working set 1.42 GiB, min available 1.98 GiB
+Compiler 24024 working-set limit 1788 MiB
+Compiler 24024 working-set limit 2072 MiB
+HiddenDegree.OddLeafDegree (24024) ended, peak working set 1.36 GiB, min available 2.13 GiB
+Compiler 17672 working-set limit 1898 MiB
+Compiler 17672 working-set limit 2107 MiB
+HiddenDegree.OnePoleCoefficient (17672) ended, peak working set 1.37 GiB, min available 2.13 GiB
+Compiler 9048 working-set limit 1799 MiB
+Compiler 9048 working-set limit 2130 MiB
+HiddenDegree.ElementaryDegreeBounds (9048) ended, peak working set 1.38 GiB, min available 2.11 GiB
+Compiler 14300 working-set limit 1500 MiB
+HiddenDegree.TargetPotential (14300) ended, peak working set 0.31 GiB, min available 2.48 GiB
+Compiler 4224 working-set limit 1307 MiB
+HiddenDegree.EvenTarget62Walk (4224) ended, peak working set 0.36 GiB, min available 2.25 GiB
+Compiler 11708 working-set limit 950 MiB
+Compiler 11708 working-set limit 1130 MiB
+Compiler 11708 working-set limit 1457 MiB
+HiddenDegree.EvenTarget62 (11708) ended, peak working set 1.23 GiB, min available 1.49 GiB
+Compiler 11592 working-set limit 1328 MiB
+Compiler 11592 working-set limit 1587 MiB
+HiddenDegree.LadderCertificateBounds (11592) ended, peak working set 1.41 GiB, min available 1.59 GiB
+Compiler 13364 working-set limit 1568 MiB
+Compiler 13364 working-set limit 1835 MiB
+HiddenDegree.LadderSixRows (13364) ended, peak working set 1.79 GiB, min available 1.30 GiB
+Compiler 11232 working-set limit 1599 MiB
+Compiler 11232 working-set limit 1879 MiB
+HiddenDegree.SmallLadderDegrees (11232) ended, peak working set 1.34 GiB, min available 1.89 GiB
+Compiler 5636 working-set limit 1654 MiB
+Compiler 5636 working-set limit 2000 MiB
+HiddenDegree.LadderExactDegrees (5636) ended, peak working set 1.73 GiB, min available 1.65 GiB
+Compiler 18924 working-set limit 1795 MiB
+Compiler 18924 working-set limit 2077 MiB
+HiddenDegree.RowCertificate (18924) ended, peak working set 1.30 GiB, min available 2.22 GiB
+Compiler 18772 working-set limit 1876 MiB
+Compiler 18772 working-set limit 2223 MiB
+HiddenDegree.RowBlocks (18772) ended, peak working set 1.30 GiB, min available 2.23 GiB
+Compiler 9612 working-set limit 2034 MiB
+Compiler 9612 working-set limit 2248 MiB
+HiddenDegree.CachedTransitions (9612) ended, peak working set 1.32 GiB, min available 2.26 GiB
+Compiler 10716 working-set limit 2090 MiB
+HiddenDegree.CertificateLiteral (10716) ended, peak working set 0.58 GiB, min available 3.05 GiB
+Compiler 23504 working-set limit 2031 MiB
+Compiler 23504 working-set limit 2163 MiB
+HiddenDegree.ComputedRows (23504) ended, peak working set 1.31 GiB, min available 2.13 GiB
+Compiler 18404 working-set limit 1993 MiB
+Compiler 18404 working-set limit 2208 MiB
+HiddenDegree.Cap21Tables (18404) ended, peak working set 1.42 GiB, min available 2.15 GiB
+Compiler 2076 working-set limit 1816 MiB
+Compiler 2076 working-set limit 2015 MiB
+HiddenDegree.Cap21Rows0 (2076) ended, peak working set 1.32 GiB, min available 2.04 GiB
+Compiler 6244 working-set limit 1604 MiB
+Compiler 6244 working-set limit 2022 MiB
+HiddenDegree.Cap21Rows12 (6244) ended, peak working set 1.40 GiB, min available 1.98 GiB
+Compiler 18748 working-set limit 1791 MiB
+Compiler 18748 working-set limit 2101 MiB
+HiddenDegree.Cap21Rows18 (18748) ended, peak working set 1.41 GiB, min available 2.04 GiB
+Compiler 9944 working-set limit 1853 MiB
+Compiler 9944 working-set limit 2321 MiB
+HiddenDegree.Cap21Rows24 (9944) ended, peak working set 1.41 GiB, min available 2.24 GiB
+Compiler 19588 working-set limit 2084 MiB
+Compiler 19588 working-set limit 2320 MiB
+HiddenDegree.Cap21Rows30 (19588) ended, peak working set 1.41 GiB, min available 2.20 GiB
+Compiler 17720 working-set limit 2115 MiB
+Compiler 17720 working-set limit 2344 MiB
+HiddenDegree.Cap21Rows36 (17720) ended, peak working set 1.40 GiB, min available 2.28 GiB
+Compiler 23204 working-set limit 2107 MiB
+Compiler 23204 working-set limit 2255 MiB
+HiddenDegree.Cap21Rows6 (23204) ended, peak working set 1.38 GiB, min available 2.25 GiB
+Compiler 6420 working-set limit 2019 MiB
+Compiler 6420 working-set limit 2253 MiB
+Compiler 6420 working-set limit 2116 MiB
+Compiler 6420 working-set limit 2255 MiB
+Compiler 6420 working-set limit 2051 MiB
+Compiler 6420 working-set limit 1640 MiB
+Compiler 6420 working-set limit 1511 MiB
+Compiler 6420 working-set limit 1326 MiB
+Compiler 6420 working-set limit 1725 MiB
+Compiler 6420 working-set limit 1933 MiB
+HiddenDegree.CapNineteenCompact (6420) ended, peak working set 2.20 GiB, min available 1.22 GiB
+Compiler 3988 working-set limit 1921 MiB
+Compiler 3988 working-set limit 1792 MiB
+Compiler 3988 working-set limit 1641 MiB
+HiddenDegree.SpectrumCounts (3988) ended, peak working set 1.32 GiB, min available 1.33 GiB
+Compiler 3836 working-set limit 1166 MiB
+Compiler 3836 working-set limit 1429 MiB
+HiddenDegree.SuccessiveCaps (3836) ended, peak working set 1.31 GiB, min available 1.37 GiB
+Compiler 18700 working-set limit 1236 MiB
+Compiler 18700 working-set limit 1401 MiB
+Compiler 18700 working-set limit 1047 MiB
+Compiler 18700 working-set limit 912 MiB
+Compiler 18700 working-set limit 1195 MiB
+Compiler 18700 working-set limit 918 MiB
+Compiler 18700 working-set limit 1190 MiB
+Compiler 18700 working-set limit 1419 MiB
+Compiler 18700 working-set limit 1095 MiB
+Compiler 18700 working-set limit 1474 MiB
+Compiler 18700 working-set limit 1680 MiB
+Compiler 18700 working-set limit 1836 MiB
+Compiler 18700 working-set limit 1670 MiB
+Compiler 18700 working-set limit 1495 MiB
+Compiler 18700 working-set limit 1686 MiB
+Compiler 18700 working-set limit 1435 MiB
+Compiler 18700 working-set limit 1279 MiB
+Compiler 18700 working-set limit 1494 MiB
+Compiler 18700 working-set limit 1301 MiB
+Compiler 18700 working-set limit 966 MiB
+Compiler 18700 working-set limit 1094 MiB
+Compiler 18700 working-set limit 869 MiB
+HiddenDegree.CapTwenty (18700) ended, peak working set 1.37 GiB, min available 1.03 GiB
+Compiler 20896 working-set limit 1256 MiB
+Compiler 20896 working-set limit 1423 MiB
+HiddenDegree.CapTwentyOne (20896) ended, peak working set 1.35 GiB, min available 1.47 GiB
+Compiler 25020 working-set limit 1233 MiB
+Compiler 25020 working-set limit 1451 MiB
+HiddenDegree.CompulsoryEntryTravel (25020) ended, peak working set 1.33 GiB, min available 1.43 GiB
+Compiler 1104 working-set limit 1214 MiB
+Compiler 1104 working-set limit 1414 MiB
+HiddenDegree.CutEnvelopePruning (1104) ended, peak working set 1.33 GiB, min available 1.44 GiB
+Compiler 3596 working-set limit 1210 MiB
+Compiler 3596 working-set limit 1390 MiB
+HiddenDegree.CutWitnessCertificate (3596) ended, peak working set 1.32 GiB, min available 1.43 GiB
+Compiler 9796 working-set limit 1191 MiB
+Compiler 9796 working-set limit 1418 MiB
+HiddenDegree.CutTableWitnesses (9796) ended, peak working set 1.38 GiB, min available 1.31 GiB
+Compiler 820 working-set limit 1315 MiB
+Compiler 820 working-set limit 1528 MiB
+HiddenDegree.FiniteCutUpper (820) ended, peak working set 1.29 GiB, min available 1.58 GiB
+Compiler 14784 working-set limit 1294 MiB
+Compiler 14784 working-set limit 1509 MiB
+Compiler 14784 working-set limit 1321 MiB
+HiddenDegree.FiniteCutSmall (14784) ended, peak working set 1.47 GiB, min available 1.12 GiB
+Compiler 11504 working-set limit 1354 MiB
+Compiler 11504 working-set limit 1120 MiB
+Compiler 11504 working-set limit 1262 MiB
+Compiler 11504 working-set limit 1447 MiB
+Compiler 11504 working-set limit 1179 MiB
+Compiler 11504 working-set limit 1330 MiB
+Compiler 11504 working-set limit 1497 MiB
+HiddenDegree.FourEntryFamily (11504) ended, peak working set 1.46 GiB, min available 1.31 GiB
+Compiler 22640 working-set limit 1246 MiB
+Compiler 22640 working-set limit 1116 MiB
+Compiler 22640 working-set limit 1260 MiB
+Compiler 22640 working-set limit 1390 MiB
+HiddenDegree.FourEntryDegrees (22640) ended, peak working set 1.35 GiB, min available 1.43 GiB
+Compiler 23968 working-set limit 1246 MiB
+Compiler 23968 working-set limit 1410 MiB
+HiddenDegree.TreeBridgeTravel (23968) ended, peak working set 0.96 GiB, min available 1.79 GiB
+Compiler 23504 working-set limit 1239 MiB
+HiddenDegree.SubtreeTraversal (23504) ended, peak working set 0.96 GiB, min available 1.80 GiB
+Compiler 21320 working-set limit 1145 MiB
+Compiler 21320 working-set limit 1282 MiB
+HiddenDegree.WalkToGraphTrace (21320) ended, peak working set 1.25 GiB, min available 1.20 GiB
+Compiler 4628 working-set limit 1125 MiB
+Compiler 4628 working-set limit 1384 MiB
+HiddenDegree.SubtreeMinimum (4628) ended, peak working set 1.35 GiB, min available 1.36 GiB
+Compiler 8868 working-set limit 1280 MiB
+Compiler 8868 working-set limit 1515 MiB
+HiddenDegree.FourEntryTree (8868) ended, peak working set 1.39 GiB, min available 1.48 GiB
+Compiler 17984 working-set limit 1279 MiB
+Compiler 17984 working-set limit 1470 MiB
+HiddenDegree.InterlacedSums (17984) ended, peak working set 0.93 GiB, min available 1.91 GiB
+Compiler 23460 working-set limit 1286 MiB
+Compiler 23460 working-set limit 1482 MiB
+HiddenDegree.InterlacedVertices (23460) ended, peak working set 0.98 GiB, min available 1.85 GiB
+Compiler 10444 working-set limit 1196 MiB
+Compiler 10444 working-set limit 1368 MiB
+HiddenDegree.PathCoverTravel (10444) ended, peak working set 1.34 GiB, min available 1.43 GiB
+Compiler 15108 working-set limit 1205 MiB
+HiddenDegree.PathCoverDegrees (15108) ended, peak working set 1.18 GiB, min available 1.43 GiB
+Compiler 23956 working-set limit 1191 MiB
+Compiler 23956 working-set limit 1394 MiB
+HiddenDegree.InterlacedPath (23956) ended, peak working set 1.34 GiB, min available 1.48 GiB
+Compiler 21972 working-set limit 1231 MiB
+Compiler 21972 working-set limit 1433 MiB
+HiddenDegree.InterlacedDegrees (21972) ended, peak working set 1.34 GiB, min available 1.45 GiB
+Compiler 23472 working-set limit 1184 MiB
+Compiler 23472 working-set limit 1416 MiB
+HiddenDegree.InterlacedEstimates (23472) ended, peak working set 1.35 GiB, min available 1.43 GiB
+Compiler 5756 working-set limit 1200 MiB
+Compiler 5756 working-set limit 1454 MiB
+HiddenDegree.InterlacedLimits (5756) ended, peak working set 1.33 GiB, min available 1.45 GiB
+Compiler 21072 working-set limit 1231 MiB
+Compiler 21072 working-set limit 1426 MiB
+HiddenDegree.InterlacedFamily (21072) ended, peak working set 1.36 GiB, min available 1.42 GiB
+Compiler 20420 working-set limit 1204 MiB
+Compiler 20420 working-set limit 1377 MiB
+HiddenDegree.ProgressionFreeEntryTree (20420) ended, peak working set 1.31 GiB, min available 1.41 GiB
+Compiler 22832 working-set limit 1183 MiB
+Compiler 22832 working-set limit 1398 MiB
+HiddenDegree.RootedPrefixCensus (22832) ended, peak working set 1.32 GiB, min available 1.42 GiB
+Compiler 12544 working-set limit 1163 MiB
+Compiler 12544 working-set limit 1357 MiB
+HiddenDegree.RootedPrefixStep (12544) ended, peak working set 1.27 GiB, min available 1.45 GiB
+Compiler 23064 working-set limit 1146 MiB
+Compiler 23064 working-set limit 1369 MiB
+HiddenDegree.RootedPrefix0 (23064) ended, peak working set 1.27 GiB, min available 1.40 GiB
+Compiler 4972 working-set limit 942 MiB
+Compiler 4972 working-set limit 1142 MiB
+HiddenDegree.RootedPrefix1 (4972) ended, peak working set 1.10 GiB, min available 1.38 GiB
+Compiler 24104 working-set limit 999 MiB
+Compiler 24104 working-set limit 1183 MiB
+HiddenDegree.RootedPrefix2 (24104) ended, peak working set 1.15 GiB, min available 1.37 GiB
+Compiler 6420 working-set limit 1054 MiB
+Compiler 6420 working-set limit 1296 MiB
+Compiler 6420 working-set limit 921 MiB
+HiddenDegree.RootedPrefix3 (6420) ended, peak working set 1.27 GiB, min available 0.96 GiB
+Compiler 27300 working-set limit 1182 MiB
+Compiler 27300 working-set limit 1342 MiB
+HiddenDegree.RootedPrefix4 (27300) ended, peak working set 1.31 GiB, min available 1.26 GiB
+Compiler 2892 working-set limit 1139 MiB
+Compiler 2892 working-set limit 1371 MiB
+HiddenDegree.RootedPrefix5 (2892) ended, peak working set 1.31 GiB, min available 1.42 GiB
+Compiler 27408 working-set limit 1123 MiB
+Compiler 27408 working-set limit 1307 MiB
+HiddenDegree.RootedPrefix6 (27408) ended, peak working set 1.28 GiB, min available 1.38 GiB
+Compiler 15296 working-set limit 1208 MiB
+Compiler 15296 working-set limit 1442 MiB
+HiddenDegree.RootedPrefix7 (15296) ended, peak working set 1.29 GiB, min available 1.50 GiB
+Compiler 3776 working-set limit 1185 MiB
+Compiler 3776 working-set limit 1380 MiB
+HiddenDegree.PackedPopcount (3776) ended, peak working set 1.29 GiB, min available 1.44 GiB
+Compiler 10476 working-set limit 1162 MiB
+Compiler 10476 working-set limit 1353 MiB
+HiddenDegree.EventSides (10476) ended, peak working set 1.32 GiB, min available 1.39 GiB
+Compiler 7040 working-set limit 1153 MiB
+Compiler 7040 working-set limit 1340 MiB
+HiddenDegree.EventTrace (7040) ended, peak working set 1.27 GiB, min available 1.30 GiB
+Compiler 15684 working-set limit 1061 MiB
+Compiler 15684 working-set limit 1205 MiB
+HiddenDegree.NonturningPersistence (15684) ended, peak working set 1.17 GiB, min available 1.48 GiB
+Compiler 26660 working-set limit 1098 MiB
+Compiler 26660 working-set limit 1285 MiB
+Compiler 26660 working-set limit 1427 MiB
+HiddenDegree.LocalFiberTriple (26660) ended, peak working set 1.30 GiB, min available 1.47 GiB
+Compiler 1028 working-set limit 1068 MiB
+Compiler 1028 working-set limit 1202 MiB
+HiddenDegree.TurningMass (1028) ended, peak working set 1.05 GiB, min available 1.49 GiB
+Compiler 24776 working-set limit 1041 MiB
+Compiler 24776 working-set limit 1212 MiB
+HiddenDegree.ShortWitness (24776) ended, peak working set 1.16 GiB, min available 1.42 GiB
+Compiler 12588 working-set limit 1019 MiB
+Compiler 12588 working-set limit 1186 MiB
+HiddenDegree.MaskEntry (12588) ended, peak working set 1.13 GiB, min available 1.45 GiB
+Compiler 11492 working-set limit 1064 MiB
+HiddenDegree.EmptyCap (11492) ended, peak working set 0.98 GiB, min available 1.59 GiB
+Compiler 17872 working-set limit 937 MiB
+HiddenDegree.ThirteenEndpoints (17872) ended, peak working set 0.91 GiB, min available 1.46 GiB
+Compiler 26600 working-set limit 926 MiB
+HiddenDegree.Cap22Tables (26600) ended, peak working set 0.90 GiB, min available 1.39 GiB
+Compiler 26356 working-set limit 913 MiB
+Compiler 26356 working-set limit 1123 MiB
+HiddenDegree.Cap22Rows0 (26356) ended, peak working set 1.10 GiB, min available 1.42 GiB
+Compiler 26732 working-set limit 987 MiB
+Compiler 26732 working-set limit 1240 MiB
+HiddenDegree.Cap22Rows6 (26732) ended, peak working set 1.21 GiB, min available 1.37 GiB
+Compiler 13808 working-set limit 1104 MiB
+Compiler 13808 working-set limit 1421 MiB
+HiddenDegree.Cap22Rows12 (13808) ended, peak working set 1.38 GiB, min available 1.40 GiB
+Compiler 4588 working-set limit 1197 MiB
+Compiler 4588 working-set limit 1423 MiB
+HiddenDegree.Cap22Rows18 (4588) ended, peak working set 1.39 GiB, min available 1.38 GiB
+Compiler 25020 working-set limit 1206 MiB
+Compiler 25020 working-set limit 1399 MiB
+HiddenDegree.Cap22Rows24 (25020) ended, peak working set 1.37 GiB, min available 1.38 GiB
+Compiler 21728 working-set limit 1175 MiB
+Compiler 21728 working-set limit 1354 MiB
+HiddenDegree.Cap22Rows30 (21728) ended, peak working set 1.32 GiB, min available 1.37 GiB
+Compiler 8824 working-set limit 1132 MiB
+Compiler 8824 working-set limit 1333 MiB
+HiddenDegree.Cap22Rows36 (8824) ended, peak working set 1.30 GiB, min available 1.39 GiB
+Compiler 22756 working-set limit 1055 MiB
+Compiler 22756 working-set limit 1224 MiB
+HiddenDegree.CapTwentyTwo (22756) ended, peak working set 1.20 GiB, min available 1.36 GiB
+Compiler 2760 working-set limit 959 MiB
+HiddenDegree.CandidateSlice (2760) ended, peak working set 0.94 GiB, min available 1.33 GiB
+Compiler 24136 working-set limit 773 MiB
+Compiler 24136 working-set limit 928 MiB
+HiddenDegree.Cap23Data0 (24136) ended, peak working set 0.91 GiB, min available 1.37 GiB
+Compiler 18212 working-set limit 848 MiB
+Compiler 18212 working-set limit 999 MiB
+HiddenDegree.Cap23Data17 (18212) ended, peak working set 0.98 GiB, min available 1.35 GiB
+Compiler 23392 working-set limit 948 MiB
+Compiler 23392 working-set limit 1115 MiB
+HiddenDegree.Cap23Data27 (23392) ended, peak working set 1.09 GiB, min available 1.36 GiB
+Compiler 23820 working-set limit 996 MiB
+Compiler 23820 working-set limit 1173 MiB
+HiddenDegree.Cap23Data37 (23820) ended, peak working set 1.15 GiB, min available 1.36 GiB
+Compiler 3988 working-set limit 1025 MiB
+Compiler 3988 working-set limit 1257 MiB
+HiddenDegree.Cap23Tables (3988) ended, peak working set 1.20 GiB, min available 1.43 GiB
+Compiler 18072 working-set limit 1054 MiB
+Compiler 18072 working-set limit 1236 MiB
+HiddenDegree.Cap23Rows0 (18072) ended, peak working set 1.18 GiB, min available 1.42 GiB
+Compiler 3236 working-set limit 1014 MiB
+Compiler 3236 working-set limit 1231 MiB
+HiddenDegree.Cap23Rows5 (3236) ended, peak working set 1.17 GiB, min available 1.43 GiB
+Compiler 26640 working-set limit 1064 MiB
+Compiler 26640 working-set limit 1204 MiB
+HiddenDegree.Cap23Rows10 (26640) ended, peak working set 1.18 GiB, min available 1.32 GiB
+Compiler 22652 working-set limit 995 MiB
+Compiler 22652 working-set limit 1167 MiB
+HiddenDegree.Cap23Rows15 (22652) ended, peak working set 1.14 GiB, min available 1.32 GiB
+Compiler 27296 working-set limit 1056 MiB
+Compiler 27296 working-set limit 1241 MiB
+HiddenDegree.Cap23Rows20 (27296) ended, peak working set 1.21 GiB, min available 1.18 GiB
+Compiler 4972 working-set limit 1087 MiB
+Compiler 4972 working-set limit 1240 MiB
+HiddenDegree.Cap23Rows25 (4972) ended, peak working set 1.21 GiB, min available 1.38 GiB
+Compiler 2964 working-set limit 1088 MiB
+Compiler 2964 working-set limit 1245 MiB
+HiddenDegree.Cap23Rows30 (2964) ended, peak working set 1.22 GiB, min available 1.32 GiB
+Compiler 6276 working-set limit 1053 MiB
+Compiler 6276 working-set limit 1244 MiB
+HiddenDegree.Cap23Rows35 (6276) ended, peak working set 1.21 GiB, min available 1.30 GiB
+Compiler 21548 working-set limit 1065 MiB
+Compiler 21548 working-set limit 1253 MiB
+HiddenDegree.Cap23Rows40 (21548) ended, peak working set 1.22 GiB, min available 1.34 GiB
+Compiler 13908 working-set limit 1099 MiB
+Compiler 13908 working-set limit 1292 MiB
+HiddenDegree.Cap23Rows45 (13908) ended, peak working set 1.26 GiB, min available 1.32 GiB
+Compiler 12284 working-set limit 1070 MiB
+Compiler 12284 working-set limit 1258 MiB
+HiddenDegree.CapTwentyThree (12284) ended, peak working set 1.23 GiB, min available 1.36 GiB
+Compiler 26308 working-set limit 1078 MiB
+Compiler 26308 working-set limit 1260 MiB
+HiddenDegree.Cap24Data0 (26308) ended, peak working set 1.23 GiB, min available 1.32 GiB
+Compiler 14552 working-set limit 1025 MiB
+HiddenDegree.Cap24Data17 (14552) ended, peak working set 1.00 GiB, min available 1.35 GiB
+Compiler 11068 working-set limit 987 MiB
+Compiler 11068 working-set limit 1233 MiB
+HiddenDegree.Cap24Data25 (11068) ended, peak working set 1.20 GiB, min available 1.29 GiB
+Compiler 24872 working-set limit 1066 MiB
+Compiler 24872 working-set limit 1243 MiB
+HiddenDegree.Cap24Data33 (24872) ended, peak working set 1.21 GiB, min available 1.35 GiB
+Compiler 17776 working-set limit 863 MiB
+Compiler 17776 working-set limit 1136 MiB
+HiddenDegree.Cap24Data40 (17776) ended, peak working set 1.11 GiB, min available 1.33 GiB
+Compiler 11660 working-set limit 1020 MiB
+Compiler 11660 working-set limit 1194 MiB
+HiddenDegree.Cap24Data46 (11660) ended, peak working set 1.17 GiB, min available 1.16 GiB
+Compiler 14640 working-set limit 1020 MiB
+Compiler 14640 working-set limit 1186 MiB
+Compiler 14640 working-set limit 1005 MiB
+Compiler 14640 working-set limit 1198 MiB
+Compiler 14640 working-set limit 1330 MiB
+HiddenDegree.Cap24Tables (14640) ended, peak working set 1.30 GiB, min available 1.34 GiB
+Compiler 15088 working-set limit 1120 MiB
+Compiler 15088 working-set limit 824 MiB
+Compiler 15088 working-set limit 1045 MiB
+Compiler 15088 working-set limit 1211 MiB
+Compiler 15088 working-set limit 1045 MiB
+Compiler 15088 working-set limit 1311 MiB
+Compiler 15088 working-set limit 1465 MiB
+Compiler 15088 working-set limit 1310 MiB
+HiddenDegree.Cap24Rows0 (15088) ended, peak working set 1.28 GiB, min available 1.25 GiB
+Compiler 26040 working-set limit 1026 MiB
+Compiler 26040 working-set limit 1264 MiB
+HiddenDegree.Cap24Rows4 (26040) ended, peak working set 1.15 GiB, min available 1.47 GiB
+Compiler 9960 working-set limit 1057 MiB
+Compiler 9960 working-set limit 1419 MiB
+HiddenDegree.Cap24Rows8 (9960) ended, peak working set 1.21 GiB, min available 1.56 GiB
+Compiler 8372 working-set limit 1201 MiB
+Compiler 8372 working-set limit 1412 MiB
+HiddenDegree.Cap24Rows12 (8372) ended, peak working set 1.38 GiB, min available 1.37 GiB
+Compiler 21548 working-set limit 1175 MiB
+Compiler 21548 working-set limit 1392 MiB
+HiddenDegree.Cap24Rows16 (21548) ended, peak working set 1.36 GiB, min available 1.33 GiB
+Compiler 18696 working-set limit 1113 MiB
+Compiler 18696 working-set limit 1339 MiB
+HiddenDegree.Cap24Rows20 (18696) ended, peak working set 1.31 GiB, min available 1.36 GiB
+Compiler 25124 working-set limit 1143 MiB
+Compiler 25124 working-set limit 1327 MiB
+HiddenDegree.Cap24Rows24 (25124) ended, peak working set 1.30 GiB, min available 1.36 GiB
+Compiler 25680 working-set limit 1051 MiB
+Compiler 25680 working-set limit 1239 MiB
+HiddenDegree.Cap24Rows28 (25680) ended, peak working set 1.21 GiB, min available 1.36 GiB
+Compiler 1048 working-set limit 1073 MiB
+Compiler 1048 working-set limit 1279 MiB
+HiddenDegree.Cap24Rows32 (1048) ended, peak working set 1.25 GiB, min available 1.35 GiB
+Compiler 13292 working-set limit 1092 MiB
+Compiler 13292 working-set limit 1275 MiB
+HiddenDegree.Cap24Rows36 (13292) ended, peak working set 1.25 GiB, min available 1.36 GiB
+Compiler 12324 working-set limit 1091 MiB
+Compiler 12324 working-set limit 1282 MiB
+HiddenDegree.Cap24Rows40 (12324) ended, peak working set 1.25 GiB, min available 1.37 GiB
+Compiler 21508 working-set limit 1173 MiB
+Compiler 21508 working-set limit 1377 MiB
+HiddenDegree.Cap24Rows44 (21508) ended, peak working set 1.34 GiB, min available 1.31 GiB
+Compiler 23708 working-set limit 1188 MiB
+Compiler 23708 working-set limit 1403 MiB
+HiddenDegree.Cap24Rows48 (23708) ended, peak working set 1.37 GiB, min available 1.37 GiB
+Compiler 2716 working-set limit 1183 MiB
+Compiler 2716 working-set limit 1400 MiB
+HiddenDegree.CapTwentyFour (2716) ended, peak working set 1.37 GiB, min available 1.43 GiB
+Compiler 10920 working-set limit 1236 MiB
+Compiler 10920 working-set limit 1433 MiB
+HiddenDegree.MaskBlocksPacked (10920) ended, peak working set 0.75 GiB, min available 2.04 GiB
+Compiler 23232 working-set limit 1099 MiB
+Compiler 23232 working-set limit 1291 MiB
+HiddenDegree.ParallelCount (23232) ended, peak working set 1.25 GiB, min available 1.40 GiB
+Compiler 21196 working-set limit 1058 MiB
+Compiler 21196 working-set limit 1249 MiB
+HiddenDegree.Cap25Data0 (21196) ended, peak working set 1.22 GiB, min available 1.32 GiB
+Compiler 24592 working-set limit 959 MiB
+Compiler 24592 working-set limit 1119 MiB
+HiddenDegree.Cap25Data14 (24592) ended, peak working set 1.09 GiB, min available 1.33 GiB
+Compiler 5552 working-set limit 1137 MiB
+Compiler 5552 working-set limit 1328 MiB
+HiddenDegree.Cap25Data21 (5552) ended, peak working set 1.30 GiB, min available 1.33 GiB
+Compiler 2872 working-set limit 1156 MiB
+Compiler 2872 working-set limit 1357 MiB
+Compiler 2872 working-set limit 1155 MiB
+HiddenDegree.Cap25Data27 (2872) ended, peak working set 1.33 GiB, min available 1.27 GiB
+Compiler 26004 working-set limit 1142 MiB
+Compiler 26004 working-set limit 1302 MiB
+HiddenDegree.Cap25Data33 (26004) ended, peak working set 1.27 GiB, min available 1.37 GiB
+Compiler 11948 working-set limit 1126 MiB
+Compiler 11948 working-set limit 1340 MiB
+Compiler 11948 working-set limit 1161 MiB
+Compiler 11948 working-set limit 1301 MiB
+HiddenDegree.Cap25Data39 (11948) ended, peak working set 1.31 GiB, min available 1.08 GiB
+Compiler 3136 working-set limit 1219 MiB
+Compiler 3136 working-set limit 1426 MiB
+HiddenDegree.Cap25Data45 (3136) ended, peak working set 1.39 GiB, min available 1.28 GiB
+Compiler 17136 working-set limit 1142 MiB
+Compiler 17136 working-set limit 1292 MiB
+Compiler 17136 working-set limit 1146 MiB
+Compiler 17136 working-set limit 1003 MiB
+HiddenDegree.Cap25Data49 (17136) ended, peak working set 1.12 GiB, min available 1.03 GiB
+Compiler 7036 working-set limit 1133 MiB
+HiddenDegree.Cap25Tables (7036) ended, peak working set 1.11 GiB, min available 1.38 GiB
+Compiler 13704 working-set limit 959 MiB
+Compiler 13704 working-set limit 1138 MiB
+Compiler 13704 working-set limit 1274 MiB
+Compiler 13704 working-set limit 1416 MiB
+Compiler 13704 working-set limit 1148 MiB
+Compiler 13704 working-set limit 1416 MiB
+Compiler 13704 working-set limit 1589 MiB
+HiddenDegree.Cap25Rows0 (13704) ended, peak working set 1.28 GiB, min available 1.48 GiB
+Compiler 1516 working-set limit 1237 MiB
+Compiler 1516 working-set limit 1088 MiB
+Compiler 1516 working-set limit 1248 MiB
+Compiler 1516 working-set limit 1112 MiB
+Compiler 1516 working-set limit 1242 MiB
+HiddenDegree.Cap25Rows3 (1516) ended, peak working set 1.21 GiB, min available 1.30 GiB
+Compiler 8508 working-set limit 1075 MiB
+Compiler 8508 working-set limit 1260 MiB
+HiddenDegree.Cap25Rows6 (8508) ended, peak working set 1.20 GiB, min available 1.43 GiB
+Compiler 7640 working-set limit 1061 MiB
+Compiler 7640 working-set limit 1201 MiB
+HiddenDegree.Cap25Rows9 (7640) ended, peak working set 1.17 GiB, min available 1.38 GiB
+Compiler 14836 working-set limit 1000 MiB
+Compiler 14836 working-set limit 1163 MiB
+HiddenDegree.Cap25Rows12 (14836) ended, peak working set 1.14 GiB, min available 1.30 GiB
+Compiler 26836 working-set limit 1013 MiB
+Compiler 26836 working-set limit 1689 MiB
+Compiler 26836 working-set limit 1542 MiB
+HiddenDegree.Cap25Rows15 (26836) ended, peak working set 1.65 GiB, min available 1.24 GiB
+Compiler 23772 working-set limit 1374 MiB
+HiddenDegree.Cap25Rows18 (23772) ended, peak working set 1.34 GiB, min available 1.28 GiB
+Compiler 22380 working-set limit 1158 MiB
+Compiler 22380 working-set limit 1439 MiB
+HiddenDegree.Cap25Rows21 (22380) ended, peak working set 1.41 GiB, min available 1.45 GiB
+Compiler 9832 working-set limit 1431 MiB
+Compiler 9832 working-set limit 1712 MiB
+HiddenDegree.Cap25Rows24 (9832) ended, peak working set 1.67 GiB, min available 1.35 GiB
+Compiler 20720 working-set limit 1506 MiB
+Compiler 20720 working-set limit 1941 MiB
+Compiler 20720 working-set limit 1583 MiB
+HiddenDegree.Cap25Rows27 (20720) ended, peak working set 1.90 GiB, min available 1.10 GiB
+Compiler 17632 working-set limit 1288 MiB
+HiddenDegree.Cap25Rows30 (17632) ended, peak working set 1.26 GiB, min available 1.39 GiB
+Compiler 27132 working-set limit 1219 MiB
+HiddenDegree.Cap25Rows33 (27132) ended, peak working set 1.19 GiB, min available 1.26 GiB
+Compiler 24552 working-set limit 971 MiB
+Compiler 24552 working-set limit 1235 MiB
+Compiler 24552 working-set limit 560 MiB
+Compiler 24552 working-set limit 192 MiB
+HiddenDegree.Cap25Rows36 (24552) ended, peak working set 1.10 GiB, min available 0.82 GiB
+Compiler 1732 working-set limit 192 MiB
+Compiler 1732 working-set limit 334 MiB
+Compiler 1732 working-set limit 192 MiB
+Compiler 1732 working-set limit 406 MiB
+Compiler 1732 working-set limit 580 MiB
+Compiler 1732 working-set limit 791 MiB
+Compiler 1732 working-set limit 644 MiB
+HiddenDegree.Cap25Rows39 (1732) ended, peak working set 0.77 GiB, min available 0.86 GiB
+Compiler 1872 working-set limit 466 MiB
+HiddenDegree.Cap25Rows42 (1872) ended, peak working set 0.45 GiB, min available 1.23 GiB
+Compiler 24568 working-set limit 509 MiB
+Compiler 24568 working-set limit 724 MiB
+HiddenDegree.Cap25Rows45 (24568) ended, peak working set 0.71 GiB, min available 1.29 GiB
+Compiler 27228 working-set limit 881 MiB
+Compiler 27228 working-set limit 1070 MiB
+HiddenDegree.Cap25Rows48 (27228) ended, peak working set 1.04 GiB, min available 1.17 GiB
+Compiler 10920 working-set limit 882 MiB
+HiddenDegree.Cap25Rows51 (10920) ended, peak working set 0.86 GiB, min available 1.47 GiB
+Compiler 25792 working-set limit 576 MiB
+Compiler 25792 working-set limit 376 MiB
+HiddenDegree.CapTwentyFive (25792) ended, peak working set 0.56 GiB, min available 1.15 GiB
+Compiler 27076 working-set limit 445 MiB
+Compiler 27076 working-set limit 192 MiB
+HiddenDegree.CountHalves (27076) ended, peak working set 0.43 GiB, min available 1.05 GiB
+Compiler 4644 working-set limit 386 MiB
+HiddenDegree.MissingOne (4644) ended, peak working set 0.38 GiB, min available 1.35 GiB
+Compiler 14076 working-set limit 361 MiB
+HiddenDegree.MissingOne20 (14076) ended, peak working set 0.35 GiB, min available 1.29 GiB
+Compiler 13612 working-set limit 630 MiB
+Compiler 13612 working-set limit 800 MiB
+HiddenDegree.MissingDegrees (13612) ended, peak working set 0.78 GiB, min available 1.41 GiB
+Compiler 12420 working-set limit 805 MiB
+Compiler 12420 working-set limit 980 MiB
+HiddenDegree.ExactMaximum (12420) ended, peak working set 0.96 GiB, min available 1.42 GiB
+Compiler 9376 working-set limit 926 MiB
+Compiler 9376 working-set limit 1134 MiB
+HiddenDegree.CensusSmall (9376) ended, peak working set 1.11 GiB, min available 1.45 GiB
+Compiler 26040 working-set limit 1033 MiB
+Compiler 26040 working-set limit 1317 MiB
+HiddenDegree.CensusMedium (26040) ended, peak working set 1.29 GiB, min available 1.45 GiB
+Compiler 27244 working-set limit 953 MiB
+Compiler 27244 working-set limit 1175 MiB
+HiddenDegree.RowSlice (27244) ended, peak working set 1.09 GiB, min available 1.50 GiB
+Compiler 26656 working-set limit 1137 MiB
+Compiler 26656 working-set limit 1432 MiB
+Compiler 26656 working-set limit 891 MiB
+Compiler 26656 working-set limit 657 MiB
+Compiler 26656 working-set limit 192 MiB
+HiddenDegree.Cap26Data0 (26656) ended, peak working set 1.40 GiB, min available 0.85 GiB
+Compiler 22680 working-set limit 265 MiB
+Compiler 22680 working-set limit 429 MiB
+Compiler 22680 working-set limit 248 MiB
+HiddenDegree.Cap26Data1 (22680) ended, peak working set 0.42 GiB, min available 0.95 GiB
+Compiler 24216 working-set limit 192 MiB
+Compiler 24216 working-set limit 344 MiB
+Compiler 24216 working-set limit 586 MiB
+Compiler 24216 working-set limit 1020 MiB
+Compiler 24216 working-set limit 1155 MiB
+Compiler 24216 working-set limit 1305 MiB
+Compiler 24216 working-set limit 1495 MiB
+Compiler 24216 working-set limit 1698 MiB
+HiddenDegree.Cap26Data2 (24216) ended, peak working set 1.66 GiB, min available 1.28 GiB
+Compiler 26972 working-set limit 1385 MiB
+Compiler 26972 working-set limit 1625 MiB
+Compiler 26972 working-set limit 1458 MiB
+Compiler 26972 working-set limit 1280 MiB
+HiddenDegree.Cap26Data3 (26972) ended, peak working set 1.59 GiB, min available 1.22 GiB
+Compiler 14200 working-set limit 1330 MiB
+Compiler 14200 working-set limit 1598 MiB
+Compiler 14200 working-set limit 1103 MiB
+Compiler 14200 working-set limit 937 MiB
+Compiler 14200 working-set limit 682 MiB
+HiddenDegree.Cap26Data4 (14200) ended, peak working set 1.56 GiB, min available 0.90 GiB
+Compiler 6320 working-set limit 831 MiB
+Compiler 6320 working-set limit 998 MiB
+Compiler 6320 working-set limit 1212 MiB
+Compiler 6320 working-set limit 1071 MiB
+Compiler 6320 working-set limit 744 MiB
+HiddenDegree.Cap26Data5 (6320) ended, peak working set 1.13 GiB, min available 1.18 GiB
+Compiler 17744 working-set limit 951 MiB
+Compiler 17744 working-set limit 192 MiB
+Compiler 17744 working-set limit 455 MiB
+Compiler 17744 working-set limit 602 MiB
+Compiler 17744 working-set limit 448 MiB
+Compiler 17744 working-set limit 596 MiB
+Compiler 17744 working-set limit 403 MiB
+HiddenDegree.Cap26Lookup (17744) ended, peak working set 0.51 GiB, min available 0.87 GiB
+Compiler 14664 working-set limit 608 MiB
+Compiler 14664 working-set limit 411 MiB
+Compiler 14664 working-set limit 544 MiB
+Compiler 14664 working-set limit 673 MiB
+Compiler 14664 working-set limit 824 MiB
+Compiler 14664 working-set limit 1064 MiB
+HiddenDegree.Cap26Rows0 (14664) ended, peak working set 0.82 GiB, min available 1.43 GiB
+Compiler 17988 working-set limit 836 MiB
+Compiler 17988 working-set limit 1050 MiB
+HiddenDegree.Cap26Rows4 (17988) ended, peak working set 1.03 GiB, min available 1.39 GiB
+Compiler 13816 working-set limit 995 MiB
+Compiler 13816 working-set limit 1161 MiB
+HiddenDegree.Cap26Rows8 (13816) ended, peak working set 1.13 GiB, min available 1.42 GiB
+Compiler 12312 working-set limit 1027 MiB
+Compiler 12312 working-set limit 1262 MiB
+HiddenDegree.Cap26Rows12 (12312) ended, peak working set 1.23 GiB, min available 1.05 GiB
+Compiler 3396 working-set limit 1040 MiB
+Compiler 3396 working-set limit 1225 MiB
+HiddenDegree.Cap26Budget0 (3396) ended, peak working set 1.15 GiB, min available 1.44 GiB
+Compiler 27432 working-set limit 808 MiB
+Compiler 27432 working-set limit 464 MiB
+HiddenDegree.Cap26Rows14 (27432) ended, peak working set 0.79 GiB, min available 0.93 GiB
+Compiler 4056 working-set limit 757 MiB
+Compiler 4056 working-set limit 304 MiB
+Compiler 4056 working-set limit 463 MiB
+Compiler 4056 working-set limit 603 MiB
+HiddenDegree.Cap26Rows17 (4056) ended, peak working set 0.74 GiB, min available 0.89 GiB
+Compiler 8352 working-set limit 458 MiB
+Compiler 8352 working-set limit 801 MiB
+Compiler 8352 working-set limit 654 MiB
+Compiler 8352 working-set limit 444 MiB
+HiddenDegree.Cap26Rows20 (8352) ended, peak working set 0.78 GiB, min available 1.19 GiB
+Compiler 22504 working-set limit 787 MiB
+Compiler 22504 working-set limit 1190 MiB
+Compiler 22504 working-set limit 1413 MiB
+Compiler 22504 working-set limit 1166 MiB
+HiddenDegree.Cap26Rows23 (22504) ended, peak working set 1.38 GiB, min available 1.15 GiB
+Compiler 5816 working-set limit 1169 MiB
+Compiler 5816 working-set limit 1387 MiB
+Compiler 5816 working-set limit 596 MiB
+Compiler 5816 working-set limit 192 MiB
+HiddenDegree.Cap26Rows26 (5816) ended, peak working set 1.17 GiB, min available 0.79 GiB
+Compiler 22640 working-set limit 192 MiB
+Compiler 22640 working-set limit 369 MiB
+Compiler 22640 working-set limit 549 MiB
+Compiler 22640 working-set limit 358 MiB
+Compiler 22640 working-set limit 550 MiB
+Compiler 22640 working-set limit 688 MiB
+Compiler 22640 working-set limit 532 MiB
+Compiler 22640 working-set limit 399 MiB
+Compiler 22640 working-set limit 192 MiB
+HiddenDegree.Cap26Budget1 (22640) ended, peak working set 0.67 GiB, min available 0.90 GiB
+Compiler 2184 working-set limit 309 MiB
+Compiler 2184 working-set limit 470 MiB
+Compiler 2184 working-set limit 665 MiB
+HiddenDegree.Cap26Rows28 (2184) ended, peak working set 0.65 GiB, min available 1.22 GiB
+Compiler 25620 working-set limit 779 MiB
+Compiler 25620 working-set limit 938 MiB
+Compiler 25620 working-set limit 1078 MiB
+Compiler 25620 working-set limit 787 MiB
+HiddenDegree.Cap26Rows30 (25620) ended, peak working set 1.05 GiB, min available 1.04 GiB
+Compiler 13364 working-set limit 924 MiB
+Compiler 13364 working-set limit 1202 MiB
+Compiler 13364 working-set limit 1371 MiB
+Compiler 13364 working-set limit 1530 MiB
+Compiler 13364 working-set limit 1253 MiB
+HiddenDegree.Cap26Rows32 (13364) ended, peak working set 1.49 GiB, min available 1.10 GiB
+Compiler 17424 working-set limit 1010 MiB
+Compiler 17424 working-set limit 1139 MiB
+Compiler 17424 working-set limit 1002 MiB
+Compiler 17424 working-set limit 1291 MiB
+Compiler 17424 working-set limit 1439 MiB
+Compiler 17424 working-set limit 1570 MiB
+Compiler 17424 working-set limit 1331 MiB
+Compiler 17424 working-set limit 1076 MiB
+HiddenDegree.Cap26Rows34 (17424) ended, peak working set 1.25 GiB, min available 1.07 GiB
+Compiler 11716 working-set limit 1052 MiB
+Compiler 11716 working-set limit 1311 MiB
+Compiler 11716 working-set limit 1453 MiB
+Compiler 11716 working-set limit 1180 MiB
+HiddenDegree.Cap26Rows36 (11716) ended, peak working set 1.42 GiB, min available 1.15 GiB
+Compiler 26604 working-set limit 1079 MiB
+Compiler 26604 working-set limit 794 MiB
+Compiler 26604 working-set limit 1039 MiB
+Compiler 26604 working-set limit 1171 MiB
+Compiler 26604 working-set limit 1301 MiB
+Compiler 26604 working-set limit 1581 MiB
+Compiler 26604 working-set limit 1308 MiB
+Compiler 26604 working-set limit 995 MiB
+Compiler 26604 working-set limit 725 MiB
+Compiler 26604 working-set limit 489 MiB
+HiddenDegree.Cap26Rows38 (26604) ended, peak working set 1.06 GiB, min available 0.99 GiB
+Compiler 21396 working-set limit 1015 MiB
+Compiler 21396 working-set limit 1169 MiB
+Compiler 21396 working-set limit 840 MiB
+HiddenDegree.Cap26Rows40 (21396) ended, peak working set 1.14 GiB, min available 1.06 GiB
+Compiler 9368 working-set limit 459 MiB
+Compiler 9368 working-set limit 237 MiB
+Compiler 9368 working-set limit 471 MiB
+Compiler 9368 working-set limit 334 MiB
+Compiler 9368 working-set limit 192 MiB
+HiddenDegree.Cap26Budget2 (9368) ended, peak working set 0.46 GiB, min available 1.02 GiB
+Compiler 11124 working-set limit 192 MiB
+Compiler 11124 working-set limit 506 MiB
+Compiler 11124 working-set limit 639 MiB
+Compiler 11124 working-set limit 836 MiB
+Compiler 11124 working-set limit 398 MiB
+HiddenDegree.Cap26Merge (11124) ended, peak working set 0.82 GiB, min available 0.92 GiB
+Compiler 8060 working-set limit 192 MiB
+Compiler 8060 working-set limit 331 MiB
+HiddenDegree.Cap26Rows42 (8060) ended, peak working set 0.32 GiB, min available 0.79 GiB
+Compiler 18912 working-set limit 192 MiB
+Trimmed compiler 18912 for physical headroom.
+Trimmed compiler 18912 for physical headroom.
+HiddenDegree.Cap26Rows43 (18912) ended, peak working set 0.19 GiB, min available 0.59 GiB
+Compiler 13884 working-set limit 192 MiB
+Compiler 13884 working-set limit 330 MiB
+Compiler 13884 working-set limit 192 MiB
+Compiler 13884 working-set limit 336 MiB
+Compiler 13884 working-set limit 192 MiB
+HiddenDegree.Cap26Rows44 (13884) ended, peak working set 0.33 GiB, min available 0.81 GiB
+Compiler 24812 working-set limit 192 MiB
+Compiler 24812 working-set limit 333 MiB
+Compiler 24812 working-set limit 476 MiB
+Compiler 24812 working-set limit 329 MiB
+Compiler 24812 working-set limit 539 MiB
+Compiler 24812 working-set limit 679 MiB
+HiddenDegree.Cap26Rows45 (24812) ended, peak working set 0.66 GiB, min available 0.90 GiB
+Compiler 2132 working-set limit 530 MiB
+Compiler 2132 working-set limit 697 MiB
+Compiler 2132 working-set limit 850 MiB
+Compiler 2132 working-set limit 1024 MiB
+Compiler 2132 working-set limit 883 MiB
+Compiler 2132 working-set limit 663 MiB
+Compiler 2132 working-set limit 458 MiB
+HiddenDegree.Cap26Rows46 (2132) ended, peak working set 1.00 GiB, min available 0.94 GiB
+Compiler 23508 working-set limit 635 MiB
+Compiler 23508 working-set limit 872 MiB
+Compiler 23508 working-set limit 572 MiB
+Compiler 23508 working-set limit 724 MiB
+HiddenDegree.Cap26Rows47 (23508) ended, peak working set 0.85 GiB, min available 1.00 GiB
+Compiler 24056 working-set limit 953 MiB
+Compiler 24056 working-set limit 753 MiB
+HiddenDegree.Cap26Rows48 (24056) ended, peak working set 0.93 GiB, min available 1.14 GiB
+Compiler 10828 working-set limit 192 MiB
+Compiler 10828 working-set limit 433 MiB
+HiddenDegree.Cap26Rows49 (10828) ended, peak working set 0.42 GiB, min available 0.63 GiB
+Compiler 9312 working-set limit 474 MiB
+HiddenDegree.Cap26Rows50 (9312) ended, peak working set 0.46 GiB, min available 1.17 GiB
+Compiler 14380 working-set limit 591 MiB
+Compiler 14380 working-set limit 725 MiB
+HiddenDegree.Cap26Rows51 (14380) ended, peak working set 0.71 GiB, min available 1.01 GiB
+Compiler 26628 working-set limit 936 MiB
+Compiler 26628 working-set limit 1325 MiB
+Compiler 26628 working-set limit 1528 MiB
+Compiler 26628 working-set limit 1400 MiB
+HiddenDegree.Cap26Rows52 (26628) ended, peak working set 1.49 GiB, min available 1.00 GiB
+Compiler 24104 working-set limit 1161 MiB
+Compiler 24104 working-set limit 943 MiB
+Compiler 24104 working-set limit 1117 MiB
+Compiler 24104 working-set limit 546 MiB
+Compiler 24104 working-set limit 920 MiB
+Compiler 24104 working-set limit 497 MiB
+HiddenDegree.Cap26Rows53 (24104) ended, peak working set 1.09 GiB, min available 0.82 GiB
+Compiler 24748 working-set limit 437 MiB
+Compiler 24748 working-set limit 655 MiB
+Compiler 24748 working-set limit 489 MiB
+Compiler 24748 working-set limit 357 MiB
+Compiler 24748 working-set limit 203 MiB
+Compiler 24748 working-set limit 371 MiB
+Compiler 24748 working-set limit 192 MiB
+Trimmed compiler 24748 for physical headroom.
+Compiler 24748 working-set limit 1153 MiB
+Compiler 24748 working-set limit 220 MiB
+Compiler 24748 working-set limit 650 MiB
+Compiler 24748 working-set limit 1287 MiB
+Compiler 24748 working-set limit 1929 MiB
+Compiler 24748 working-set limit 2078 MiB
+Compiler 24748 working-set limit 2215 MiB
+Compiler 24748 working-set limit 2345 MiB
+Compiler 24748 working-set limit 2890 MiB
+HiddenDegree.Cap26Rows54 (24748) ended, peak working set 2.34 GiB, min available 0.61 GiB
+Compiler 24196 working-set limit 2652 MiB
+Compiler 24196 working-set limit 2809 MiB
+Compiler 24196 working-set limit 2548 MiB
+Compiler 24196 working-set limit 2691 MiB
+HiddenDegree.Cap26Budget3 (24196) ended, peak working set 1.27 GiB, min available 2.64 GiB
+Compiler 15184 working-set limit 2508 MiB
+Compiler 15184 working-set limit 2708 MiB
+HiddenDegree.Cap26Assembly (15184) ended, peak working set 1.31 GiB, min available 2.81 GiB
+Compiler 11556 working-set limit 2560 MiB
+Compiler 11556 working-set limit 2761 MiB
+HiddenDegree.Cap26Closure (11556) ended, peak working set 2.70 GiB, min available 1.14 GiB
+Compiler 21044 working-set limit 2595 MiB
+Compiler 21044 working-set limit 2804 MiB
+HiddenDegree.CapTwentySixCounts (21044) ended, peak working set 1.75 GiB, min available 2.53 GiB
+Compiler 7548 working-set limit 2569 MiB
+HiddenDegree.MissingOne26 (7548) ended, peak working set 1.70 GiB, min available 2.31 GiB
+Compiler 18136 working-set limit 2482 MiB
+Compiler 18136 working-set limit 2623 MiB
+HiddenDegree.CapTwentySix (18136) ended, peak working set 1.32 GiB, min available 2.69 GiB
+Compiler 9000 working-set limit 2466 MiB
+Compiler 9000 working-set limit 2651 MiB
+HiddenDegree.ParityFailure (9000) ended, peak working set 1.34 GiB, min available 2.63 GiB
+Compiler 23348 working-set limit 2429 MiB
+Compiler 23348 working-set limit 2646 MiB
+HiddenDegree.ParityWitness (23348) ended, peak working set 1.31 GiB, min available 2.65 GiB
+Compiler 14472 working-set limit 2435 MiB
+Compiler 14472 working-set limit 2647 MiB
+HiddenDegree.CensusLarge (14472) ended, peak working set 1.31 GiB, min available 2.66 GiB
+Compiler 1172 working-set limit 2407 MiB
+Compiler 1172 working-set limit 2612 MiB
+HiddenDegree.HiddenCharge (1172) ended, peak working set 1.40 GiB, min available 2.54 GiB
+Compiler 10368 working-set limit 2406 MiB
+Compiler 10368 working-set limit 2685 MiB
+HiddenDegree.ExcursionCosts (10368) ended, peak working set 1.39 GiB, min available 2.42 GiB
+Compiler 6696 working-set limit 2224 MiB
+Compiler 6696 working-set limit 2506 MiB
+HiddenDegree.CollapseRate (6696) ended, peak working set 1.32 GiB, min available 2.48 GiB
+Compiler 26436 working-set limit 2183 MiB
+Compiler 26436 working-set limit 2555 MiB
+HiddenDegree.NineCriticalValues (26436) ended, peak working set 1.34 GiB, min available 2.62 GiB
+Compiler 2352 working-set limit 2408 MiB
+Compiler 2352 working-set limit 2664 MiB
+HiddenDegree.SingletonPairing (2352) ended, peak working set 0.81 GiB, min available 3.17 GiB
+Compiler 2144 working-set limit 2413 MiB
+Compiler 2144 working-set limit 2551 MiB
+HiddenDegree.EvenLeafLower (2144) ended, peak working set 1.38 GiB, min available 2.59 GiB
+Compiler 23484 working-set limit 2388 MiB
+Compiler 23484 working-set limit 2598 MiB
+HiddenDegree.EvenLeafDegree (23484) ended, peak working set 1.48 GiB, min available 2.43 GiB
+Compiler 1844 working-set limit 2346 MiB
+Compiler 1844 working-set limit 2563 MiB
+HiddenDegree.EvenLeafGeometry (1844) ended, peak working set 1.40 GiB, min available 2.55 GiB
+Compiler 24668 working-set limit 2368 MiB
+Compiler 24668 working-set limit 2593 MiB
+HiddenDegree.PoleCrossings (24668) ended, peak working set 1.40 GiB, min available 2.41 GiB
+Compiler 17088 working-set limit 2377 MiB
+Compiler 17088 working-set limit 2605 MiB
+HiddenDegree.ResidualEdges (17088) ended, peak working set 1.35 GiB, min available 2.58 GiB
+Compiler 21108 working-set limit 2451 MiB
+Compiler 21108 working-set limit 2666 MiB
+HiddenDegree.PoleResidue (21108) ended, peak working set 1.37 GiB, min available 2.63 GiB
+Compiler 21228 working-set limit 2452 MiB
+Compiler 21228 working-set limit 2667 MiB
+HiddenDegree.PoleTours (21228) ended, peak working set 1.48 GiB, min available 2.52 GiB
+Compiler 8608 working-set limit 2438 MiB
+Compiler 8608 working-set limit 2653 MiB
+HiddenDegree.QuadraticNecessity (8608) ended, peak working set 1.37 GiB, min available 2.62 GiB
+Compiler 11568 working-set limit 2447 MiB
+Compiler 11568 working-set limit 2658 MiB
+HiddenDegree.FiberComponents (11568) ended, peak working set 1.25 GiB, min available 2.73 GiB
+Compiler 3008 working-set limit 2435 MiB
+Compiler 3008 working-set limit 2674 MiB
+HiddenDegree.ArcCover (3008) ended, peak working set 1.34 GiB, min available 2.66 GiB
+Compiler 17632 working-set limit 2460 MiB
+Compiler 17632 working-set limit 2664 MiB
+HiddenDegree.ShortestCutPairs (17632) ended, peak working set 1.36 GiB, min available 2.63 GiB
+Compiler 10692 working-set limit 2443 MiB
+Compiler 10692 working-set limit 2649 MiB
+HiddenDegree.CriticalOrderGraph (10692) ended, peak working set 1.32 GiB, min available 2.65 GiB
+Compiler 1884 working-set limit 2433 MiB
+Compiler 1884 working-set limit 2613 MiB
+HiddenDegree.CutBlocks (1884) ended, peak working set 1.34 GiB, min available 2.60 GiB
+Compiler 8328 working-set limit 2398 MiB
+HiddenDegree.CutParallelWords (8328) ended, peak working set 0.80 GiB, min available 3.14 GiB
+Compiler 22716 working-set limit 2376 MiB
+Compiler 22716 working-set limit 2607 MiB
+HiddenDegree.CriticalRankWords (22716) ended, peak working set 0.91 GiB, min available 2.76 GiB
+Compiler 26676 working-set limit 2412 MiB
+Compiler 26676 working-set limit 2613 MiB
+HiddenDegree.PrimitiveCertificateTree (26676) ended, peak working set 1.35 GiB, min available 2.40 GiB
+Compiler 21116 working-set limit 2242 MiB
+Compiler 21116 working-set limit 2459 MiB
+HiddenDegree.Cut8Group0 (21116) ended, peak working set 1.81 GiB, min available 1.97 GiB
+Compiler 360 working-set limit 2235 MiB
+Compiler 360 working-set limit 2528 MiB
+HiddenDegree.Cut8Group4 (360) ended, peak working set 1.94 GiB, min available 1.96 GiB
+Compiler 23804 working-set limit 2360 MiB
+Compiler 23804 working-set limit 2593 MiB
+HiddenDegree.CutRadius8 (23804) ended, peak working set 1.34 GiB, min available 2.58 GiB
+Compiler 2424 working-set limit 2371 MiB
+Compiler 2424 working-set limit 2551 MiB
+HiddenDegree.CutExactRow (2424) ended, peak working set 1.32 GiB, min available 2.56 GiB
+Compiler 24920 working-set limit 2356 MiB
+Compiler 24920 working-set limit 2562 MiB
+HiddenDegree.ExactCut8 (24920) ended, peak working set 1.32 GiB, min available 2.57 GiB
+Compiler 15028 working-set limit 2334 MiB
+Compiler 15028 working-set limit 2555 MiB
+HiddenDegree.PrimitiveTreeCheck (15028) ended, peak working set 1.33 GiB, min available 2.59 GiB
+Compiler 27048 working-set limit 2265 MiB
+Compiler 27048 working-set limit 2495 MiB
+HiddenDegree.CutParallelGates (27048) ended, peak working set 1.35 GiB, min available 2.48 GiB
+Compiler 6264 working-set limit 2246 MiB
+Compiler 6264 working-set limit 2572 MiB
+HiddenDegree.EvenArcCover (6264) ended, peak working set 1.33 GiB, min available 2.58 GiB
+Compiler 15204 working-set limit 2347 MiB
+Compiler 15204 working-set limit 2598 MiB
+HiddenDegree.PrimitiveSparseTour (15204) ended, peak working set 1.33 GiB, min available 2.57 GiB
+Compiler 3536 working-set limit 2374 MiB
+Compiler 3536 working-set limit 2593 MiB
+HiddenDegree.CutParallelTally (3536) ended, peak working set 1.35 GiB, min available 2.65 GiB
+Compiler 15760 working-set limit 2408 MiB
+Compiler 15760 working-set limit 2622 MiB
+HiddenDegree.CriticalOrderCounts (15760) ended, peak working set 1.32 GiB, min available 2.63 GiB
+Compiler 10592 working-set limit 2328 MiB
+Compiler 10592 working-set limit 2567 MiB
+HiddenDegree.CriticalOrderSlices (10592) ended, peak working set 1.31 GiB, min available 2.55 GiB
+Compiler 8428 working-set limit 2332 MiB
+Compiler 8428 working-set limit 2549 MiB
+HiddenDegree.CriticalOrder1 (8428) ended, peak working set 1.31 GiB, min available 2.59 GiB
+Compiler 13200 working-set limit 2362 MiB
+Compiler 13200 working-set limit 2553 MiB
+HiddenDegree.CriticalOrder2 (13200) ended, peak working set 1.30 GiB, min available 2.59 GiB
+Compiler 1704 working-set limit 2317 MiB
+Compiler 1704 working-set limit 2547 MiB
+HiddenDegree.CriticalOrder3 (1704) ended, peak working set 1.30 GiB, min available 2.57 GiB
+Compiler 3108 working-set limit 2310 MiB
+Compiler 3108 working-set limit 2543 MiB
+HiddenDegree.CriticalOrder4 (3108) ended, peak working set 1.32 GiB, min available 2.56 GiB
+Compiler 13680 working-set limit 2318 MiB
+Compiler 13680 working-set limit 2536 MiB
+HiddenDegree.CutParallelCoverage (13680) ended, peak working set 1.35 GiB, min available 2.48 GiB
+Compiler 9448 working-set limit 2336 MiB
+Compiler 9448 working-set limit 2629 MiB
+HiddenDegree.PrimitiveChecks11 (9448) ended, peak working set 1.48 GiB, min available 2.44 GiB
+Compiler 21928 working-set limit 2333 MiB
+Compiler 21928 working-set limit 2643 MiB
+HiddenDegree.CriticalOrder5 (21928) ended, peak working set 1.37 GiB, min available 2.59 GiB
+Compiler 3020 working-set limit 2222 MiB
+Compiler 3020 working-set limit 2438 MiB
+HiddenDegree.CriticalOrder6 (3020) ended, peak working set 1.50 GiB, min available 2.27 GiB
+Compiler 10524 working-set limit 2223 MiB
+Compiler 10524 working-set limit 2435 MiB
+HiddenDegree.CriticalOrder7 (10524) ended, peak working set 1.93 GiB, min available 1.88 GiB
+Compiler 25800 working-set limit 2249 MiB
+Compiler 25800 working-set limit 2531 MiB
+HiddenDegree.CriticalEightBatch0 (25800) ended, peak working set 1.62 GiB, min available 2.26 GiB
+Compiler 8620 working-set limit 2310 MiB
+Compiler 8620 working-set limit 2537 MiB
+HiddenDegree.ParallelCut10Group0 (8620) ended, peak working set 1.40 GiB, min available 2.46 GiB
+Compiler 4240 working-set limit 2291 MiB
+Compiler 4240 working-set limit 2517 MiB
+HiddenDegree.ParallelCut10 (4240) ended, peak working set 1.32 GiB, min available 2.53 GiB
+Compiler 26784 working-set limit 2329 MiB
+HiddenDegree.ExactCut10 (26784) ended, peak working set 1.33 GiB, min available 2.50 GiB
+Compiler 18384 working-set limit 2170 MiB
+Compiler 18384 working-set limit 2577 MiB
+HiddenDegree.CriticalEightBatch36 (18384) ended, peak working set 1.67 GiB, min available 2.23 GiB
+Compiler 16936 working-set limit 2351 MiB
+Compiler 16936 working-set limit 2630 MiB
+HiddenDegree.CriticalEightBatch72 (16936) ended, peak working set 1.73 GiB, min available 2.23 GiB
+Compiler 24308 working-set limit 2370 MiB
+Compiler 24308 working-set limit 2587 MiB
+HiddenDegree.CriticalEightBatch108 (24308) ended, peak working set 1.81 GiB, min available 2.11 GiB
+Compiler 18276 working-set limit 2386 MiB
+Compiler 18276 working-set limit 2587 MiB
+HiddenDegree.CriticalEightBatch144 (18276) ended, peak working set 1.82 GiB, min available 2.12 GiB
+Compiler 2240 working-set limit 2391 MiB
+Compiler 2240 working-set limit 2618 MiB
+HiddenDegree.CriticalEightBatch180 (2240) ended, peak working set 1.79 GiB, min available 2.14 GiB
+Compiler 22164 working-set limit 2393 MiB
+Compiler 22164 working-set limit 2613 MiB
+HiddenDegree.CriticalEightBatch216 (22164) ended, peak working set 1.84 GiB, min available 2.11 GiB
+Compiler 15344 working-set limit 2395 MiB
+Compiler 15344 working-set limit 2581 MiB
+HiddenDegree.CriticalEightBatch252 (15344) ended, peak working set 1.79 GiB, min available 2.12 GiB
+Compiler 10612 working-set limit 2353 MiB
+Compiler 10612 working-set limit 2581 MiB
+HiddenDegree.CriticalOrder8 (10612) ended, peak working set 1.73 GiB, min available 2.18 GiB
+Compiler 17492 working-set limit 2369 MiB
+Compiler 17492 working-set limit 2589 MiB
+HiddenDegree.CriticalOrderCensus (17492) ended, peak working set 1.35 GiB, min available 2.54 GiB
+Compiler 5888 working-set limit 2336 MiB
+Compiler 5888 working-set limit 2553 MiB
+HiddenDegree.PrimitiveChecksSmall (5888) ended, peak working set 1.36 GiB, min available 2.53 GiB
+Compiler 6764 working-set limit 2329 MiB
+Compiler 6764 working-set limit 2629 MiB
+HiddenDegree.PrimitiveChecksMedium (6764) ended, peak working set 1.45 GiB, min available 2.49 GiB
+Compiler 22700 working-set limit 2370 MiB
+Compiler 22700 working-set limit 2644 MiB
+HiddenDegree.CutChoiceColumns (22700) ended, peak working set 1.34 GiB, min available 2.62 GiB
+Compiler 17492 working-set limit 2406 MiB
+Compiler 17492 working-set limit 2662 MiB
+Compiler 17492 working-set limit 2469 MiB
+HiddenDegree.PrimitiveCertificateRows (17492) ended, peak working set 1.31 GiB, min available 2.42 GiB
+Compiler 18360 working-set limit 2309 MiB
+Compiler 18360 working-set limit 2502 MiB
+HiddenDegree.CriticalOrderSupports (18360) ended, peak working set 1.31 GiB, min available 2.52 GiB
+Compiler 25392 working-set limit 2281 MiB
+Compiler 25392 working-set limit 2494 MiB
+HiddenDegree.CutGreatest (25392) ended, peak working set 1.34 GiB, min available 2.45 GiB
+Compiler 25680 working-set limit 2215 MiB
+Compiler 25680 working-set limit 2462 MiB
+HiddenDegree.CutChoiceBounds (25680) ended, peak working set 1.36 GiB, min available 2.45 GiB
+Compiler 7576 working-set limit 2141 MiB
+Compiler 7576 working-set limit 2538 MiB
+HiddenDegree.CutChoiceCheck (7576) ended, peak working set 1.33 GiB, min available 2.53 GiB
+Compiler 25016 working-set limit 2321 MiB
+Compiler 25016 working-set limit 2623 MiB
+HiddenDegree.ChoiceCut9 (25016) ended, peak working set 1.56 GiB, min available 2.39 GiB
+Compiler 19900 working-set limit 2375 MiB
+Compiler 19900 working-set limit 2572 MiB
+HiddenDegree.ChoiceCut11 (19900) ended, peak working set 1.99 GiB, min available 1.94 GiB
+Compiler 17492 working-set limit 2358 MiB
+Compiler 17492 working-set limit 2574 MiB
+HiddenDegree.ChoiceCut12 (17492) ended, peak working set 1.96 GiB, min available 1.90 GiB
+Compiler 9632 working-set limit 2305 MiB
+Compiler 9632 working-set limit 2522 MiB
+HiddenDegree.ChoiceCut13 (9632) ended, peak working set 2.46 GiB, min available 1.43 GiB
+Compiler 3048 working-set limit 2323 MiB
+Compiler 3048 working-set limit 2552 MiB
+HiddenDegree.CutChoiceCache (3048) ended, peak working set 1.34 GiB, min available 2.53 GiB
+Compiler 18488 working-set limit 2341 MiB
+Compiler 18488 working-set limit 2584 MiB
+HiddenDegree.ChoiceCut14 (18488) ended, peak working set 1.57 GiB, min available 2.33 GiB
+Compiler 18572 working-set limit 2340 MiB
+Compiler 18572 working-set limit 2558 MiB
+HiddenDegree.ChoiceCut15 (18572) ended, peak working set 1.61 GiB, min available 2.27 GiB
+Compiler 3492 working-set limit 2344 MiB
+Compiler 3492 working-set limit 2524 MiB
+HiddenDegree.ChoiceCut16 (3492) ended, peak working set 1.70 GiB, min available 2.16 GiB
+Compiler 10996 working-set limit 2318 MiB
+HiddenDegree.MaskShortestPaths (10996) ended, peak working set 1.33 GiB, min available 2.36 GiB
+Compiler 4036 working-set limit 2380 MiB
+HiddenDegree.SectionFive (4036) ended, peak working set 1.33 GiB, min available 2.59 GiB
+Compiler 21308 working-set limit 2373 MiB
+Compiler 21308 working-set limit 2598 MiB
+HiddenDegree.PrimitiveLanes (21308) ended, peak working set 1.41 GiB, min available 2.52 GiB
+Compiler 24096 working-set limit 2377 MiB
+HiddenDegree.PrimitiveTreeFamily (24096) ended, peak working set 1.73 GiB, min available 1.97 GiB
+Compiler 7852 working-set limit 2152 MiB
+Compiler 7852 working-set limit 2314 MiB
+HiddenDegree.ChoiceCut17 (7852) ended, peak working set 1.83 GiB, min available 1.93 GiB
+Compiler 18376 working-set limit 2206 MiB
+Compiler 18376 working-set limit 2425 MiB
+HiddenDegree.ChoiceCut18 (18376) ended, peak working set 1.95 GiB, min available 1.87 GiB
+Compiler 15700 working-set limit 2173 MiB
+Compiler 15700 working-set limit 2445 MiB
+HiddenDegree.ChoiceCut19Group0 (15700) ended, peak working set 2.03 GiB, min available 1.74 GiB
+Compiler 9036 working-set limit 2308 MiB
+Compiler 9036 working-set limit 2528 MiB
+HiddenDegree.ChoiceCut19Group2 (9036) ended, peak working set 2.04 GiB, min available 1.84 GiB
+Compiler 7388 working-set limit 2288 MiB
+Compiler 7388 working-set limit 2584 MiB
+HiddenDegree.ChoiceCut19 (7388) ended, peak working set 1.31 GiB, min available 2.60 GiB
+Compiler 18980 working-set limit 2156 MiB
+Compiler 18980 working-set limit 2560 MiB
+HiddenDegree.ChoiceCut20Group0 (18980) ended, peak working set 2.12 GiB, min available 1.82 GiB
+Compiler 12320 working-set limit 2406 MiB
+Compiler 12320 working-set limit 2607 MiB
+HiddenDegree.ChoiceCut20Group2 (12320) ended, peak working set 2.14 GiB, min available 1.79 GiB
+Compiler 13256 working-set limit 2359 MiB
+Compiler 13256 working-set limit 2582 MiB
+HiddenDegree.ChoiceCut20Group4 (13256) ended, peak working set 2.14 GiB, min available 1.81 GiB
+Compiler 3140 working-set limit 2356 MiB
+Compiler 3140 working-set limit 2568 MiB
+Compiler 3140 working-set limit 2433 MiB
+Compiler 3140 working-set limit 2643 MiB
+HiddenDegree.ChoiceCut20Group6 (3140) ended, peak working set 2.17 GiB, min available 1.80 GiB
+Compiler 4084 working-set limit 2438 MiB
+Compiler 4084 working-set limit 2649 MiB
+HiddenDegree.ChoiceCut20 (4084) ended, peak working set 1.31 GiB, min available 2.64 GiB
+Compiler 23204 working-set limit 2387 MiB
+Compiler 23204 working-set limit 2622 MiB
+Compiler 23204 working-set limit 2421 MiB
+Compiler 23204 working-set limit 2603 MiB
+HiddenDegree.ChoiceCut21Group0 (23204) ended, peak working set 2.20 GiB, min available 1.66 GiB
+Compiler 24140 working-set limit 2329 MiB
+Compiler 24140 working-set limit 2494 MiB
+Compiler 24140 working-set limit 2352 MiB
+HiddenDegree.ChoiceCut21Group2 (24140) ended, peak working set 2.24 GiB, min available 1.46 GiB
+Compiler 25724 working-set limit 2138 MiB
+Compiler 25724 working-set limit 2347 MiB
+HiddenDegree.ChoiceCut21Group4 (25724) ended, peak working set 2.23 GiB, min available 1.55 GiB
+Compiler 3008 working-set limit 2195 MiB
+Compiler 3008 working-set limit 2452 MiB
+Compiler 3008 working-set limit 2591 MiB
+HiddenDegree.ChoiceCut21Group6 (3008) ended, peak working set 2.24 GiB, min available 1.70 GiB
+Compiler 22196 working-set limit 2344 MiB
+Compiler 22196 working-set limit 2554 MiB
+HiddenDegree.ChoiceCut21Group8 (22196) ended, peak working set 2.23 GiB, min available 1.72 GiB
+Compiler 3476 working-set limit 2380 MiB
+Compiler 3476 working-set limit 2572 MiB
+Compiler 3476 working-set limit 2405 MiB
+Compiler 3476 working-set limit 2572 MiB
+HiddenDegree.ChoiceCut21Group10 (3476) ended, peak working set 2.24 GiB, min available 1.62 GiB
+Compiler 10764 working-set limit 2366 MiB
+Compiler 10764 working-set limit 2579 MiB
+HiddenDegree.ChoiceCut21Group12 (10764) ended, peak working set 2.24 GiB, min available 1.67 GiB
+Compiler 21172 working-set limit 2323 MiB
+Compiler 21172 working-set limit 2505 MiB
+HiddenDegree.ChoiceCut21Group14 (21172) ended, peak working set 2.25 GiB, min available 1.64 GiB
+Compiler 20924 working-set limit 2299 MiB
+Compiler 20924 working-set limit 2505 MiB
+HiddenDegree.ChoiceCut21 (20924) ended, peak working set 1.32 GiB, min available 2.51 GiB
+Compiler 22756 working-set limit 1938 MiB
+Compiler 22756 working-set limit 2568 MiB
+HiddenDegree.ChoiceCut22Group0 (22756) ended, peak working set 2.31 GiB, min available 1.66 GiB
+Compiler 21420 working-set limit 2389 MiB
+Compiler 21420 working-set limit 2672 MiB
+HiddenDegree.ChoiceCut22Group2 (21420) ended, peak working set 2.34 GiB, min available 1.64 GiB
+Compiler 10204 working-set limit 2420 MiB
+Compiler 10204 working-set limit 2625 MiB
+HiddenDegree.ChoiceCut22Group4 (10204) ended, peak working set 2.35 GiB, min available 1.57 GiB
+Compiler 10764 working-set limit 2188 MiB
+Compiler 10764 working-set limit 2433 MiB
+HiddenDegree.ChoiceCut22Group6 (10764) ended, peak working set 2.36 GiB, min available 1.43 GiB
+Compiler 18384 working-set limit 2256 MiB
+Compiler 18384 working-set limit 2494 MiB
+HiddenDegree.ChoiceCut22Group8 (18384) ended, peak working set 2.31 GiB, min available 1.63 GiB
+Compiler 23948 working-set limit 2818 MiB
+Compiler 23948 working-set limit 2519 MiB
+Compiler 23948 working-set limit 1841 MiB
+Compiler 23948 working-set limit 1139 MiB
+Compiler 23948 working-set limit 328 MiB
+Compiler 23948 working-set limit 192 MiB
+Trimmed compiler 23948 for physical headroom.
+Compiler 23948 working-set limit 704 MiB
+Compiler 23948 working-set limit 192 MiB
+Trimmed compiler 23948 for physical headroom.
+HiddenDegree.ChoiceCut22Group10 (23948) ended, peak working set 1.80 GiB, min available 0.48 GiB
+Compiler 25076 working-set limit 192 MiB
+Compiler 25076 working-set limit 477 MiB
+Compiler 25076 working-set limit 811 MiB
+Compiler 25076 working-set limit 1088 MiB
+Compiler 25076 working-set limit 1387 MiB
+Compiler 25076 working-set limit 1245 MiB
+Compiler 25076 working-set limit 1389 MiB
+Compiler 25076 working-set limit 1171 MiB
+HiddenDegree.ChoiceCut22Group12 (25076) ended, peak working set 1.36 GiB, min available 1.14 GiB
+Compiler 9276 working-set limit 1105 MiB
+Compiler 9276 working-set limit 1332 MiB
+Compiler 9276 working-set limit 1204 MiB
+HiddenDegree.ChoiceCut22Group14 (9276) ended, peak working set 1.30 GiB, min available 1.21 GiB
+Compiler 2060 working-set limit 1278 MiB
+Compiler 2060 working-set limit 1552 MiB
+HiddenDegree.ChoiceCut22Group16 (2060) ended, peak working set 1.52 GiB, min available 1.26 GiB
+Compiler 3088 working-set limit 1091 MiB
+Compiler 3088 working-set limit 1225 MiB
+HiddenDegree.ChoiceCut22Group18 (3088) ended, peak working set 1.20 GiB, min available 1.18 GiB
+Compiler 3856 working-set limit 1225 MiB
+HiddenDegree.ChoiceCut22Group20 (3856) ended, peak working set 1.20 GiB, min available 1.22 GiB
+Compiler 26964 working-set limit 1100 MiB
+Compiler 26964 working-set limit 858 MiB
+Compiler 26964 working-set limit 1066 MiB
+Compiler 26964 working-set limit 1254 MiB
+HiddenDegree.ChoiceCut22Group22 (26964) ended, peak working set 1.07 GiB, min available 1.13 GiB
+Compiler 1124 working-set limit 1253 MiB
+Compiler 1124 working-set limit 1548 MiB
+Compiler 1124 working-set limit 1285 MiB
+HiddenDegree.ChoiceCut22Group24 (1124) ended, peak working set 1.51 GiB, min available 1.12 GiB
+Compiler 1768 working-set limit 1247 MiB
+Compiler 1768 working-set limit 1508 MiB
+Compiler 1768 working-set limit 1339 MiB
+HiddenDegree.ChoiceCut22Group26 (1768) ended, peak working set 1.47 GiB, min available 1.20 GiB
+Compiler 14176 working-set limit 1257 MiB
+Compiler 14176 working-set limit 1703 MiB
+Compiler 14176 working-set limit 1509 MiB
+Compiler 14176 working-set limit 1379 MiB
+HiddenDegree.ChoiceCut22Group28 (14176) ended, peak working set 1.66 GiB, min available 1.20 GiB
+Compiler 23672 working-set limit 1317 MiB
+Compiler 23672 working-set limit 1595 MiB
+Compiler 23672 working-set limit 1448 MiB
+HiddenDegree.ChoiceCut22Group30 (23672) ended, peak working set 1.56 GiB, min available 1.24 GiB
+Compiler 11728 working-set limit 1274 MiB
+Compiler 11728 working-set limit 1556 MiB
+HiddenDegree.ChoiceCut22 (11728) ended, peak working set 1.33 GiB, min available 1.64 GiB
+Compiler 23672 working-set limit 1345 MiB
+Compiler 23672 working-set limit 1761 MiB
+HiddenDegree.CutExtremaTable (23672) ended, peak working set 1.34 GiB, min available 1.75 GiB
+Compiler 17644 working-set limit 1472 MiB
+Compiler 17644 working-set limit 1641 MiB
+HiddenDegree.CertificateArithmetic (17644) ended, peak working set 1.35 GiB, min available 1.55 GiB
+Compiler 23228 working-set limit 1322 MiB
+Compiler 23228 working-set limit 1169 MiB
+HiddenDegree.ContinuousEventLevels (23228) ended, peak working set 1.14 GiB, min available 1.35 GiB
+Compiler 20832 working-set limit 768 MiB
+Compiler 20832 working-set limit 913 MiB
+Compiler 20832 working-set limit 753 MiB
+HiddenDegree (20832) ended, peak working set 0.89 GiB, min available 1.16 GiB
+build: exit 0
+Compiler 22340 working-set limit 891 MiB
+Compiler 22340 working-set limit 1279 MiB
+Compiler 22340 working-set limit 1426 MiB
+Compiler 22340 working-set limit 1603 MiB
+Compiler 22340 working-set limit 1474 MiB
+Compiler 22340 working-set limit 1314 MiB
+Compiler 22340 working-set limit 1454 MiB
+Compiler 22340 working-set limit 1216 MiB
+Compiler 22340 working-set limit 1560 MiB
+Compiler 22340 working-set limit 1708 MiB
+Compiler 22340 working-set limit 1518 MiB
+axioms (22340) ended, peak working set 1.27 GiB, min available 1.37 GiB
+axioms: exit 0
+Compiler 8816 working-set limit 1130 MiB
+kernel-replay (8816) ended, peak working set 0.29 GiB, min available 2.36 GiB
+Compiler 2292 working-set limit 1117 MiB
+kernel-replay (2292) ended, peak working set 0.29 GiB, min available 2.37 GiB
+Compiler 4236 working-set limit 1094 MiB
+kernel-replay (4236) ended, peak working set 0.29 GiB, min available 2.35 GiB
+Compiler 27436 working-set limit 1115 MiB
+kernel-replay (27436) ended, peak working set 0.28 GiB, min available 2.36 GiB
+Compiler 24944 working-set limit 1104 MiB
+kernel-replay (24944) ended, peak working set 0.28 GiB, min available 2.33 GiB
+Compiler 3860 working-set limit 1066 MiB
+kernel-replay (3860) ended, peak working set 0.28 GiB, min available 2.29 GiB
+Compiler 24872 working-set limit 1025 MiB
+kernel-replay (24872) ended, peak working set 0.28 GiB, min available 2.03 GiB
+Compiler 27140 working-set limit 1187 MiB
+kernel-replay (27140) ended, peak working set 0.28 GiB, min available 2.49 GiB
+Compiler 20096 working-set limit 1230 MiB
+kernel-replay (20096) ended, peak working set 0.28 GiB, min available 2.47 GiB
+Compiler 18292 working-set limit 1195 MiB
+kernel-replay (18292) ended, peak working set 0.28 GiB, min available 2.40 GiB
+Compiler 19828 working-set limit 1126 MiB
+kernel-replay (19828) ended, peak working set 0.28 GiB, min available 2.39 GiB
+Compiler 17940 working-set limit 1124 MiB
+kernel-replay (17940) ended, peak working set 0.28 GiB, min available 2.39 GiB
+Compiler 17768 working-set limit 1115 MiB
+kernel-replay (17768) ended, peak working set 0.28 GiB, min available 2.37 GiB
+Compiler 3764 working-set limit 1142 MiB
+kernel-replay (3764) ended, peak working set 0.28 GiB, min available 2.39 GiB
+Compiler 17652 working-set limit 1132 MiB
+kernel-replay (17652) ended, peak working set 0.29 GiB, min available 2.37 GiB
+Compiler 1732 working-set limit 1241 MiB
+kernel-replay (1732) ended, peak working set 0.29 GiB, min available 2.53 GiB
+Compiler 24080 working-set limit 1238 MiB
+kernel-replay (24080) ended, peak working set 0.28 GiB, min available 2.48 GiB
+Compiler 2232 working-set limit 1246 MiB
+Compiler 2232 working-set limit 976 MiB
+Compiler 2232 working-set limit 773 MiB
+Compiler 2232 working-set limit 981 MiB
+kernel-replay (2232) ended, peak working set 1.22 GiB, min available 1.11 GiB
+Compiler 14948 working-set limit 1234 MiB
+Compiler 14948 working-set limit 1448 MiB
+Compiler 14948 working-set limit 1243 MiB
+kernel-replay (14948) ended, peak working set 1.41 GiB, min available 0.97 GiB
+Compiler 5408 working-set limit 1398 MiB
+Compiler 5408 working-set limit 1586 MiB
+Compiler 5408 working-set limit 1276 MiB
+Compiler 5408 working-set limit 1006 MiB
+Compiler 5408 working-set limit 609 MiB
+Compiler 5408 working-set limit 1477 MiB
+Compiler 5408 working-set limit 1616 MiB
+Compiler 5408 working-set limit 1356 MiB
+Compiler 5408 working-set limit 1206 MiB
+Compiler 5408 working-set limit 921 MiB
+Compiler 5408 working-set limit 1079 MiB
+kernel-replay (5408) ended, peak working set 1.55 GiB, min available 0.90 GiB
+Compiler 21616 working-set limit 1599 MiB
+Compiler 21616 working-set limit 1757 MiB
+Compiler 21616 working-set limit 1614 MiB
+Compiler 21616 working-set limit 1255 MiB
+Compiler 21616 working-set limit 1409 MiB
+kernel-replay (21616) ended, peak working set 1.58 GiB, min available 1.02 GiB
+Compiler 4640 working-set limit 1585 MiB
+Compiler 4640 working-set limit 1733 MiB
+Compiler 4640 working-set limit 1518 MiB
+kernel-replay (4640) ended, peak working set 1.69 GiB, min available 1.21 GiB
+Compiler 3664 working-set limit 1401 MiB
+Compiler 3664 working-set limit 1758 MiB
+kernel-replay (3664) ended, peak working set 1.54 GiB, min available 1.57 GiB
+Compiler 22368 working-set limit 1557 MiB
+Compiler 22368 working-set limit 1779 MiB
+kernel-replay (22368) ended, peak working set 1.54 GiB, min available 1.59 GiB
+Compiler 13972 working-set limit 1577 MiB
+Compiler 13972 working-set limit 1710 MiB
+kernel-replay (13972) ended, peak working set 1.60 GiB, min available 1.33 GiB
+Compiler 15344 working-set limit 1551 MiB
+Compiler 15344 working-set limit 1750 MiB
+Compiler 15344 working-set limit 1595 MiB
+Compiler 15344 working-set limit 1422 MiB
+Compiler 15344 working-set limit 1159 MiB
+kernel-replay (15344) ended, peak working set 1.71 GiB, min available 1.20 GiB
+Compiler 8712 working-set limit 1532 MiB
+Compiler 8712 working-set limit 1690 MiB
+kernel-replay (8712) ended, peak working set 1.54 GiB, min available 1.55 GiB
+Compiler 21220 working-set limit 1521 MiB
+kernel-replay (21220) ended, peak working set 1.49 GiB, min available 1.52 GiB
+Compiler 15332 working-set limit 1506 MiB
+Compiler 15332 working-set limit 1645 MiB
+kernel-replay (15332) ended, peak working set 1.55 GiB, min available 1.50 GiB
+Compiler 5916 working-set limit 1316 MiB
+Compiler 5916 working-set limit 1604 MiB
+kernel-replay (5916) ended, peak working set 1.57 GiB, min available 1.41 GiB
+Compiler 24664 working-set limit 1450 MiB
+Compiler 24664 working-set limit 1633 MiB
+kernel-replay (24664) ended, peak working set 1.59 GiB, min available 1.42 GiB
+Compiler 26928 working-set limit 1471 MiB
+Compiler 26928 working-set limit 1628 MiB
+Compiler 26928 working-set limit 1359 MiB
+Compiler 26928 working-set limit 1226 MiB
+Compiler 26928 working-set limit 1001 MiB
+Compiler 26928 working-set limit 1175 MiB
+Compiler 26928 working-set limit 1044 MiB
+Compiler 26928 working-set limit 1214 MiB
+Compiler 26928 working-set limit 1039 MiB
+Compiler 26928 working-set limit 1183 MiB
+Compiler 26928 working-set limit 940 MiB
+Compiler 26928 working-set limit 1177 MiB
+Compiler 26928 working-set limit 895 MiB
+Compiler 26928 working-set limit 1041 MiB
+Compiler 26928 working-set limit 1176 MiB
+Compiler 26928 working-set limit 1020 MiB
+Compiler 26928 working-set limit 1151 MiB
+Compiler 26928 working-set limit 1023 MiB
+Compiler 26928 working-set limit 1468 MiB
+Compiler 26928 working-set limit 192 MiB
+kernel-replay (26928) ended, peak working set 1.59 GiB, min available 0.68 GiB
+Compiler 10188 working-set limit 192 MiB
+Compiler 10188 working-set limit 423 MiB
+Compiler 10188 working-set limit 564 MiB
+Compiler 10188 working-set limit 707 MiB
+Compiler 10188 working-set limit 928 MiB
+Compiler 10188 working-set limit 1164 MiB
+Compiler 10188 working-set limit 987 MiB
+Compiler 10188 working-set limit 773 MiB
+Compiler 10188 working-set limit 1105 MiB
+Compiler 10188 working-set limit 963 MiB
+Compiler 10188 working-set limit 834 MiB
+Compiler 10188 working-set limit 982 MiB
+Compiler 10188 working-set limit 1118 MiB
+Compiler 10188 working-set limit 942 MiB
+Compiler 10188 working-set limit 761 MiB
+Compiler 10188 working-set limit 966 MiB
+Compiler 10188 working-set limit 1095 MiB
+Compiler 10188 working-set limit 904 MiB
+Compiler 10188 working-set limit 649 MiB
+Compiler 10188 working-set limit 830 MiB
+Compiler 10188 working-set limit 1000 MiB
+Compiler 10188 working-set limit 733 MiB
+Compiler 10188 working-set limit 563 MiB
+Compiler 10188 working-set limit 709 MiB
+kernel-replay (10188) ended, peak working set 0.99 GiB, min available 0.82 GiB
+Compiler 24508 working-set limit 1228 MiB
+Compiler 24508 working-set limit 1450 MiB
+Compiler 24508 working-set limit 1204 MiB
+Compiler 24508 working-set limit 885 MiB
+Compiler 24508 working-set limit 1041 MiB
+Compiler 24508 working-set limit 895 MiB
+Compiler 24508 working-set limit 1151 MiB
+Compiler 24508 working-set limit 1329 MiB
+Compiler 24508 working-set limit 1134 MiB
+Compiler 24508 working-set limit 926 MiB
+Compiler 24508 working-set limit 683 MiB
+Compiler 24508 working-set limit 524 MiB
+Compiler 24508 working-set limit 310 MiB
+Compiler 24508 working-set limit 506 MiB
+Compiler 24508 working-set limit 681 MiB
+Compiler 24508 working-set limit 372 MiB
+Compiler 24508 working-set limit 612 MiB
+Compiler 24508 working-set limit 742 MiB
+Compiler 24508 working-set limit 881 MiB
+Compiler 24508 working-set limit 1047 MiB
+Compiler 24508 working-set limit 1185 MiB
+Compiler 24508 working-set limit 1044 MiB
+Compiler 24508 working-set limit 863 MiB
+Compiler 24508 working-set limit 671 MiB
+kernel-replay (24508) ended, peak working set 1.42 GiB, min available 0.94 GiB
+Compiler 13100 working-set limit 1245 MiB
+Compiler 13100 working-set limit 1375 MiB
+kernel-replay (13100) ended, peak working set 0.28 GiB, min available 2.44 GiB
+Compiler 15400 working-set limit 1222 MiB
+kernel-replay (15400) ended, peak working set 0.28 GiB, min available 2.45 GiB
+Compiler 24404 working-set limit 1148 MiB
+kernel-replay (24404) ended, peak working set 0.28 GiB, min available 2.41 GiB
+Compiler 21212 working-set limit 1165 MiB
+kernel-replay (21212) ended, peak working set 0.28 GiB, min available 2.30 GiB
+Compiler 3104 working-set limit 1036 MiB
+kernel-replay (3104) ended, peak working set 0.28 GiB, min available 2.27 GiB
+Compiler 27500 working-set limit 1073 MiB
+kernel-replay (27500) ended, peak working set 0.28 GiB, min available 2.32 GiB
+Compiler 11984 working-set limit 1064 MiB
+kernel-replay (11984) ended, peak working set 0.28 GiB, min available 2.32 GiB
+Compiler 25852 working-set limit 1059 MiB
+kernel-replay (25852) ended, peak working set 0.28 GiB, min available 2.27 GiB
+Compiler 23216 working-set limit 1035 MiB
+kernel-replay (23216) ended, peak working set 0.28 GiB, min available 2.25 GiB
+Compiler 2168 working-set limit 1023 MiB
+kernel-replay (2168) ended, peak working set 0.28 GiB, min available 2.26 GiB
+Compiler 21580 working-set limit 996 MiB
+kernel-replay (21580) ended, peak working set 0.28 GiB, min available 2.28 GiB
+Compiler 21424 working-set limit 1031 MiB
+kernel-replay (21424) ended, peak working set 0.28 GiB, min available 2.29 GiB
+Compiler 11000 working-set limit 957 MiB
+kernel-replay (11000) ended, peak working set 0.28 GiB, min available 2.29 GiB
+Compiler 1804 working-set limit 990 MiB
+kernel-replay (1804) ended, peak working set 0.28 GiB, min available 2.26 GiB
+Compiler 26384 working-set limit 1121 MiB
+kernel-replay (26384) ended, peak working set 0.28 GiB, min available 2.36 GiB
+Compiler 11596 working-set limit 1086 MiB
+kernel-replay (11596) ended, peak working set 0.28 GiB, min available 2.34 GiB
+Compiler 12348 working-set limit 1065 MiB
+kernel-replay (12348) ended, peak working set 0.28 GiB, min available 2.31 GiB
+kernel-replay: exit 0
+Verified 444 modules and 3102 named axiom reports.
+elapsed 48623.9s
+exit code 0

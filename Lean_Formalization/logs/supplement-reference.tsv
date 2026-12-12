@@ -1,0 +1,97 @@
+reference	reference line	meaning	matched numbers	Lean source	source line	local declaration
+enumeration.csv	2	cap, exact odd, exact even, even without one, number without one, cumulative D	1 1 0 0 0 1	HiddenDegree/CensusSmall.lean	16	row_1
+enumeration.csv	3	cap, exact odd, exact even, even without one, number without one, cumulative D	2 0 2 0 0 2	HiddenDegree/CensusSmall.lean	23	row_2
+enumeration.csv	4	cap, exact odd, exact even, even without one, number without one, cumulative D	3 3 0 0 0 3	HiddenDegree/CensusSmall.lean	39	row_3
+enumeration.csv	5	cap, exact odd, exact even, even without one, number without one, cumulative D	4 0 4 4 1 4	HiddenDegree/CensusSmall.lean	46	row_4
+enumeration.csv	6	cap, exact odd, exact even, even without one, number without one, cumulative D	5 7 0 0 0 7	HiddenDegree/CensusSmall.lean	59	row_5
+enumeration.csv	7	cap, exact odd, exact even, even without one, number without one, cumulative D	6 0 8 6 3 8	HiddenDegree/CensusSmall.lean	66	row_6
+enumeration.csv	8	cap, exact odd, exact even, even without one, number without one, cumulative D	7 9 0 0 0 9	HiddenDegree/CensusSmall.lean	79	row_7
+enumeration.csv	9	cap, exact odd, exact even, even without one, number without one, cumulative D	8 0 10 10 10 10	HiddenDegree/CensusSmall.lean	86	row_8
+enumeration.csv	10	cap, exact odd, exact even, even without one, number without one, cumulative D	9 15 0 0 0 15	HiddenDegree/CensusSmall.lean	99	row_9
+enumeration.csv	11	cap, exact odd, exact even, even without one, number without one, cumulative D	10 0 16 16 44 16	HiddenDegree/CensusSmall.lean	106	row_10
+enumeration.csv	12	cap, exact odd, exact even, even without one, number without one, cumulative D	11 25 0 0 0 25	HiddenDegree/CensusSmall.lean	119	row_11
+enumeration.csv	13	cap, exact odd, exact even, even without one, number without one, cumulative D	12 0 26 26 188 26	HiddenDegree/CensusSmall.lean	126	row_12
+enumeration.csv	14	cap, exact odd, exact even, even without one, number without one, cumulative D	13 37 0 0 0 37	HiddenDegree/CensusSmall.lean	139	row_13
+enumeration.csv	15	cap, exact odd, exact even, even without one, number without one, cumulative D	14 0 38 30 740 38	HiddenDegree/CensusSmall.lean	146	row_14
+enumeration.csv	16	cap, exact odd, exact even, even without one, number without one, cumulative D	15 43 0 0 0 43	HiddenDegree/CensusSmall.lean	159	row_15
+enumeration.csv	17	cap, exact odd, exact even, even without one, number without one, cumulative D	16 0 44 44 2931 44	HiddenDegree/CensusSmall.lean	166	row_16
+enumeration.csv	18	cap, exact odd, exact even, even without one, number without one, cumulative D	17 55 0 0 0 55	HiddenDegree/CensusSmall.lean	179	row_17
+enumeration.csv	19	cap, exact odd, exact even, even without one, number without one, cumulative D	18 0 56 52 11597 56	HiddenDegree/CensusSmall.lean	186	row_18
+enumeration.csv	20	cap, exact odd, exact even, even without one, number without one, cumulative D	19 69 0 0 0 69	HiddenDegree/CensusMedium.lean	18	row_19
+enumeration.csv	21	cap, exact odd, exact even, even without one, number without one, cumulative D	20 0 70 62 45272 70	HiddenDegree/CensusMedium.lean	25	row_20
+enumeration.csv	22	cap, exact odd, exact even, even without one, number without one, cumulative D	21 77 0 0 0 77	HiddenDegree/CensusMedium.lean	38	row_21
+enumeration.csv	23	cap, exact odd, exact even, even without one, number without one, cumulative D	22 0 78 74 179583 78	HiddenDegree/CensusMedium.lean	45	row_22
+enumeration.csv	24	cap, exact odd, exact even, even without one, number without one, cumulative D	23 95 0 0 0 95	HiddenDegree/CensusMedium.lean	58	row_23
+enumeration.csv	25	cap, exact odd, exact even, even without one, number without one, cumulative D	24 0 96 90 704211 96	HiddenDegree/CensusMedium.lean	65	row_24
+enumeration.csv	26	cap, exact odd, exact even, even without one, number without one, cumulative D	25 103 0 0 0 103	HiddenDegree/CensusLarge.lean	16	row_25
+enumeration.csv	27	cap, exact odd, exact even, even without one, number without one, cumulative D	26 0 108 108 2763502 108	HiddenDegree/CensusLarge.lean	22	row_26
+cut_extrema.csv	2	radius, total, peak, total witness mask, peak witness mask	1 1 1 7 7	HiddenDegree/CutTableWitnesses.lean	22	row_1
+cut_extrema.csv	3	radius, total, peak, total witness mask, peak witness mask	2 2 1 21 21	HiddenDegree/CutTableWitnesses.lean	23	row_2
+cut_extrema.csv	4	radius, total, peak, total witness mask, peak witness mask	3 4 2 79 79	HiddenDegree/CutTableWitnesses.lean	24	row_3
+cut_extrema.csv	5	radius, total, peak, total witness mask, peak witness mask	4 8 2 495 319	HiddenDegree/CutTableWitnesses.lean	25	row_4
+cut_extrema.csv	6	radius, total, peak, total witness mask, peak witness mask	5 10 3 1127 1135	HiddenDegree/CutTableWitnesses.lean	26	row_5
+cut_extrema.csv	7	radius, total, peak, total witness mask, peak witness mask	6 18 3 7919 4543	HiddenDegree/CutTableWitnesses.lean	27	row_6
+cut_extrema.csv	8	radius, total, peak, total witness mask, peak witness mask	7 20 4 19391 17145	HiddenDegree/CutTableWitnesses.lean	28	row_7
+cut_extrema.csv	9	radius, total, peak, total witness mask, peak witness mask	8 32 4 126703 68591	HiddenDegree/CutTableWitnesses.lean	29	row_8
+cut_extrema.csv	10	radius, total, peak, total witness mask, peak witness mask	9 34 5 310207 265977	HiddenDegree/CutTableWitnesses.lean	30	row_9
+cut_extrema.csv	11	radius, total, peak, total witness mask, peak witness mask	10 50 5 2027247 1063919	HiddenDegree/CutTableWitnesses.lean	31	row_10
+cut_extrema.csv	12	radius, total, peak, total witness mask, peak witness mask	11 52 6 4963263 4239281	HiddenDegree/CutTableWitnesses.lean	32	row_11
+cut_extrema.csv	13	radius, total, peak, total witness mask, peak witness mask	12 72 6 32435951 16957167	HiddenDegree/CutTableWitnesses.lean	33	row_12
+cut_extrema.csv	14	radius, total, peak, total witness mask, peak witness mask	13 74 7 79412159 67301297	HiddenDegree/CutTableWitnesses.lean	34	row_13
+cut_extrema.csv	15	radius, total, peak, total witness mask, peak witness mask	14 98 7 518975215 269205231	HiddenDegree/CutTableWitnesses.lean	35	row_14
+cut_extrema.csv	16	radius, total, peak, total witness mask, peak witness mask	15 100 8 1270594495 1076558737	HiddenDegree/CutTableWitnesses.lean	36	row_15
+cut_extrema.csv	17	radius, total, peak, total witness mask, peak witness mask	16 128 8 8303603439 4306235119	HiddenDegree/CutTableWitnesses.lean	37	row_16
+cut_extrema.csv	18	radius, total, peak, total witness mask, peak witness mask	17 130 9 20329511871 17191336849	HiddenDegree/CutTableWitnesses.lean	38	row_17
+cut_extrema.csv	19	radius, total, peak, total witness mask, peak witness mask	18 162 9 132857655023 68765347567	HiddenDegree/CutTableWitnesses.lean	39	row_18
+cut_extrema.csv	20	radius, total, peak, total witness mask, peak witness mask	19 164 10 325272189887 275057195793	HiddenDegree/CutTableWitnesses.lean	40	row_19
+cut_extrema.csv	21	radius, total, peak, total witness mask, peak witness mask	20 200 10 2125722480367 1100228783855	HiddenDegree/CutTableWitnesses.lean	41	row_20
+cut_extrema.csv	22	radius, total, peak, total witness mask, peak witness mask	21 202 11 5204355038143 4398766865169	HiddenDegree/CutTableWitnesses.lean	42	row_21
+cut_extrema.csv	23	radius, total, peak, total witness mask, peak witness mask	22 242 11 34011559685871 17595067461359	HiddenDegree/CutTableWitnesses.lean	43	row_22
+independent.txt	1	total spectra of the stated parity	2752570	HiddenDegree/CapTwentyFive.lean	119	spectrum_count
+independent.txt	2	total spectra of the stated parity	6460652	HiddenDegree/CapTwentySixCounts.lean	10	spectrum_count
+independent.txt	3	two reference maxima compared to the polynomial extremum	1 1 1	HiddenDegree/CensusSmall.lean	16	row_1
+independent.txt	4	two reference maxima compared to the polynomial extremum	2 2 2	HiddenDegree/CensusSmall.lean	23	row_2
+independent.txt	5	two reference maxima compared to the polynomial extremum	3 3 3	HiddenDegree/CensusSmall.lean	39	row_3
+independent.txt	6	two reference maxima compared to the polynomial extremum	4 4 4	HiddenDegree/CensusSmall.lean	46	row_4
+independent.txt	7	two reference maxima compared to the polynomial extremum	5 7 7	HiddenDegree/CensusSmall.lean	59	row_5
+independent.txt	8	two reference maxima compared to the polynomial extremum	6 8 8	HiddenDegree/CensusSmall.lean	66	row_6
+independent.txt	9	two reference maxima compared to the polynomial extremum	7 9 9	HiddenDegree/CensusSmall.lean	79	row_7
+independent.txt	10	two reference maxima compared to the polynomial extremum	8 10 10	HiddenDegree/CensusSmall.lean	86	row_8
+independent.txt	11	two reference maxima compared to the polynomial extremum	9 15 15	HiddenDegree/CensusSmall.lean	99	row_9
+independent.txt	12	two reference maxima compared to the polynomial extremum	10 16 16	HiddenDegree/CensusSmall.lean	106	row_10
+independent.txt	13	two reference maxima compared to the polynomial extremum	11 25 25	HiddenDegree/CensusSmall.lean	119	row_11
+independent.txt	14	two reference maxima compared to the polynomial extremum	12 26 26	HiddenDegree/CensusSmall.lean	126	row_12
+independent.txt	15	two reference maxima compared to the polynomial extremum	13 37 37	HiddenDegree/CensusSmall.lean	139	row_13
+independent.txt	16	two reference maxima compared to the polynomial extremum	14 38 38	HiddenDegree/CensusSmall.lean	146	row_14
+independent.txt	17	two reference maxima compared to the polynomial extremum	15 43 43	HiddenDegree/CensusSmall.lean	159	row_15
+independent.txt	18	two reference maxima compared to the polynomial extremum	16 44 44	HiddenDegree/CensusSmall.lean	166	row_16
+independent.txt	19	two reference maxima compared to the polynomial extremum	17 55 55	HiddenDegree/CensusSmall.lean	179	row_17
+independent.txt	20	two reference maxima compared to the polynomial extremum	18 56 56	HiddenDegree/CensusSmall.lean	186	row_18
+independent.txt	21	two reference maxima compared to the polynomial extremum	19 69 69	HiddenDegree/CensusMedium.lean	18	row_19
+independent.txt	22	two reference maxima compared to the polynomial extremum	20 70 70	HiddenDegree/CensusMedium.lean	25	row_20
+independent.txt	23	two reference maxima compared to the polynomial extremum	21 77 77	HiddenDegree/CensusMedium.lean	38	row_21
+independent.txt	24	two reference maxima compared to the polynomial extremum	22 78 78	HiddenDegree/CensusMedium.lean	45	row_22
+independent.txt	25	two reference maxima compared to the polynomial extremum	23 95 95	HiddenDegree/CensusMedium.lean	58	row_23
+independent.txt	26	two reference maxima compared to the polynomial extremum	24 96 96	HiddenDegree/CensusMedium.lean	65	row_24
+independent.txt	27	two reference maxima compared to the polynomial extremum	25 103 103	HiddenDegree/CensusLarge.lean	16	row_25
+independent.txt	28	two reference maxima compared to the polynomial extremum	26 108 108	HiddenDegree/CensusLarge.lean	22	row_26
+witnesses.txt	1	cap, degree, actual labels	25 103 1 3 6 7 9 10 12 17 19 23 25	HiddenDegree/ExtremalWitnesses.lean	76	oddCounts
+witnesses.txt	2	cap, degree, actual labels	26 108 0 2 4 7 8 13 14 17 18 24 26	HiddenDegree/ExtremalWitnesses.lean	77	evenCounts
+certificates.txt	1	nontrivial prefix count	258	HiddenDegree/RootedPrefix7.lean	20	total
+certificates.txt	3	degree limit and support count	8 38	HiddenDegree/CriticalOrderSupports.lean	61	direct_census
+certificates.txt	6	height and maximum total	1 1	HiddenDegree/CutTableWitnesses.lean	22	row_1
+certificates.txt	7	height and maximum total	2 2	HiddenDegree/CutTableWitnesses.lean	23	row_2
+certificates.txt	8	height and maximum total	3 4	HiddenDegree/CutTableWitnesses.lean	24	row_3
+certificates.txt	9	height and maximum total	4 8	HiddenDegree/CutTableWitnesses.lean	25	row_4
+certificates.txt	10	height and maximum total	5 10	HiddenDegree/CutTableWitnesses.lean	26	row_5
+certificates.txt	11	height and maximum total	6 18	HiddenDegree/CutTableWitnesses.lean	27	row_6
+certificates.txt	12	height and maximum total	7 20	HiddenDegree/CutTableWitnesses.lean	28	row_7
+certificates.txt	13	two exact degrees and defect	26249 52490 26240	HiddenDegree/LadderExactDegrees.lean	39	Grid1x2.exact_degrees
+certificates.txt	14	dimension, side, size, cap, path length, certified defect bound	1 2 2 26250 13120 26216	HiddenDegree/LadderSixRows.lean	38	grid_1_2
+certificates.txt	15	two exact degrees and defect	152073 229770 77696	HiddenDegree/LadderExactDegrees.lean	81	Grid1x3.exact_degrees
+certificates.txt	16	dimension, side, size, cap, path length, certified defect bound	1 3 3 77706 76032 77656	HiddenDegree/LadderSixRows.lean	41	grid_1_3
+certificates.txt	17	two exact degrees and defect	550793 919434 368640	HiddenDegree/LadderExactDegrees.lean	131	Grid2x2.exact_degrees
+certificates.txt	18	dimension, side, size, cap, path length, certified defect bound	2 2 4 186890 275392 368584	HiddenDegree/LadderSixRows.lean	44	grid_2_2
+certificates.txt	19	dimension, side, size, cap, path length, certified defect bound	2 4 16 2813194 20238144 21626632	HiddenDegree/LadderSixRows.lean	47	grid_2_4
+certificates.txt	20	dimension, side, size, cap, path length, certified defect bound	3 3 27 8001162 100555776 100726744	HiddenDegree/LadderSixRows.lean	50	grid_3_3
+certificates.txt	21	dimension, side, size, cap, path length, certified defect bound	3 8 512 1089190794 258521431616 259040206856	HiddenDegree/LadderSixRows.lean	53	grid_3_8

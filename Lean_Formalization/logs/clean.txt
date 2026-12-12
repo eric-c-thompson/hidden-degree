@@ -1,0 +1,5 @@
+2026-12-11T14:21:12.648802+00:00
+$ lake clean HiddenDegree
+
+exit code 0
+elapsed 10.3s

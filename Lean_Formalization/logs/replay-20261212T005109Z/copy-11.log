@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" compare HiddenDegree.GridSaturation 7 HiddenDegree.RootedTransfer 2
+REPLAY {"event":"copy","first":"HiddenDegree.GridSaturation","name":"HiddenDegree.PositiveDefect.defect.congr_simp","second":"HiddenDegree.RootedTransfer"}
+
+exit code 0

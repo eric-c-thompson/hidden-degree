@@ -1,0 +1,15 @@
+HiddenDegree.Cap23Rows0
+HiddenDegree.Cap23Rows5
+HiddenDegree.Cap23Rows10
+HiddenDegree.Cap23Rows15
+HiddenDegree.Cap23Rows20
+HiddenDegree.Cap23Rows25
+HiddenDegree.Cap23Rows30
+HiddenDegree.Cap23Rows35
+HiddenDegree.Cap23Rows40
+HiddenDegree.Cap23Rows45
+HiddenDegree.CapTwentyThree
+HiddenDegree.Cap24Data0
+HiddenDegree.Cap24Data17
+HiddenDegree.Cap24Data25
+HiddenDegree.Cap24Data33

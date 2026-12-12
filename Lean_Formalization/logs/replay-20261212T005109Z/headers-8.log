@@ -1,0 +1,32 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" imports "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\block-8.txt"
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Data0","HiddenDegree.Cap25Data14","HiddenDegree.Cap25Data21","HiddenDegree.Cap25Data27","HiddenDegree.Cap25Data33","HiddenDegree.Cap25Data39","HiddenDegree.Cap25Data45","HiddenDegree.Cap25Data49","HiddenDegree.ComputedRows","HiddenDegree.CachedTransitions","HiddenDegree.ThirteenEndpoints"],"logical":6,"module":"HiddenDegree.Cap25Tables","total":6}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows0","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows3","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows6","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows9","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows12","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows15","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows18","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows21","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows24","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows27","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows30","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows33","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows36","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows39","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows42","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows45","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":33,"module":"HiddenDegree.Cap25Rows48","total":33}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.Cap25Tables"],"logical":11,"module":"HiddenDegree.Cap25Rows51","total":11}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ComputedRows","HiddenDegree.SuccessiveCaps","HiddenDegree.ThirteenEndpoints","HiddenDegree.ParallelCount","HiddenDegree.CapTwentyFour","HiddenDegree.Cap25Rows0","HiddenDegree.Cap25Rows3","HiddenDegree.Cap25Rows6","HiddenDegree.Cap25Rows9","HiddenDegree.Cap25Rows12","HiddenDegree.Cap25Rows15","HiddenDegree.Cap25Rows18","HiddenDegree.Cap25Rows21","HiddenDegree.Cap25Rows24","HiddenDegree.Cap25Rows27","HiddenDegree.Cap25Rows30","HiddenDegree.Cap25Rows33","HiddenDegree.Cap25Rows36","HiddenDegree.Cap25Rows39","HiddenDegree.Cap25Rows42","HiddenDegree.Cap25Rows45","HiddenDegree.Cap25Rows48","HiddenDegree.Cap25Rows51"],"logical":21,"module":"HiddenDegree.CapTwentyFive","total":21}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ParallelCount"],"logical":2,"module":"HiddenDegree.CountHalves","total":2}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ParallelCount"],"logical":17,"module":"HiddenDegree.MissingOne","total":17}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.MissingOne","HiddenDegree.CapTwenty","Batteries.Tactic.OpenPrivate"],"logical":2,"module":"HiddenDegree.MissingOne20","total":2}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.MissingOne"],"logical":36,"module":"HiddenDegree.MissingDegrees","total":36}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.MissingDegrees","HiddenDegree.SuccessiveCaps","HiddenDegree.EmptyCap"],"logical":13,"module":"HiddenDegree.ExactMaximum","total":13}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ExactMaximum","HiddenDegree.SmallCaps","HiddenDegree.CapsNineToTwelve","HiddenDegree.CapsThirteenToSixteen","HiddenDegree.CapsSeventeenToEighteen","Batteries.Tactic.OpenPrivate"],"logical":43,"module":"HiddenDegree.CensusSmall","total":43}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.CensusSmall","HiddenDegree.CapNineteenCompact","HiddenDegree.CapTwenty","HiddenDegree.CapTwentyOne","HiddenDegree.CapTwentyTwo","HiddenDegree.CapTwentyThree","HiddenDegree.CapTwentyFour","Batteries.Tactic.OpenPrivate"],"logical":15,"module":"HiddenDegree.CensusMedium","total":15}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.ComputedRows","Batteries.Tactic.OpenPrivate"],"logical":4,"module":"HiddenDegree.RowSlice","total":4}
+REPLAY {"event":"header","imports":["Init","HiddenDegree.RowSlice"],"logical":1,"module":"HiddenDegree.Cap26Data0","total":1}
+
+exit code 0

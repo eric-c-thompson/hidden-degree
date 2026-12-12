@@ -1,0 +1,57 @@
+2026-12-12T00:51:09.564188+00:00
+$ C:\Users\ethom\AppData\Local\Programs\Python\Python313\python.exe -u scripts/replay_shards.py "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization" "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\clean-build.sha256" "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z" --size-mib 360 --modules 70
+Accepted headers-0
+Accepted headers-1
+Accepted headers-2
+Accepted headers-3
+Accepted headers-4
+Accepted headers-5
+Accepted headers-6
+Accepted headers-7
+Accepted headers-8
+Accepted headers-9
+Accepted headers-10
+Accepted headers-11
+Accepted headers-12
+Accepted headers-13
+Accepted headers-14
+Accepted headers-15
+Accepted headers-16
+Accepted replay-0
+Accepted replay-1
+Accepted replay-2
+Accepted replay-3
+Accepted replay-4
+Accepted replay-5
+Accepted replay-6
+Accepted replay-7
+Accepted replay-8
+Accepted replay-9
+Accepted replay-10
+Accepted replay-11
+Accepted replay-12
+Accepted replay-13
+Accepted replay-14
+Accepted replay-15
+Accepted replay-16
+Accepted copy-0
+Accepted copy-1
+Accepted copy-2
+Accepted copy-3
+Accepted copy-4
+Accepted copy-5
+Accepted copy-6
+Accepted copy-7
+Accepted copy-8
+Accepted copy-9
+Accepted copy-10
+Accepted copy-11
+Accepted copy-12
+Accepted copy-13
+Accepted copy-14
+Accepted copy-15
+Accepted copy-16
+Kernel replay accepted 10047 distinct project constants and 17 additional generated theorem copies in 17 ordered blocks covering 444 modules. Transitive axioms: ['Classical.choice', 'Quot.sound', 'propext'].
+
+exit code 0
+elapsed 10820.6s

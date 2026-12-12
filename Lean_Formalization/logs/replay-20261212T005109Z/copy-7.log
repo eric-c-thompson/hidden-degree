@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" compare HiddenDegree.WalkRealizability 0 HiddenDegree.FiniteEnumeration 3
+REPLAY {"event":"copy","first":"HiddenDegree.WalkRealizability","name":"HiddenDegree.Walk.endpoint.eq_2","second":"HiddenDegree.FiniteEnumeration"}
+
+exit code 0

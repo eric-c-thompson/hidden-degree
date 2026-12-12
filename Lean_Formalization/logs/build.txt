@@ -1,0 +1,2068 @@
+2026-12-11T14:21:23.027041+00:00
+$ C:\Users\ethom\AppData\Local\Programs\Python\Python313\python.exe -u scripts/serial_build.py --cleaned
+LEAN_NUM_THREADS=1
+$ lake --log-level=error build +HiddenDegree.PolynomialFibers:leanArts
+✔ [1343/1343] Built HiddenDegree.PolynomialFibers (19s)
+Build completed successfully (1343 jobs).
+target exit 0, elapsed 27.5s
+$ lake --log-level=error build +HiddenDegree.PolynomialParity:leanArts
+✔ [1971/1971] Built HiddenDegree.PolynomialParity (20s)
+Build completed successfully (1971 jobs).
+target exit 0, elapsed 29.4s
+$ lake --log-level=error build +HiddenDegree.CriticalLevels:leanArts
+✔ [2030/2030] Built HiddenDegree.CriticalLevels (20s)
+Build completed successfully (2030 jobs).
+target exit 0, elapsed 30.1s
+$ lake --log-level=error build +HiddenDegree.PolynomialOrientation:leanArts
+✔ [1972/1972] Built HiddenDegree.PolynomialOrientation (19s)
+Build completed successfully (1972 jobs).
+target exit 0, elapsed 28.5s
+$ lake --log-level=error build +HiddenDegree.PolynomialTails:leanArts
+✔ [2132/2132] Built HiddenDegree.PolynomialTails (30s)
+Build completed successfully (2132 jobs).
+target exit 0, elapsed 40.2s
+$ lake --log-level=error build +HiddenDegree.PolynomialMidpoint:leanArts
+✔ [2130/2130] Built HiddenDegree.PolynomialMidpoint (34s)
+Build completed successfully (2130 jobs).
+target exit 0, elapsed 44.5s
+$ lake --log-level=error build +HiddenDegree.Walk:leanArts
+✔ [2/2] Built HiddenDegree.Walk (7.8s)
+Build completed successfully (2 jobs).
+target exit 0, elapsed 12.0s
+$ lake --log-level=error build +HiddenDegree.CriticalJumps:leanArts
+✔ [2132/2132] Built HiddenDegree.CriticalJumps (23s)
+Build completed successfully (2132 jobs).
+target exit 0, elapsed 32.6s
+$ lake --log-level=error build +HiddenDegree.PolynomialSweep:leanArts
+✔ [2136/2136] Built HiddenDegree.PolynomialSweep (22s)
+Build completed successfully (2136 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.FigureTwo:leanArts
+✔ [3/3] Built HiddenDegree.FigureTwo (15s)
+Build completed successfully (3 jobs).
+target exit 0, elapsed 19.4s
+$ lake --log-level=error build +HiddenDegree.WalkRealizability:leanArts
+✔ [3/3] Built HiddenDegree.WalkRealizability (5.7s)
+Build completed successfully (3 jobs).
+target exit 0, elapsed 9.8s
+$ lake --log-level=error build +HiddenDegree.Parity:leanArts
+✔ [3/3] Built HiddenDegree.Parity (5.8s)
+Build completed successfully (3 jobs).
+target exit 0, elapsed 9.8s
+$ lake --log-level=error build +HiddenDegree.CollapseFamily:leanArts
+✔ [6/6] Built HiddenDegree.CollapseFamily (15s)
+Build completed successfully (6 jobs).
+target exit 0, elapsed 19.2s
+$ lake --log-level=error build +HiddenDegree.WalkLowerBound:leanArts
+✔ [3/3] Built HiddenDegree.WalkLowerBound (5.8s)
+Build completed successfully (3 jobs).
+target exit 0, elapsed 9.9s
+$ lake --log-level=error build +HiddenDegree.CollapseLower:leanArts
+✔ [8/8] Built HiddenDegree.CollapseLower (8.4s)
+Build completed successfully (8 jobs).
+target exit 0, elapsed 12.4s
+$ lake --log-level=error build +HiddenDegree.CollapseEuler:leanArts
+✔ [9/9] Built HiddenDegree.CollapseEuler (14s)
+Build completed successfully (9 jobs).
+target exit 0, elapsed 19.0s
+$ lake --log-level=error build +HiddenDegree.CollapseComparison:leanArts
+✔ [735/735] Built HiddenDegree.CollapseComparison (18s)
+Build completed successfully (735 jobs).
+target exit 0, elapsed 24.0s
+$ lake --log-level=error build +HiddenDegree.CompulsoryCrossings:leanArts
+✔ [730/730] Built HiddenDegree.CompulsoryCrossings (16s)
+Build completed successfully (730 jobs).
+target exit 0, elapsed 22.9s
+$ lake --log-level=error build +HiddenDegree.ExtremalWitnesses:leanArts
+✔ [4/4] Built HiddenDegree.ExtremalWitnesses (8.5s)
+Build completed successfully (4 jobs).
+target exit 0, elapsed 12.7s
+$ lake --log-level=error build +HiddenDegree.PolynomialBounds:leanArts
+✔ [2147/2147] Built HiddenDegree.PolynomialBounds (20s)
+Build completed successfully (2147 jobs).
+target exit 0, elapsed 30.3s
+$ lake --log-level=error build +HiddenDegree.CriticalGapPolynomial:leanArts
+✔ [2031/2031] Built HiddenDegree.CriticalGapPolynomial (21s)
+Build completed successfully (2031 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.SimplexRealization:leanArts
+✔ [1482/1482] Built HiddenDegree.SimplexRealization (19s)
+Build completed successfully (1482 jobs).
+target exit 0, elapsed 26.9s
+$ lake --log-level=error build +HiddenDegree.External.Scarf:leanArts
+✔ [888/888] Built HiddenDegree.External.Scarf (29s)
+Build completed successfully (888 jobs).
+target exit 0, elapsed 36.3s
+$ lake --log-level=error build +HiddenDegree.External.Brouwer:leanArts
+✔ [1554/1554] Built HiddenDegree.External.Brouwer (23s)
+Build completed successfully (1554 jobs).
+target exit 0, elapsed 31.3s
+$ lake --log-level=error build +HiddenDegree.GapRealization:leanArts
+✔ [2035/2035] Built HiddenDegree.GapRealization (21s)
+Build completed successfully (2035 jobs).
+target exit 0, elapsed 30.3s
+$ lake --log-level=error build +HiddenDegree.CriticalValueRealization:leanArts
+✔ [2036/2036] Built HiddenDegree.CriticalValueRealization (21s)
+Build completed successfully (2036 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.PolynomialExamples:leanArts
+✔ [1344/1344] Built HiddenDegree.PolynomialExamples (18s)
+Build completed successfully (1344 jobs).
+target exit 0, elapsed 26.0s
+$ lake --log-level=error build +HiddenDegree.CriticalMatching:leanArts
+✔ [4/4] Built HiddenDegree.CriticalMatching (6.1s)
+Build completed successfully (4 jobs).
+target exit 0, elapsed 10.2s
+$ lake --log-level=error build +HiddenDegree.CutMultiplicity:leanArts
+✔ [741/741] Built HiddenDegree.CutMultiplicity (17s)
+Build completed successfully (741 jobs).
+target exit 0, elapsed 23.9s
+$ lake --log-level=error build +HiddenDegree.MidpointGraphs:leanArts
+✔ [977/977] Built HiddenDegree.MidpointGraphs (18s)
+Build completed successfully (977 jobs).
+target exit 0, elapsed 24.7s
+$ lake --log-level=error build +HiddenDegree.IncreasingPaths:leanArts
+✔ [938/938] Built HiddenDegree.IncreasingPaths (17s)
+Build completed successfully (938 jobs).
+target exit 0, elapsed 23.6s
+$ lake --log-level=error build +HiddenDegree.SpanningTrees:leanArts
+✔ [1114/1114] Built HiddenDegree.SpanningTrees (19s)
+Build completed successfully (1114 jobs).
+target exit 0, elapsed 26.1s
+$ lake --log-level=error build +HiddenDegree.UniformTreeBound:leanArts
+✔ [1964/1964] Built HiddenDegree.UniformTreeBound (23s)
+Build completed successfully (1964 jobs).
+target exit 0, elapsed 32.2s
+$ lake --log-level=error build +HiddenDegree.ForcedCuts:leanArts
+✔ [742/742] Built HiddenDegree.ForcedCuts (16s)
+Build completed successfully (742 jobs).
+target exit 0, elapsed 23.1s
+$ lake --log-level=error build +HiddenDegree.ReachableHeights:leanArts
+✔ [743/743] Built HiddenDegree.ReachableHeights (16s)
+Build completed successfully (743 jobs).
+target exit 0, elapsed 22.9s
+$ lake --log-level=error build +HiddenDegree.EulerMultiset:leanArts
+✔ [748/748] Built HiddenDegree.EulerMultiset (18s)
+Build completed successfully (748 jobs).
+target exit 0, elapsed 24.8s
+$ lake --log-level=error build +HiddenDegree.BranchProfile:leanArts
+✔ [2133/2133] Built HiddenDegree.BranchProfile (21s)
+Build completed successfully (2133 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.EventProfile:leanArts
+✔ [812/812] Built HiddenDegree.EventProfile (18s)
+Build completed successfully (812 jobs).
+target exit 0, elapsed 24.9s
+$ lake --log-level=error build +HiddenDegree.OrderedRealization:leanArts
+✔ [2040/2040] Built HiddenDegree.OrderedRealization (22s)
+Build completed successfully (2040 jobs).
+target exit 0, elapsed 32.1s
+$ lake --log-level=error build +HiddenDegree.WalkRealization:leanArts
+✔ [2148/2148] Built HiddenDegree.WalkRealization (24s)
+Build completed successfully (2148 jobs).
+target exit 0, elapsed 34.0s
+$ lake --log-level=error build +HiddenDegree.RoutingUpper:leanArts
+✔ [2219/2219] Built HiddenDegree.RoutingUpper (23s)
+Build completed successfully (2219 jobs).
+target exit 0, elapsed 33.0s
+$ lake --log-level=error build +HiddenDegree.FigureTwoSamples:leanArts
+✔ [736/736] Built HiddenDegree.FigureTwoSamples (17s)
+Build completed successfully (736 jobs).
+target exit 0, elapsed 23.2s
+$ lake --log-level=error build +HiddenDegree.PolynomialConsequences:leanArts
+✔ [2160/2160] Built HiddenDegree.PolynomialConsequences (22s)
+Build completed successfully (2160 jobs).
+target exit 0, elapsed 32.0s
+$ lake --log-level=error build +HiddenDegree.ProgressionFreeStars:leanArts
+✔ [2222/2222] Built HiddenDegree.ProgressionFreeStars (22s)
+Build completed successfully (2222 jobs).
+target exit 0, elapsed 32.4s
+$ lake --log-level=error build +HiddenDegree.RoutingExtrema:leanArts
+✔ [2223/2223] Built HiddenDegree.RoutingExtrema (21s)
+Build completed successfully (2223 jobs).
+target exit 0, elapsed 31.7s
+$ lake --log-level=error build +HiddenDegree.Sensitivity:leanArts
+✔ [2222/2222] Built HiddenDegree.Sensitivity (21s)
+Build completed successfully (2222 jobs).
+target exit 0, elapsed 31.4s
+$ lake --log-level=error build +HiddenDegree.EvenShadow:leanArts
+✔ [2222/2222] Built HiddenDegree.EvenShadow (24s)
+Build completed successfully (2222 jobs).
+target exit 0, elapsed 33.8s
+$ lake --log-level=error build +HiddenDegree.NegativeDefect:leanArts
+✔ [2224/2224] Built HiddenDegree.NegativeDefect (22s)
+Build completed successfully (2224 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.FiniteEnumeration:leanArts
+✔ [3/3] Built HiddenDegree.FiniteEnumeration (6.6s)
+Build completed successfully (3 jobs).
+target exit 0, elapsed 10.7s
+$ lake --log-level=error build +HiddenDegree.MaskClosure:leanArts
+✔ [4/4] Built HiddenDegree.MaskClosure (5.8s)
+Build completed successfully (4 jobs).
+target exit 0, elapsed 10.0s
+$ lake --log-level=error build +HiddenDegree.FigureTwoMinimum:leanArts
+✔ [6/6] Built HiddenDegree.FigureTwoMinimum (7.6s)
+Build completed successfully (6 jobs).
+target exit 0, elapsed 11.8s
+$ lake --log-level=error build +HiddenDegree.TentWeights:leanArts
+✔ [2222/2222] Built HiddenDegree.TentWeights (21s)
+Build completed successfully (2222 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.InaccessibleCharging:leanArts
+✔ [2226/2226] Built HiddenDegree.InaccessibleCharging (23s)
+Build completed successfully (2226 jobs).
+target exit 0, elapsed 33.2s
+$ lake --log-level=error build +HiddenDegree.Dilation:leanArts
+✔ [2161/2161] Built HiddenDegree.Dilation (21s)
+Build completed successfully (2161 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.TwoPoleDegree:leanArts
+✔ [2163/2163] Built HiddenDegree.TwoPoleDegree (24s)
+Build completed successfully (2163 jobs).
+target exit 0, elapsed 33.9s
+$ lake --log-level=error build +HiddenDegree.ReachableCoefficient:leanArts
+✔ [2228/2228] Built HiddenDegree.ReachableCoefficient (24s)
+Build completed successfully (2228 jobs).
+target exit 0, elapsed 34.5s
+$ lake --log-level=error build +HiddenDegree.GlobalWitness:leanArts
+✔ [2227/2227] Built HiddenDegree.GlobalWitness (25s)
+Build completed successfully (2227 jobs).
+target exit 0, elapsed 35.0s
+$ lake --log-level=error build +HiddenDegree.ExtremalCoefficients:leanArts
+✔ [2235/2235] Built HiddenDegree.ExtremalCoefficients (24s)
+Build completed successfully (2235 jobs).
+target exit 0, elapsed 33.7s
+$ lake --log-level=error build +HiddenDegree.TentEquality:leanArts
+✔ [2226/2226] Built HiddenDegree.TentEquality (23s)
+Build completed successfully (2226 jobs).
+target exit 0, elapsed 33.0s
+$ lake --log-level=error build +HiddenDegree.StabilityLoss:leanArts
+✔ [2229/2229] Built HiddenDegree.StabilityLoss (24s)
+Build completed successfully (2229 jobs).
+target exit 0, elapsed 34.3s
+$ lake --log-level=error build +HiddenDegree.ReachableStability:leanArts
+✔ [2230/2230] Built HiddenDegree.ReachableStability (31s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 41.8s
+$ lake --log-level=error build +HiddenDegree.FiniteEnvelope:leanArts
+✔ [2227/2227] Built HiddenDegree.FiniteEnvelope (21s)
+Build completed successfully (2227 jobs).
+target exit 0, elapsed 31.0s
+$ lake --log-level=error build +HiddenDegree.DilationCoefficient:leanArts
+✔ [2162/2162] Built HiddenDegree.DilationCoefficient (24s)
+Build completed successfully (2162 jobs).
+target exit 0, elapsed 33.8s
+$ lake --log-level=error build +HiddenDegree.FigureTwoTree:leanArts
+✔ [2161/2161] Built HiddenDegree.FigureTwoTree (21s)
+Build completed successfully (2161 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.PositiveDefect:leanArts
+✔ [2225/2225] Built HiddenDegree.PositiveDefect (22s)
+Build completed successfully (2225 jobs).
+target exit 0, elapsed 32.2s
+$ lake --log-level=error build +HiddenDegree.ParityExtrema:leanArts
+✔ [2225/2225] Built HiddenDegree.ParityExtrema (23s)
+Build completed successfully (2225 jobs).
+target exit 0, elapsed 33.7s
+$ lake --log-level=error build +HiddenDegree.TernaryStars:leanArts
+✔ [2223/2223] Built HiddenDegree.TernaryStars (22s)
+Build completed successfully (2223 jobs).
+target exit 0, elapsed 32.0s
+$ lake --log-level=error build +HiddenDegree.GridEncoding:leanArts
+✔ [956/956] Built HiddenDegree.GridEncoding (19s)
+Build completed successfully (956 jobs).
+target exit 0, elapsed 26.1s
+$ lake --log-level=error build +HiddenDegree.GridPath:leanArts
+✔ [957/957] Built HiddenDegree.GridPath (17s)
+Build completed successfully (957 jobs).
+target exit 0, elapsed 24.4s
+$ lake --log-level=error build +HiddenDegree.GridBands:leanArts
+✔ [959/959] Built HiddenDegree.GridBands (20s)
+Build completed successfully (959 jobs).
+target exit 0, elapsed 27.2s
+$ lake --log-level=error build +HiddenDegree.LadderHeights:leanArts
+✔ [961/961] Built HiddenDegree.LadderHeights (19s)
+Build completed successfully (961 jobs).
+target exit 0, elapsed 26.0s
+$ lake --log-level=error build +HiddenDegree.LadderEdges:leanArts
+✔ [962/962] Built HiddenDegree.LadderEdges (19s)
+Build completed successfully (962 jobs).
+target exit 0, elapsed 26.4s
+$ lake --log-level=error build +HiddenDegree.LadderEntry:leanArts
+✔ [2228/2228] Built HiddenDegree.LadderEntry (21s)
+Build completed successfully (2228 jobs).
+target exit 0, elapsed 31.1s
+$ lake --log-level=error build +HiddenDegree.EntryExample:leanArts
+✔ [2232/2232] Built HiddenDegree.EntryExample (21s)
+Build completed successfully (2232 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.EntryRates:leanArts
+✔ [2226/2226] Built HiddenDegree.EntryRates (21s)
+Build completed successfully (2226 jobs).
+target exit 0, elapsed 31.7s
+$ lake --log-level=error build +HiddenDegree.EntryTranslation:leanArts
+✔ [2233/2233] Built HiddenDegree.EntryTranslation (20s)
+Build completed successfully (2233 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.GridCap:leanArts
+✔ [957/957] Built HiddenDegree.GridCap (17s)
+Build completed successfully (957 jobs).
+target exit 0, elapsed 24.5s
+$ lake --log-level=error build +HiddenDegree.LadderTravel:leanArts
+✔ [2229/2229] Built HiddenDegree.LadderTravel (22s)
+Build completed successfully (2229 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.LadderTour:leanArts
+✔ [2166/2166] Built HiddenDegree.LadderTour (22s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 32.2s
+$ lake --log-level=error build +HiddenDegree.LadderDistance:leanArts
+✔ [2234/2234] Built HiddenDegree.LadderDistance (20s)
+Build completed successfully (2234 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.GridSaturation:leanArts
+✔ [2235/2235] Built HiddenDegree.GridSaturation (23s)
+Build completed successfully (2235 jobs).
+target exit 0, elapsed 33.4s
+$ lake --log-level=error build +HiddenDegree.GridExtremum:leanArts
+✔ [2238/2238] Built HiddenDegree.GridExtremum (25s)
+Build completed successfully (2238 jobs).
+target exit 0, elapsed 35.1s
+$ lake --log-level=error build +HiddenDegree.GridSizeEstimates:leanArts
+✔ [2239/2239] Built HiddenDegree.GridSizeEstimates (22s)
+Build completed successfully (2239 jobs).
+target exit 0, elapsed 32.6s
+$ lake --log-level=error build +HiddenDegree.RootedPaths:leanArts
+✔ [2230/2230] Built HiddenDegree.RootedPaths (21s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.RootedTransfer:leanArts
+✔ [2236/2236] Built HiddenDegree.RootedTransfer (21s)
+Build completed successfully (2236 jobs).
+target exit 0, elapsed 31.7s
+$ lake --log-level=error build +HiddenDegree.ContinuousBranches:leanArts
+✔ [2134/2134] Built HiddenDegree.ContinuousBranches (21s)
+Build completed successfully (2134 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.ContinuousTurns:leanArts
+✔ [2135/2135] Built HiddenDegree.ContinuousTurns (20s)
+Build completed successfully (2135 jobs).
+target exit 0, elapsed 30.0s
+$ lake --log-level=error build +HiddenDegree.MatchingContinuousProfiles:leanArts
+✔ [2135/2135] Built HiddenDegree.MatchingContinuousProfiles (20s)
+Build completed successfully (2135 jobs).
+target exit 0, elapsed 30.0s
+$ lake --log-level=error build +HiddenDegree.ContinuousAlternation:leanArts
+✔ [2136/2136] Built HiddenDegree.ContinuousAlternation (19s)
+Build completed successfully (2136 jobs).
+target exit 0, elapsed 29.3s
+$ lake --log-level=error build +HiddenDegree.ContinuousPolarity:leanArts
+✔ [2145/2145] Built HiddenDegree.ContinuousPolarity (20s)
+Build completed successfully (2145 jobs).
+target exit 0, elapsed 30.1s
+$ lake --log-level=error build +HiddenDegree.ContinuousMatching:leanArts
+✔ [2148/2148] Built HiddenDegree.ContinuousMatching (20s)
+Build completed successfully (2148 jobs).
+target exit 0, elapsed 29.9s
+$ lake --log-level=error build +HiddenDegree.ContinuousRealization:leanArts
+✔ [2149/2149] Built HiddenDegree.ContinuousRealization (19s)
+Build completed successfully (2149 jobs).
+target exit 0, elapsed 29.5s
+$ lake --log-level=error build +HiddenDegree.TurningPointMinimum:leanArts
+✔ [2150/2150] Built HiddenDegree.TurningPointMinimum (21s)
+Build completed successfully (2150 jobs).
+target exit 0, elapsed 31.8s
+$ lake --log-level=error build +HiddenDegree.FigureOne:leanArts
+✔ [963/963] Built HiddenDegree.FigureOne (18s)
+Build completed successfully (963 jobs).
+target exit 0, elapsed 25.7s
+$ lake --log-level=error build +HiddenDegree.CappedTerminal:leanArts
+✔ [2150/2150] Built HiddenDegree.CappedTerminal (20s)
+Build completed successfully (2150 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.ReebFibers:leanArts
+✔ [2031/2031] Built HiddenDegree.ReebFibers (19s)
+Build completed successfully (2031 jobs).
+target exit 0, elapsed 28.5s
+$ lake --log-level=error build +HiddenDegree.UpwardEnumeration:leanArts
+✔ [2153/2153] Built HiddenDegree.UpwardEnumeration (20s)
+Build completed successfully (2153 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.TerminalBudgets:leanArts
+✔ [2154/2154] Built HiddenDegree.TerminalBudgets (20s)
+Build completed successfully (2154 jobs).
+target exit 0, elapsed 30.3s
+$ lake --log-level=error build +HiddenDegree.BitFamilies:leanArts
+✔ [511/511] Built HiddenDegree.BitFamilies (16s)
+Build completed successfully (511 jobs).
+target exit 0, elapsed 21.6s
+$ lake --log-level=error build +HiddenDegree.PackedTransitions:leanArts
+✔ [2157/2157] Built HiddenDegree.PackedTransitions (20s)
+Build completed successfully (2157 jobs).
+target exit 0, elapsed 30.1s
+$ lake --log-level=error build +HiddenDegree.FiniteUpperCertificate:leanArts
+✔ [2159/2159] Built HiddenDegree.FiniteUpperCertificate (20s)
+Build completed successfully (2159 jobs).
+target exit 0, elapsed 30.2s
+$ lake --log-level=error build +HiddenDegree.FiniteLowerCertificate:leanArts
+✔ [2160/2160] Built HiddenDegree.FiniteLowerCertificate (20s)
+Build completed successfully (2160 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.TerminalProjection:leanArts
+✔ [2157/2157] Built HiddenDegree.TerminalProjection (23s)
+Build completed successfully (2157 jobs).
+target exit 0, elapsed 33.3s
+$ lake --log-level=error build +HiddenDegree.ProjectedRecurrence:leanArts
+✔ [2160/2160] Built HiddenDegree.ProjectedRecurrence (22s)
+Build completed successfully (2160 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.ProjectedCertificate:leanArts
+✔ [2163/2163] Built HiddenDegree.ProjectedCertificate (20s)
+Build completed successfully (2163 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.SmallCaps:leanArts
+✔ [2161/2161] Built HiddenDegree.SmallCaps (21s)
+Build completed successfully (2161 jobs).
+target exit 0, elapsed 31.2s
+$ lake --log-level=error build +HiddenDegree.CapsNineToTwelve:leanArts
+✔ [2161/2161] Built HiddenDegree.CapsNineToTwelve (24s)
+Build completed successfully (2161 jobs).
+target exit 0, elapsed 34.6s
+$ lake --log-level=error build +HiddenDegree.CapsThirteenToSixteen:leanArts
+✔ [2164/2164] Built HiddenDegree.CapsThirteenToSixteen (44s)
+Build completed successfully (2164 jobs).
+target exit 0, elapsed 54.5s
+$ lake --log-level=error build +HiddenDegree.LadderPhases:leanArts
+✔ [2235/2235] Built HiddenDegree.LadderPhases (22s)
+Build completed successfully (2235 jobs).
+target exit 0, elapsed 33.2s
+$ lake --log-level=error build +HiddenDegree.FiniteWitnessGraphs:leanArts
+✔ [5/5] Built HiddenDegree.FiniteWitnessGraphs (6.8s)
+Build completed successfully (5 jobs).
+target exit 0, elapsed 11.4s
+$ lake --log-level=error build +HiddenDegree.FiniteWitnessTravel:leanArts
+✔ [753/753] Built HiddenDegree.FiniteWitnessTravel (17s)
+Build completed successfully (753 jobs).
+target exit 0, elapsed 24.2s
+$ lake --log-level=error build +HiddenDegree.FiniteWitnessTrees:leanArts
+✔ [1099/1099] Built HiddenDegree.FiniteWitnessTrees (19s)
+Build completed successfully (1099 jobs).
+target exit 0, elapsed 26.3s
+$ lake --log-level=error build +HiddenDegree.FiniteWitnessBridges:leanArts
+✔ [1153/1153] Built HiddenDegree.FiniteWitnessBridges (19s)
+Build completed successfully (1153 jobs).
+target exit 0, elapsed 27.1s
+$ lake --log-level=error build +HiddenDegree.CapsSeventeenToEighteen:leanArts
+✔ [2164/2164] Built HiddenDegree.CapsSeventeenToEighteen (306s)
+Build completed successfully (2164 jobs).
+target exit 0, elapsed 317.1s
+$ lake --log-level=error build +HiddenDegree.ProjectedCaps:leanArts
+✔ [2164/2164] Built HiddenDegree.ProjectedCaps (27s)
+Build completed successfully (2164 jobs).
+target exit 0, elapsed 69.4s
+$ lake --log-level=error build +HiddenDegree.ParentEdgeBudget:leanArts
+✔ [1115/1115] Built HiddenDegree.ParentEdgeBudget (23s)
+Build completed successfully (1115 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.DoubledTraversal:leanArts
+✔ [749/749] Built HiddenDegree.DoubledTraversal (18s)
+Build completed successfully (749 jobs).
+target exit 0, elapsed 25.1s
+$ lake --log-level=error build +HiddenDegree.OpenCoverTravel:leanArts
+✔ [980/980] Built HiddenDegree.OpenCoverTravel (19s)
+Build completed successfully (980 jobs).
+target exit 0, elapsed 26.3s
+$ lake --log-level=error build +HiddenDegree.DoubledCovering:leanArts
+✔ [2223/2223] Built HiddenDegree.DoubledCovering (26s)
+Build completed successfully (2223 jobs).
+target exit 0, elapsed 37.8s
+$ lake --log-level=error build +HiddenDegree.DoubledTreeBill:leanArts
+✔ [1352/1352] Built HiddenDegree.DoubledTreeBill (30s)
+Build completed successfully (1352 jobs).
+target exit 0, elapsed 37.8s
+$ lake --log-level=error build +HiddenDegree.TreeWitnessBill:leanArts
+✔ [2224/2224] Built HiddenDegree.TreeWitnessBill (25s)
+Build completed successfully (2224 jobs).
+target exit 0, elapsed 35.6s
+$ lake --log-level=error build +HiddenDegree.Pairing:leanArts
+✔ [777/777] Built HiddenDegree.Pairing (19s)
+Build completed successfully (777 jobs).
+target exit 0, elapsed 25.7s
+$ lake --log-level=error build +HiddenDegree.LeafColumns:leanArts
+✔ [2224/2224] Built HiddenDegree.LeafColumns (24s)
+Build completed successfully (2224 jobs).
+target exit 0, elapsed 34.9s
+$ lake --log-level=error build +HiddenDegree.LeafExcursions:leanArts
+✔ [2225/2225] Built HiddenDegree.LeafExcursions (23s)
+Build completed successfully (2225 jobs).
+target exit 0, elapsed 33.7s
+$ lake --log-level=error build +HiddenDegree.OddLeafDegree:leanArts
+✔ [2226/2226] Built HiddenDegree.OddLeafDegree (21s)
+Build completed successfully (2226 jobs).
+target exit 0, elapsed 31.4s
+$ lake --log-level=error build +HiddenDegree.OnePoleCoefficient:leanArts
+✔ [2227/2227] Built HiddenDegree.OnePoleCoefficient (25s)
+Build completed successfully (2227 jobs).
+target exit 0, elapsed 35.9s
+$ lake --log-level=error build +HiddenDegree.ElementaryDegreeBounds:leanArts
+✔ [2236/2236] Built HiddenDegree.ElementaryDegreeBounds (24s)
+Build completed successfully (2236 jobs).
+target exit 0, elapsed 34.8s
+$ lake --log-level=error build +HiddenDegree.TargetPotential:leanArts
+✔ [4/4] Built HiddenDegree.TargetPotential (7.1s)
+Build completed successfully (4 jobs).
+target exit 0, elapsed 12.7s
+$ lake --log-level=error build +HiddenDegree.EvenTarget62Walk:leanArts
+✔ [5/5] Built HiddenDegree.EvenTarget62Walk (6.9s)
+Build completed successfully (5 jobs).
+target exit 0, elapsed 11.1s
+$ lake --log-level=error build +HiddenDegree.EvenTarget62:leanArts
+✔ [2152/2152] Built HiddenDegree.EvenTarget62 (21s)
+Build completed successfully (2152 jobs).
+target exit 0, elapsed 31.0s
+$ lake --log-level=error build +HiddenDegree.LadderCertificateBounds:leanArts
+✔ [2235/2235] Built HiddenDegree.LadderCertificateBounds (24s)
+Build completed successfully (2235 jobs).
+target exit 0, elapsed 34.3s
+$ lake --log-level=error build +HiddenDegree.LadderSixRows:leanArts
+✔ [2236/2236] Built HiddenDegree.LadderSixRows (28s)
+Build completed successfully (2236 jobs).
+target exit 0, elapsed 37.6s
+$ lake --log-level=error build +HiddenDegree.SmallLadderDegrees:leanArts
+✔ [2237/2237] Built HiddenDegree.SmallLadderDegrees (21s)
+Build completed successfully (2237 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.LadderExactDegrees:leanArts
+✔ [2238/2238] Built HiddenDegree.LadderExactDegrees (26s)
+Build completed successfully (2238 jobs).
+target exit 0, elapsed 35.6s
+$ lake --log-level=error build +HiddenDegree.RowCertificate:leanArts
+✔ [2164/2164] Built HiddenDegree.RowCertificate (19s)
+Build completed successfully (2164 jobs).
+target exit 0, elapsed 29.1s
+$ lake --log-level=error build +HiddenDegree.RowBlocks:leanArts
+✔ [2165/2165] Built HiddenDegree.RowBlocks (19s)
+Build completed successfully (2165 jobs).
+target exit 0, elapsed 28.9s
+$ lake --log-level=error build +HiddenDegree.CachedTransitions:leanArts
+✔ [2166/2166] Built HiddenDegree.CachedTransitions (21s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.CertificateLiteral:leanArts
+✔ [2/2] Built HiddenDegree.CertificateLiteral (11s)
+Build completed successfully (2 jobs).
+target exit 0, elapsed 15.4s
+$ lake --log-level=error build +HiddenDegree.ComputedRows:leanArts
+✔ [2165/2165] Built HiddenDegree.ComputedRows (20s)
+Build completed successfully (2165 jobs).
+target exit 0, elapsed 29.8s
+$ lake --log-level=error build +HiddenDegree.Cap21Tables:leanArts
+✔ [2169/2169] Built HiddenDegree.Cap21Tables (21s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 30.8s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows0:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows0 (20s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 29.8s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows12:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows12 (21s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows18:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows18 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.4s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows24:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows24 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows30:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows30 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows36:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows36 (21s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.Cap21Rows6:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap21Rows6 (21s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.CapNineteenCompact:leanArts
+✔ [2165/2165] Built HiddenDegree.CapNineteenCompact (509s)
+Build completed successfully (2165 jobs).
+target exit 0, elapsed 518.4s
+$ lake --log-level=error build +HiddenDegree.SpectrumCounts:leanArts
+✔ [2165/2165] Built HiddenDegree.SpectrumCounts (99s)
+Build completed successfully (2165 jobs).
+target exit 0, elapsed 127.4s
+$ lake --log-level=error build +HiddenDegree.SuccessiveCaps:leanArts
+✔ [2166/2166] Built HiddenDegree.SuccessiveCaps (22s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.CapTwenty:leanArts
+✔ [2169/2169] Built HiddenDegree.CapTwenty (1822s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 1834.1s
+$ lake --log-level=error build +HiddenDegree.CapTwentyOne:leanArts
+✔ [2182/2182] Built HiddenDegree.CapTwentyOne (551s)
+Build completed successfully (2182 jobs).
+target exit 0, elapsed 706.4s
+$ lake --log-level=error build +HiddenDegree.CompulsoryEntryTravel:leanArts
+✔ [2229/2229] Built HiddenDegree.CompulsoryEntryTravel (41s)
+Build completed successfully (2229 jobs).
+target exit 0, elapsed 77.4s
+$ lake --log-level=error build +HiddenDegree.CutEnvelopePruning:leanArts
+✔ [2228/2228] Built HiddenDegree.CutEnvelopePruning (23s)
+Build completed successfully (2228 jobs).
+target exit 0, elapsed 33.3s
+$ lake --log-level=error build +HiddenDegree.CutWitnessCertificate:leanArts
+✔ [2162/2162] Built HiddenDegree.CutWitnessCertificate (22s)
+Build completed successfully (2162 jobs).
+target exit 0, elapsed 32.3s
+$ lake --log-level=error build +HiddenDegree.CutTableWitnesses:leanArts
+✔ [2163/2163] Built HiddenDegree.CutTableWitnesses (42s)
+Build completed successfully (2163 jobs).
+target exit 0, elapsed 52.3s
+$ lake --log-level=error build +HiddenDegree.FiniteCutUpper:leanArts
+✔ [2229/2229] Built HiddenDegree.FiniteCutUpper (31s)
+Build completed successfully (2229 jobs).
+target exit 0, elapsed 49.5s
+$ lake --log-level=error build +HiddenDegree.FiniteCutSmall:leanArts
+✔ [2232/2232] Built HiddenDegree.FiniteCutSmall (60s)
+Build completed successfully (2232 jobs).
+target exit 0, elapsed 70.6s
+$ lake --log-level=error build +HiddenDegree.FourEntryFamily:leanArts
+✔ [2231/2231] Built HiddenDegree.FourEntryFamily (373s)
+Build completed successfully (2231 jobs).
+target exit 0, elapsed 399.7s
+$ lake --log-level=error build +HiddenDegree.FourEntryDegrees:leanArts
+✔ [2241/2241] Built HiddenDegree.FourEntryDegrees (389s)
+Build completed successfully (2241 jobs).
+target exit 0, elapsed 417.6s
+$ lake --log-level=error build +HiddenDegree.TreeBridgeTravel:leanArts
+✔ [1116/1116] Built HiddenDegree.TreeBridgeTravel (19s)
+Build completed successfully (1116 jobs).
+target exit 0, elapsed 37.2s
+$ lake --log-level=error build +HiddenDegree.SubtreeTraversal:leanArts
+✔ [1116/1116] Built HiddenDegree.SubtreeTraversal (18s)
+Build completed successfully (1116 jobs).
+target exit 0, elapsed 25.8s
+$ lake --log-level=error build +HiddenDegree.WalkToGraphTrace:leanArts
+✔ [2220/2220] Built HiddenDegree.WalkToGraphTrace (189s)
+Build completed successfully (2220 jobs).
+target exit 0, elapsed 208.5s
+$ lake --log-level=error build +HiddenDegree.SubtreeMinimum:leanArts
+✔ [2239/2239] Built HiddenDegree.SubtreeMinimum (27s)
+Build completed successfully (2239 jobs).
+target exit 0, elapsed 55.1s
+$ lake --log-level=error build +HiddenDegree.FourEntryTree:leanArts
+✔ [2249/2249] Built HiddenDegree.FourEntryTree (26s)
+Build completed successfully (2249 jobs).
+target exit 0, elapsed 36.6s
+$ lake --log-level=error build +HiddenDegree.InterlacedSums:leanArts
+✔ [960/960] Built HiddenDegree.InterlacedSums (24s)
+Build completed successfully (960 jobs).
+target exit 0, elapsed 31.3s
+$ lake --log-level=error build +HiddenDegree.InterlacedVertices:leanArts
+✔ [961/961] Built HiddenDegree.InterlacedVertices (21s)
+Build completed successfully (961 jobs).
+target exit 0, elapsed 28.1s
+$ lake --log-level=error build +HiddenDegree.PathCoverTravel:leanArts
+✔ [2233/2233] Built HiddenDegree.PathCoverTravel (57s)
+Build completed successfully (2233 jobs).
+target exit 0, elapsed 77.9s
+$ lake --log-level=error build +HiddenDegree.PathCoverDegrees:leanArts
+✔ [2234/2234] Built HiddenDegree.PathCoverDegrees (23s)
+Build completed successfully (2234 jobs).
+target exit 0, elapsed 32.6s
+$ lake --log-level=error build +HiddenDegree.InterlacedPath:leanArts
+✔ [2237/2237] Built HiddenDegree.InterlacedPath (23s)
+Build completed successfully (2237 jobs).
+target exit 0, elapsed 32.8s
+$ lake --log-level=error build +HiddenDegree.InterlacedDegrees:leanArts
+✔ [2238/2238] Built HiddenDegree.InterlacedDegrees (22s)
+Build completed successfully (2238 jobs).
+target exit 0, elapsed 31.9s
+$ lake --log-level=error build +HiddenDegree.InterlacedEstimates:leanArts
+✔ [2239/2239] Built HiddenDegree.InterlacedEstimates (28s)
+Build completed successfully (2239 jobs).
+target exit 0, elapsed 37.9s
+$ lake --log-level=error build +HiddenDegree.InterlacedLimits:leanArts
+✔ [2240/2240] Built HiddenDegree.InterlacedLimits (23s)
+Build completed successfully (2240 jobs).
+target exit 0, elapsed 33.3s
+$ lake --log-level=error build +HiddenDegree.InterlacedFamily:leanArts
+✔ [2241/2241] Built HiddenDegree.InterlacedFamily (73s)
+Build completed successfully (2241 jobs).
+target exit 0, elapsed 83.0s
+$ lake --log-level=error build +HiddenDegree.ProgressionFreeEntryTree:leanArts
+✔ [2240/2240] Built HiddenDegree.ProgressionFreeEntryTree (21s)
+Build completed successfully (2240 jobs).
+target exit 0, elapsed 34.3s
+$ lake --log-level=error build +HiddenDegree.RootedPrefixCensus:leanArts
+✔ [2237/2237] Built HiddenDegree.RootedPrefixCensus (26s)
+Build completed successfully (2237 jobs).
+target exit 0, elapsed 36.4s
+$ lake --log-level=error build +HiddenDegree.RootedPrefixStep:leanArts
+✔ [2238/2238] Built HiddenDegree.RootedPrefixStep (20s)
+Build completed successfully (2238 jobs).
+target exit 0, elapsed 29.9s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix0:leanArts
+✔ [2239/2239] Built HiddenDegree.RootedPrefix0 (21s)
+Build completed successfully (2239 jobs).
+target exit 0, elapsed 30.8s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix1:leanArts
+✔ [2240/2240] Built HiddenDegree.RootedPrefix1 (21s)
+Build completed successfully (2240 jobs).
+target exit 0, elapsed 31.3s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix2:leanArts
+✔ [2241/2241] Built HiddenDegree.RootedPrefix2 (26s)
+Build completed successfully (2241 jobs).
+target exit 0, elapsed 35.9s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix3:leanArts
+✔ [2242/2242] Built HiddenDegree.RootedPrefix3 (64s)
+Build completed successfully (2242 jobs).
+target exit 0, elapsed 74.0s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix4:leanArts
+✔ [2243/2243] Built HiddenDegree.RootedPrefix4 (229s)
+Build completed successfully (2243 jobs).
+target exit 0, elapsed 255.5s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix5:leanArts
+✔ [2244/2244] Built HiddenDegree.RootedPrefix5 (21s)
+Build completed successfully (2244 jobs).
+target exit 0, elapsed 46.9s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix6:leanArts
+✔ [2245/2245] Built HiddenDegree.RootedPrefix6 (119s)
+Build completed successfully (2245 jobs).
+target exit 0, elapsed 128.8s
+$ lake --log-level=error build +HiddenDegree.RootedPrefix7:leanArts
+✔ [2246/2246] Built HiddenDegree.RootedPrefix7 (33s)
+Build completed successfully (2246 jobs).
+target exit 0, elapsed 61.9s
+$ lake --log-level=error build +HiddenDegree.PackedPopcount:leanArts
+✔ [2166/2166] Built HiddenDegree.PackedPopcount (25s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 35.6s
+$ lake --log-level=error build +HiddenDegree.EventSides:leanArts
+✔ [2148/2148] Built HiddenDegree.EventSides (35s)
+Build completed successfully (2148 jobs).
+target exit 0, elapsed 45.0s
+$ lake --log-level=error build +HiddenDegree.EventTrace:leanArts
+✔ [2149/2149] Built HiddenDegree.EventTrace (25s)
+Build completed successfully (2149 jobs).
+target exit 0, elapsed 34.6s
+$ lake --log-level=error build +HiddenDegree.NonturningPersistence:leanArts
+✔ [2149/2149] Built HiddenDegree.NonturningPersistence (66s)
+Build completed successfully (2149 jobs).
+target exit 0, elapsed 75.9s
+$ lake --log-level=error build +HiddenDegree.LocalFiberTriple:leanArts
+✔ [2150/2150] Built HiddenDegree.LocalFiberTriple (108s)
+Build completed successfully (2150 jobs).
+target exit 0, elapsed 132.2s
+$ lake --log-level=error build +HiddenDegree.TurningMass:leanArts
+✔ [2153/2153] Built HiddenDegree.TurningMass (30s)
+Build completed successfully (2153 jobs).
+target exit 0, elapsed 64.6s
+$ lake --log-level=error build +HiddenDegree.ShortWitness:leanArts
+✔ [2155/2155] Built HiddenDegree.ShortWitness (21s)
+Build completed successfully (2155 jobs).
+target exit 0, elapsed 31.9s
+$ lake --log-level=error build +HiddenDegree.MaskEntry:leanArts
+✔ [2155/2155] Built HiddenDegree.MaskEntry (20s)
+Build completed successfully (2155 jobs).
+target exit 0, elapsed 30.0s
+$ lake --log-level=error build +HiddenDegree.EmptyCap:leanArts
+✔ [1344/1344] Built HiddenDegree.EmptyCap (17s)
+Build completed successfully (1344 jobs).
+target exit 0, elapsed 24.7s
+$ lake --log-level=error build +HiddenDegree.ThirteenEndpoints:leanArts
+✔ [2166/2166] Built HiddenDegree.ThirteenEndpoints (21s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 31.2s
+$ lake --log-level=error build +HiddenDegree.Cap22Tables:leanArts
+✔ [2169/2169] Built HiddenDegree.Cap22Tables (24s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 34.6s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows0:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows0 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.7s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows6:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows6 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows12:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows12 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.4s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows18:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows18 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows24:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows24 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.7s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows30:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows30 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.6s
+$ lake --log-level=error build +HiddenDegree.Cap22Rows36:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap22Rows36 (22s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.CapTwentyTwo:leanArts
+✔ [2191/2191] Built HiddenDegree.CapTwentyTwo (21s)
+Build completed successfully (2191 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.CandidateSlice:leanArts
+✔ [2169/2169] Built HiddenDegree.CandidateSlice (25s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 35.1s
+$ lake --log-level=error build +HiddenDegree.Cap23Data0:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap23Data0 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.Cap23Data17:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap23Data17 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 33.1s
+$ lake --log-level=error build +HiddenDegree.Cap23Data27:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap23Data27 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.0s
+$ lake --log-level=error build +HiddenDegree.Cap23Data37:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap23Data37 (26s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 36.0s
+$ lake --log-level=error build +HiddenDegree.Cap23Tables:leanArts
+✔ [2174/2174] Built HiddenDegree.Cap23Tables (20s)
+Build completed successfully (2174 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows0:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows0 (21s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows5:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows5 (21s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows10:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows10 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 33.1s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows15:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows15 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 33.1s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows20:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows20 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 33.2s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows25:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows25 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 32.9s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows30:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows30 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 32.6s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows35:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows35 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 33.0s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows40:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows40 (23s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 33.0s
+$ lake --log-level=error build +HiddenDegree.Cap23Rows45:leanArts
+✔ [2175/2175] Built HiddenDegree.Cap23Rows45 (22s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 32.1s
+$ lake --log-level=error build +HiddenDegree.CapTwentyThree:leanArts
+✔ [2208/2208] Built HiddenDegree.CapTwentyThree (20s)
+Build completed successfully (2208 jobs).
+target exit 0, elapsed 30.3s
+$ lake --log-level=error build +HiddenDegree.Cap24Data0:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data0 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 33.4s
+$ lake --log-level=error build +HiddenDegree.Cap24Data17:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data17 (31s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 40.8s
+$ lake --log-level=error build +HiddenDegree.Cap24Data25:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data25 (36s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 46.3s
+$ lake --log-level=error build +HiddenDegree.Cap24Data33:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data33 (39s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 49.3s
+$ lake --log-level=error build +HiddenDegree.Cap24Data40:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data40 (47s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 57.0s
+$ lake --log-level=error build +HiddenDegree.Cap24Data46:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap24Data46 (60s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 69.5s
+$ lake --log-level=error build +HiddenDegree.Cap24Tables:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap24Tables (313s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 341.1s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows0:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows0 (472s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 561.5s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows4:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows4 (21s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 73.6s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows8:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows8 (23s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 33.1s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows12:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows12 (28s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 38.0s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows16:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows16 (28s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 37.3s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows20:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows20 (27s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 36.4s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows24:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows24 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 35.7s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows28:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows28 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 35.9s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows32:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows32 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 36.0s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows36:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows36 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 35.4s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows40:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows40 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 36.0s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows44:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows44 (26s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 36.6s
+$ lake --log-level=error build +HiddenDegree.Cap24Rows48:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap24Rows48 (21s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 30.8s
+$ lake --log-level=error build +HiddenDegree.CapTwentyFour:leanArts
+✔ [2230/2230] Built HiddenDegree.CapTwentyFour (51s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 62.4s
+$ lake --log-level=error build +HiddenDegree.MaskBlocksPacked:leanArts
+✔ [512/512] Built HiddenDegree.MaskBlocksPacked (19s)
+Build completed successfully (512 jobs).
+target exit 0, elapsed 31.0s
+$ lake --log-level=error build +HiddenDegree.ParallelCount:leanArts
+✔ [2168/2168] Built HiddenDegree.ParallelCount (23s)
+Build completed successfully (2168 jobs).
+target exit 0, elapsed 46.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Data0:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data0 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.5s
+$ lake --log-level=error build +HiddenDegree.Cap25Data14:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data14 (38s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 58.3s
+$ lake --log-level=error build +HiddenDegree.Cap25Data21:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data21 (44s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 72.5s
+$ lake --log-level=error build +HiddenDegree.Cap25Data27:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data27 (78s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 87.6s
+$ lake --log-level=error build +HiddenDegree.Cap25Data33:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data33 (67s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 82.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Data39:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data39 (74s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 102.2s
+$ lake --log-level=error build +HiddenDegree.Cap25Data45:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data45 (97s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 106.9s
+$ lake --log-level=error build +HiddenDegree.Cap25Data49:leanArts
+✔ [2170/2170] Built HiddenDegree.Cap25Data49 (531s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 565.3s
+$ lake --log-level=error build +HiddenDegree.Cap25Tables:leanArts
+✔ [2179/2179] Built HiddenDegree.Cap25Tables (256s)
+Build completed successfully (2179 jobs).
+target exit 0, elapsed 303.3s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows0:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows0 (527s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 644.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows3:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows3 (442s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 590.3s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows6:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows6 (21s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 55.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows9:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows9 (22s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 31.9s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows12:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows12 (28s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 37.3s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows15:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows15 (33s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 42.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows18:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows18 (31s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 41.8s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows21:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows21 (30s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 40.2s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows24:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows24 (30s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 40.1s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows27:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows27 (33s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 43.5s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows30:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows30 (32s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 44.2s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows33:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows33 (31s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 41.9s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows36:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows36 (81s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 91.7s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows39:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows39 (295s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 320.4s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows42:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows42 (33s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 44.5s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows45:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows45 (31s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 42.4s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows48:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows48 (30s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 39.8s
+$ lake --log-level=error build +HiddenDegree.Cap25Rows51:leanArts
+✔ [2180/2180] Built HiddenDegree.Cap25Rows51 (24s)
+Build completed successfully (2180 jobs).
+target exit 0, elapsed 34.0s
+$ lake --log-level=error build +HiddenDegree.CapTwentyFive:leanArts
+✔ [2261/2261] Built HiddenDegree.CapTwentyFive (32s)
+Build completed successfully (2261 jobs).
+target exit 0, elapsed 48.4s
+$ lake --log-level=error build +HiddenDegree.CountHalves:leanArts
+✔ [2169/2169] Built HiddenDegree.CountHalves (27s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 39.2s
+$ lake --log-level=error build +HiddenDegree.MissingOne:leanArts
+✔ [2169/2169] Built HiddenDegree.MissingOne (25s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 35.5s
+$ lake --log-level=error build +HiddenDegree.MissingOne20:leanArts
+✔ [2174/2174] Built HiddenDegree.MissingOne20 (24s)
+Build completed successfully (2174 jobs).
+target exit 0, elapsed 34.8s
+$ lake --log-level=error build +HiddenDegree.MissingDegrees:leanArts
+✔ [2170/2170] Built HiddenDegree.MissingDegrees (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.4s
+$ lake --log-level=error build +HiddenDegree.ExactMaximum:leanArts
+✔ [2173/2173] Built HiddenDegree.ExactMaximum (21s)
+Build completed successfully (2173 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.CensusSmall:leanArts
+✔ [2178/2178] Built HiddenDegree.CensusSmall (28s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 38.6s
+$ lake --log-level=error build +HiddenDegree.CensusMedium:leanArts
+✔ [2243/2243] Built HiddenDegree.CensusMedium (25s)
+Build completed successfully (2243 jobs).
+target exit 0, elapsed 37.2s
+$ lake --log-level=error build +HiddenDegree.RowSlice:leanArts
+✔ [2166/2166] Built HiddenDegree.RowSlice (24s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 35.3s
+$ lake --log-level=error build +HiddenDegree.Cap26Data0:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data0 (49s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 59.0s
+$ lake --log-level=error build +HiddenDegree.Cap26Data1:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data1 (295s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 321.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Data2:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data2 (340s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 366.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Data3:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data3 (115s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 128.4s
+$ lake --log-level=error build +HiddenDegree.Cap26Data4:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data4 (145s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 157.0s
+$ lake --log-level=error build +HiddenDegree.Cap26Data5:leanArts
+✔ [2167/2167] Built HiddenDegree.Cap26Data5 (247s)
+Build completed successfully (2167 jobs).
+target exit 0, elapsed 258.3s
+$ lake --log-level=error build +HiddenDegree.Cap26Lookup:leanArts
+✔ [2176/2176] Built HiddenDegree.Cap26Lookup (333s)
+Build completed successfully (2176 jobs).
+target exit 0, elapsed 345.1s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows0:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows0 (136s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 167.0s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows4:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows4 (22s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 32.9s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows8:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows8 (23s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 32.9s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows12:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows12 (29s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 38.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Budget0:leanArts
+✔ [2181/2181] Built HiddenDegree.Cap26Budget0 (20s)
+Build completed successfully (2181 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows14:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows14 (43s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 54.0s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows17:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows17 (196s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 222.6s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows20:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows20 (166s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 193.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows23:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows23 (115s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 141.9s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows26:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows26 (88s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 109.1s
+$ lake --log-level=error build +HiddenDegree.Cap26Budget1:leanArts
+✔ [2187/2187] Built HiddenDegree.Cap26Budget1 (346s)
+Build completed successfully (2187 jobs).
+target exit 0, elapsed 375.3s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows28:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows28 (147s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 174.2s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows30:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows30 (120s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 147.9s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows32:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows32 (332s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 359.0s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows34:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows34 (483s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 525.1s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows36:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows36 (74s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 106.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows38:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows38 (395s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 430.1s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows40:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Rows40 (140s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 179.7s
+$ lake --log-level=error build +HiddenDegree.Cap26Budget2:leanArts
+✔ [2195/2195] Built HiddenDegree.Cap26Budget2 (204s)
+Build completed successfully (2195 jobs).
+target exit 0, elapsed 275.4s
+$ lake --log-level=error build +HiddenDegree.Cap26Merge:leanArts
+✔ [2177/2177] Built HiddenDegree.Cap26Merge (228s)
+Build completed successfully (2177 jobs).
+target exit 0, elapsed 258.9s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows42:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows42 (298s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 321.2s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows43:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows43 (477s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 503.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows44:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows44 (413s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 506.5s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows45:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows45 (404s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 433.8s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows46:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows46 (165s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 192.2s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows47:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows47 (137s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 163.2s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows48:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows48 (99s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 124.6s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows49:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows49 (419s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 446.4s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows50:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows50 (54s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 88.6s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows51:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows51 (51s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 78.2s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows52:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows52 (146s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 173.3s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows53:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows53 (116s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 149.1s
+$ lake --log-level=error build +HiddenDegree.Cap26Rows54:leanArts
+✔ [2178/2178] Built HiddenDegree.Cap26Rows54 (3595s)
+Build completed successfully (2178 jobs).
+target exit 0, elapsed 3661.6s
+$ lake --log-level=error build +HiddenDegree.Cap26Budget3:leanArts
+✔ [2210/2210] Built HiddenDegree.Cap26Budget3 (351s)
+Build completed successfully (2210 jobs).
+target exit 0, elapsed 454.7s
+$ lake --log-level=error build +HiddenDegree.Cap26Assembly:leanArts
+✔ [2211/2211] Built HiddenDegree.Cap26Assembly (23s)
+Build completed successfully (2211 jobs).
+target exit 0, elapsed 113.4s
+$ lake --log-level=error build +HiddenDegree.Cap26Closure:leanArts
+✔ [2212/2212] Built HiddenDegree.Cap26Closure (43s)
+Build completed successfully (2212 jobs).
+target exit 0, elapsed 53.0s
+$ lake --log-level=error build +HiddenDegree.CapTwentySixCounts:leanArts
+✔ [2219/2219] Built HiddenDegree.CapTwentySixCounts (21s)
+Build completed successfully (2219 jobs).
+target exit 0, elapsed 32.0s
+$ lake --log-level=error build +HiddenDegree.MissingOne26:leanArts
+✔ [2220/2220] Built HiddenDegree.MissingOne26 (21s)
+Build completed successfully (2220 jobs).
+target exit 0, elapsed 31.1s
+$ lake --log-level=error build +HiddenDegree.CapTwentySix:leanArts
+✔ [2317/2317] Built HiddenDegree.CapTwentySix (25s)
+Build completed successfully (2317 jobs).
+target exit 0, elapsed 39.9s
+$ lake --log-level=error build +HiddenDegree.ParityFailure:leanArts
+✔ [2324/2324] Built HiddenDegree.ParityFailure (25s)
+Build completed successfully (2324 jobs).
+target exit 0, elapsed 36.3s
+$ lake --log-level=error build +HiddenDegree.ParityWitness:leanArts
+✔ [2273/2273] Built HiddenDegree.ParityWitness (20s)
+Build completed successfully (2273 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.CensusLarge:leanArts
+✔ [2332/2332] Built HiddenDegree.CensusLarge (21s)
+Build completed successfully (2332 jobs).
+target exit 0, elapsed 32.2s
+$ lake --log-level=error build +HiddenDegree.HiddenCharge:leanArts
+✔ [2166/2166] Built HiddenDegree.HiddenCharge (23s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 34.1s
+$ lake --log-level=error build +HiddenDegree.ExcursionCosts:leanArts
+✔ [2161/2161] Built HiddenDegree.ExcursionCosts (24s)
+Build completed successfully (2161 jobs).
+target exit 0, elapsed 33.9s
+$ lake --log-level=error build +HiddenDegree.CollapseRate:leanArts
+✔ [2163/2163] Built HiddenDegree.CollapseRate (26s)
+Build completed successfully (2163 jobs).
+target exit 0, elapsed 36.1s
+$ lake --log-level=error build +HiddenDegree.NineCriticalValues:leanArts
+✔ [2149/2149] Built HiddenDegree.NineCriticalValues (26s)
+Build completed successfully (2149 jobs).
+target exit 0, elapsed 36.6s
+$ lake --log-level=error build +HiddenDegree.SingletonPairing:leanArts
+✔ [778/778] Built HiddenDegree.SingletonPairing (17s)
+Build completed successfully (778 jobs).
+target exit 0, elapsed 23.6s
+$ lake --log-level=error build +HiddenDegree.EvenLeafLower:leanArts
+✔ [2228/2228] Built HiddenDegree.EvenLeafLower (28s)
+Build completed successfully (2228 jobs).
+target exit 0, elapsed 42.8s
+$ lake --log-level=error build +HiddenDegree.EvenLeafDegree:leanArts
+✔ [2230/2230] Built HiddenDegree.EvenLeafDegree (24s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 34.4s
+$ lake --log-level=error build +HiddenDegree.EvenLeafGeometry:leanArts
+✔ [2231/2231] Built HiddenDegree.EvenLeafGeometry (21s)
+Build completed successfully (2231 jobs).
+target exit 0, elapsed 31.6s
+$ lake --log-level=error build +HiddenDegree.PoleCrossings:leanArts
+✔ [2166/2166] Built HiddenDegree.PoleCrossings (23s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 32.8s
+$ lake --log-level=error build +HiddenDegree.ResidualEdges:leanArts
+✔ [2186/2186] Built HiddenDegree.ResidualEdges (23s)
+Build completed successfully (2186 jobs).
+target exit 0, elapsed 33.0s
+$ lake --log-level=error build +HiddenDegree.PoleResidue:leanArts
+✔ [2187/2187] Built HiddenDegree.PoleResidue (22s)
+Build completed successfully (2187 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.PoleTours:leanArts
+✔ [2188/2188] Built HiddenDegree.PoleTours (27s)
+Build completed successfully (2188 jobs).
+target exit 0, elapsed 37.5s
+$ lake --log-level=error build +HiddenDegree.QuadraticNecessity:leanArts
+✔ [2236/2236] Built HiddenDegree.QuadraticNecessity (30s)
+Build completed successfully (2236 jobs).
+target exit 0, elapsed 40.5s
+$ lake --log-level=error build +HiddenDegree.FiberComponents:leanArts
+✔ [2133/2133] Built HiddenDegree.FiberComponents (19s)
+Build completed successfully (2133 jobs).
+target exit 0, elapsed 29.1s
+$ lake --log-level=error build +HiddenDegree.ArcCover:leanArts
+✔ [2222/2222] Built HiddenDegree.ArcCover (21s)
+Build completed successfully (2222 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.ShortestCutPairs:leanArts
+✔ [2230/2230] Built HiddenDegree.ShortestCutPairs (21s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.CriticalOrderGraph:leanArts
+✔ [2166/2166] Built HiddenDegree.CriticalOrderGraph (21s)
+Build completed successfully (2166 jobs).
+target exit 0, elapsed 30.8s
+$ lake --log-level=error build +HiddenDegree.CutBlocks:leanArts
+✔ [2230/2230] Built HiddenDegree.CutBlocks (20s)
+Build completed successfully (2230 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.CutParallelWords:leanArts
+✔ [681/681] Built HiddenDegree.CutParallelWords (17s)
+Build completed successfully (681 jobs).
+target exit 0, elapsed 23.3s
+$ lake --log-level=error build +HiddenDegree.CriticalRankWords:leanArts
+✔ [826/826] Built HiddenDegree.CriticalRankWords (20s)
+Build completed successfully (826 jobs).
+target exit 0, elapsed 26.4s
+$ lake --log-level=error build +HiddenDegree.PrimitiveCertificateTree:leanArts
+✔ [2187/2187] Built HiddenDegree.PrimitiveCertificateTree (22s)
+Build completed successfully (2187 jobs).
+target exit 0, elapsed 32.2s
+$ lake --log-level=error build +HiddenDegree.Cut8Group0:leanArts
+✔ [2231/2231] Built HiddenDegree.Cut8Group0 (32s)
+Build completed successfully (2231 jobs).
+target exit 0, elapsed 42.6s
+$ lake --log-level=error build +HiddenDegree.Cut8Group4:leanArts
+✔ [2231/2231] Built HiddenDegree.Cut8Group4 (36s)
+Build completed successfully (2231 jobs).
+target exit 0, elapsed 46.5s
+$ lake --log-level=error build +HiddenDegree.CutRadius8:leanArts
+✔ [2233/2233] Built HiddenDegree.CutRadius8 (20s)
+Build completed successfully (2233 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.CutExactRow:leanArts
+✔ [2233/2233] Built HiddenDegree.CutExactRow (20s)
+Build completed successfully (2233 jobs).
+target exit 0, elapsed 31.0s
+$ lake --log-level=error build +HiddenDegree.ExactCut8:leanArts
+✔ [2238/2238] Built HiddenDegree.ExactCut8 (20s)
+Build completed successfully (2238 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.PrimitiveTreeCheck:leanArts
+✔ [2188/2188] Built HiddenDegree.PrimitiveTreeCheck (20s)
+Build completed successfully (2188 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.CutParallelGates:leanArts
+✔ [2240/2240] Built HiddenDegree.CutParallelGates (22s)
+Build completed successfully (2240 jobs).
+target exit 0, elapsed 32.3s
+$ lake --log-level=error build +HiddenDegree.EvenArcCover:leanArts
+✔ [2223/2223] Built HiddenDegree.EvenArcCover (21s)
+Build completed successfully (2223 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.PrimitiveSparseTour:leanArts
+✔ [2189/2189] Built HiddenDegree.PrimitiveSparseTour (20s)
+Build completed successfully (2189 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.CutParallelTally:leanArts
+✔ [2241/2241] Built HiddenDegree.CutParallelTally (21s)
+Build completed successfully (2241 jobs).
+target exit 0, elapsed 31.2s
+$ lake --log-level=error build +HiddenDegree.CriticalOrderCounts:leanArts
+✔ [2168/2168] Built HiddenDegree.CriticalOrderCounts (20s)
+Build completed successfully (2168 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.CriticalOrderSlices:leanArts
+✔ [2169/2169] Built HiddenDegree.CriticalOrderSlices (20s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 30.1s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder1:leanArts
+✔ [2169/2169] Built HiddenDegree.CriticalOrder1 (20s)
+Build completed successfully (2169 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder2:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalOrder2 (20s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 30.2s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder3:leanArts
+✔ [2171/2171] Built HiddenDegree.CriticalOrder3 (20s)
+Build completed successfully (2171 jobs).
+target exit 0, elapsed 30.2s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder4:leanArts
+✔ [2172/2172] Built HiddenDegree.CriticalOrder4 (20s)
+Build completed successfully (2172 jobs).
+target exit 0, elapsed 30.6s
+$ lake --log-level=error build +HiddenDegree.CutParallelCoverage:leanArts
+✔ [2250/2250] Built HiddenDegree.CutParallelCoverage (21s)
+Build completed successfully (2250 jobs).
+target exit 0, elapsed 31.5s
+$ lake --log-level=error build +HiddenDegree.PrimitiveChecks11:leanArts
+✔ [2190/2190] Built HiddenDegree.PrimitiveChecks11 (23s)
+Build completed successfully (2190 jobs).
+target exit 0, elapsed 33.3s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder5:leanArts
+✔ [2173/2173] Built HiddenDegree.CriticalOrder5 (21s)
+Build completed successfully (2173 jobs).
+target exit 0, elapsed 30.9s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder6:leanArts
+✔ [2174/2174] Built HiddenDegree.CriticalOrder6 (22s)
+Build completed successfully (2174 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder7:leanArts
+✔ [2175/2175] Built HiddenDegree.CriticalOrder7 (29s)
+Build completed successfully (2175 jobs).
+target exit 0, elapsed 39.2s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch0:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch0 (23s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 32.9s
+$ lake --log-level=error build +HiddenDegree.ParallelCut10Group0:leanArts
+✔ [2251/2251] Built HiddenDegree.ParallelCut10Group0 (21s)
+Build completed successfully (2251 jobs).
+target exit 0, elapsed 31.3s
+$ lake --log-level=error build +HiddenDegree.ParallelCut10:leanArts
+✔ [2252/2252] Built HiddenDegree.ParallelCut10 (20s)
+Build completed successfully (2252 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.ExactCut10:leanArts
+✔ [2257/2257] Built HiddenDegree.ExactCut10 (20s)
+Build completed successfully (2257 jobs).
+target exit 0, elapsed 30.4s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch36:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch36 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 33.8s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch72:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch72 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.2s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch108:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch108 (25s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 35.0s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch144:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch144 (25s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.8s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch180:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch180 (24s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 34.6s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch216:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch216 (26s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 36.1s
+$ lake --log-level=error build +HiddenDegree.CriticalEightBatch252:leanArts
+✔ [2170/2170] Built HiddenDegree.CriticalEightBatch252 (25s)
+Build completed successfully (2170 jobs).
+target exit 0, elapsed 35.6s
+$ lake --log-level=error build +HiddenDegree.CriticalOrder8:leanArts
+✔ [2185/2185] Built HiddenDegree.CriticalOrder8 (25s)
+Build completed successfully (2185 jobs).
+target exit 0, elapsed 35.6s
+$ lake --log-level=error build +HiddenDegree.CriticalOrderCensus:leanArts
+✔ [2186/2186] Built HiddenDegree.CriticalOrderCensus (21s)
+Build completed successfully (2186 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.PrimitiveChecksSmall:leanArts
+✔ [2190/2190] Built HiddenDegree.PrimitiveChecksSmall (22s)
+Build completed successfully (2190 jobs).
+target exit 0, elapsed 32.3s
+$ lake --log-level=error build +HiddenDegree.PrimitiveChecksMedium:leanArts
+✔ [2190/2190] Built HiddenDegree.PrimitiveChecksMedium (26s)
+Build completed successfully (2190 jobs).
+target exit 0, elapsed 36.5s
+$ lake --log-level=error build +HiddenDegree.CutChoiceColumns:leanArts
+✔ [2251/2251] Built HiddenDegree.CutChoiceColumns (20s)
+Build completed successfully (2251 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.PrimitiveCertificateRows:leanArts
+✔ [2193/2193] Built HiddenDegree.PrimitiveCertificateRows (85s)
+Build completed successfully (2193 jobs).
+target exit 0, elapsed 95.4s
+$ lake --log-level=error build +HiddenDegree.CriticalOrderSupports:leanArts
+✔ [2187/2187] Built HiddenDegree.CriticalOrderSupports (20s)
+Build completed successfully (2187 jobs).
+target exit 0, elapsed 30.5s
+$ lake --log-level=error build +HiddenDegree.CutGreatest:leanArts
+✔ [2234/2234] Built HiddenDegree.CutGreatest (21s)
+Build completed successfully (2234 jobs).
+target exit 0, elapsed 30.8s
+$ lake --log-level=error build +HiddenDegree.CutChoiceBounds:leanArts
+✔ [2252/2252] Built HiddenDegree.CutChoiceBounds (22s)
+Build completed successfully (2252 jobs).
+target exit 0, elapsed 32.4s
+$ lake --log-level=error build +HiddenDegree.CutChoiceCheck:leanArts
+✔ [2253/2253] Built HiddenDegree.CutChoiceCheck (20s)
+Build completed successfully (2253 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut9:leanArts
+✔ [2258/2258] Built HiddenDegree.ChoiceCut9 (23s)
+Build completed successfully (2258 jobs).
+target exit 0, elapsed 33.2s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut11:leanArts
+✔ [2258/2258] Built HiddenDegree.ChoiceCut11 (27s)
+Build completed successfully (2258 jobs).
+target exit 0, elapsed 37.6s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut12:leanArts
+✔ [2258/2258] Built HiddenDegree.ChoiceCut12 (27s)
+Build completed successfully (2258 jobs).
+target exit 0, elapsed 37.7s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut13:leanArts
+✔ [2258/2258] Built HiddenDegree.ChoiceCut13 (32s)
+Build completed successfully (2258 jobs).
+target exit 0, elapsed 42.6s
+$ lake --log-level=error build +HiddenDegree.CutChoiceCache:leanArts
+✔ [2254/2254] Built HiddenDegree.CutChoiceCache (22s)
+Build completed successfully (2254 jobs).
+target exit 0, elapsed 32.5s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut14:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut14 (25s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 35.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut15:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut15 (26s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 36.3s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut16:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut16 (31s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 40.9s
+$ lake --log-level=error build +HiddenDegree.MaskShortestPaths:leanArts
+✔ [2157/2157] Built HiddenDegree.MaskShortestPaths (24s)
+Build completed successfully (2157 jobs).
+target exit 0, elapsed 33.9s
+$ lake --log-level=error build +HiddenDegree.SectionFive:leanArts
+✔ [2337/2337] Built HiddenDegree.SectionFive (26s)
+Build completed successfully (2337 jobs).
+target exit 0, elapsed 40.2s
+$ lake --log-level=error build +HiddenDegree.PrimitiveLanes:leanArts
+✔ [2189/2189] Built HiddenDegree.PrimitiveLanes (24s)
+Build completed successfully (2189 jobs).
+target exit 0, elapsed 34.8s
+$ lake --log-level=error build +HiddenDegree.PrimitiveTreeFamily:leanArts
+✔ [2190/2190] Built HiddenDegree.PrimitiveTreeFamily (33s)
+Build completed successfully (2190 jobs).
+target exit 0, elapsed 43.6s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut17:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut17 (34s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 46.1s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut18:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut18 (47s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 57.6s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut19Group0:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut19Group0 (45s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 55.6s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut19Group2:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut19Group2 (47s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 57.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut19:leanArts
+✔ [2261/2261] Built HiddenDegree.ChoiceCut19 (20s)
+Build completed successfully (2261 jobs).
+target exit 0, elapsed 33.6s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut20Group0:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut20Group0 (47s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 58.0s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut20Group2:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut20Group2 (54s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 65.0s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut20Group4:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut20Group4 (51s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 61.7s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut20Group6:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut20Group6 (56s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 66.3s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut20:leanArts
+✔ [2263/2263] Built HiddenDegree.ChoiceCut20 (20s)
+Build completed successfully (2263 jobs).
+target exit 0, elapsed 30.7s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group0:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group0 (50s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 60.5s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group2:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group2 (52s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 62.4s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group4:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group4 (52s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 62.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group6:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group6 (53s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 62.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group8:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group8 (51s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 61.2s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group10:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group10 (51s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 61.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group12:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group12 (54s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 64.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21Group14:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut21Group14 (53s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 62.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut21:leanArts
+✔ [2267/2267] Built HiddenDegree.ChoiceCut21 (22s)
+Build completed successfully (2267 jobs).
+target exit 0, elapsed 32.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group0:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group0 (54s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 64.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group2:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group2 (56s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 66.4s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group4:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group4 (57s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 68.1s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group6:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group6 (56s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 66.0s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group8:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group8 (55s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 65.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group10:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group10 (228s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 239.1s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group12:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group12 (380s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 428.2s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group14:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group14 (69s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 99.2s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group16:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group16 (72s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 84.8s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group18:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group18 (73s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 88.3s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group20:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group20 (110s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 123.1s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group22:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group22 (109s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 129.9s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group24:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group24 (113s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 134.0s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group26:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group26 (106s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 123.3s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group28:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group28 (102s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 124.1s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22Group30:leanArts
+✔ [2259/2259] Built HiddenDegree.ChoiceCut22Group30 (97s)
+Build completed successfully (2259 jobs).
+target exit 0, elapsed 115.7s
+$ lake --log-level=error build +HiddenDegree.ChoiceCut22:leanArts
+✔ [2275/2275] Built HiddenDegree.ChoiceCut22 (36s)
+Build completed successfully (2275 jobs).
+target exit 0, elapsed 56.7s
+$ lake --log-level=error build +HiddenDegree.CutExtremaTable:leanArts
+✔ [2311/2311] Built HiddenDegree.CutExtremaTable (35s)
+Build completed successfully (2311 jobs).
+target exit 0, elapsed 56.6s
+$ lake --log-level=error build +HiddenDegree.CertificateArithmetic:leanArts
+✔ [2241/2241] Built HiddenDegree.CertificateArithmetic (41s)
+Build completed successfully (2241 jobs).
+target exit 0, elapsed 62.3s
+$ lake --log-level=error build +HiddenDegree.ContinuousEventLevels:leanArts
+✔ [2158/2158] Built HiddenDegree.ContinuousEventLevels (33s)
+Build completed successfully (2158 jobs).
+target exit 0, elapsed 46.6s
+$ lake --log-level=error build +HiddenDegree:leanArts
+✔ [2632/2632] Built HiddenDegree (49s)
+Build completed successfully (2632 jobs).
+target exit 0, elapsed 75.9s
+$ lake --no-build --log-level=error build
+All targets up-to-date (2633 jobs).
+target exit 0, elapsed 13.9s
+$ lake build
+⚠ [2228/2633] Replayed HiddenDegree.GridEncoding
+warning: HiddenDegree/GridEncoding.lean:51:65: unused variable `pos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2251/2633] Replayed HiddenDegree.LadderHeights
+warning: HiddenDegree/LadderHeights.lean:52:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2255/2633] Replayed HiddenDegree.ContinuousMatching
+warning: HiddenDegree/ContinuousMatching.lean:19:12: This simp argument is unused:
+  T
+
+Hint: Omit it from the simp argument list.
+  simp [Y,T̵,̵ ̲Y.not_gt, ̲T.not_gt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2257/2633] Replayed HiddenDegree.TerminalBudgets
+warning: HiddenDegree/TerminalBudgets.lean:60:34: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵t̵e̵s̵t̵B̵i̵t̵_̵o̵r̵,̵N̵a̵t̵.̵t̵e̵s̵t̵B̵i̵t̵_̵t̵w̵o̵_̵p̵o̵w̵,̵p̵r̵e̵s̵e̵n̵t̵]̵[̲N̲a̲t̲.̲t̲e̲s̲t̲B̲i̲t̲_̲o̲r̲,̲ ̲p̲r̲e̲s̲e̲n̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/TerminalBudgets.lean:61:25: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵t̵e̵s̵t̵B̵i̵t̵_̵o̵r̵,̵N̵a̵t̵.̵t̵e̵s̵t̵B̵i̵t̵_̵t̵w̵o̵_̵p̵o̵w̵,̵e̵]̵[̲N̲a̲t̲.̲t̲e̲s̲t̲B̲i̲t̲_̲o̲r̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2259/2633] Replayed HiddenDegree.BitFamilies
+warning: HiddenDegree/BitFamilies.lean:19:45: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HiddenDegree/BitFamilies.lean:19:45: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HiddenDegree/BitFamilies.lean:63:24: This simp argument is unused:
+  Nat.bit_true
+
+Hint: Omit it from the simp argument list.
+  simp [Nat.bit_t̵r̵u̵e̵,̵N̵a̵t̵.̵b̵i̵t̵_̵false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:63:37: This simp argument is unused:
+  Nat.bit_false
+
+Hint: Omit it from the simp argument list.
+  simp [Nat.bit_true,̵N̵a̵t̵.̵b̵i̵t̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:65:57: This simp argument is unused:
+  Nat.bit_false
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵b̵i̵t̵_̵f̵a̵l̵s̵e̵,̵N̵a̵t̵.̵p̵o̵w̵_̵s̵u̵c̵c̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲N̲a̲t̲.̲p̲o̲w̲_̲s̲u̲c̲c̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:67:50: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵Nat.bit_true, ̲Nat.bit_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:67:52: This simp argument is unused:
+  Nat.bit_true
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵N̵a̵t̵.̵b̵i̵t̵_̵t̵r̵u̵e̵,̵N̵a̵t̵.̵b̵i̵t̵_̵f̵a̵l̵s̵e̵]̵[̲h̲,̲ ̲N̲a̲t̲.̲b̲i̲t̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:67:65: This simp argument is unused:
+  Nat.bit_false
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵N̵a̵t̵.̵b̵i̵t̵_̵t̵r̵u̵e̵,̵N̵a̵t̵.̵b̵i̵t̵_̵f̵a̵l̵s̵e̵]̵[̲h̲,̲ ̲N̲a̲t̲.̲b̲i̲t̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:63:56: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HiddenDegree/BitFamilies.lean:63:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HiddenDegree/BitFamilies.lean:89:54: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵N̵a̵t̵.̵t̵e̵s̵t̵B̵i̵t̵_̵t̵w̵o̵_̵p̵o̵w̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/BitFamilies.lean:92:36: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵old]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2285/2633] Replayed HiddenDegree.NineCriticalValues
+warning: HiddenDegree/NineCriticalValues.lean:18:51: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵a̵c̵e̵C̵o̵u̵n̵t̵,̵c̵r̵o̵s̵s̵i̵n̵g̵,̵l̵e̵f̵t̵,̵r̵i̵g̵h̵t̵,̵n̵o̵t̵_̵l̵t̵_̵o̵f̵_̵g̵e̵ ̵l̵e̵f̵t̵.̵l̵e̵,̵n̵o̵t̵_̵l̵t̵_̵o̵f̵_̵g̵e̵[̲t̲r̲a̲c̲e̲C̲o̲u̲n̲t̲,̲ ̲c̲r̲o̲s̲s̲i̲n̲g̲,̲ ̲l̲e̲f̲t̲,̲ ̲r̲i̲g̲h̲t̲,̲ ̲n̲o̲t̲_̲l̲t̲_̲o̲f̲_̲g̲e̲ ̲l̲e̲f̲t̲.̲l̲e̲,̲ ̲n̲o̲t̲_̲l̲t̲_̲o̲f̲_̲g̲e̲ right.le,
+      t̵r̵u̵e̵_̵a̵n̵d̵,̵a̵n̵d̵_̵t̵r̵u̵e̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵a̵n̵d̵_̵f̵a̵l̵s̵e̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵f̵a̵l̵s̵e̵_̵o̵r̵,̵c̵o̵u̵n̵t̵s̵]̵t̲r̲u̲e̲_̲a̲n̲d̲,̲ ̲a̲n̲d̲_̲t̲r̲u̲e̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲a̲n̲d̲_̲f̲a̲l̲s̲e̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲,̲ ̲c̲o̲u̲n̲t̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2297/2633] Replayed HiddenDegree.ReachableStability
+warning: HiddenDegree/ReachableStability.lean:96:5: unused variable `top`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HiddenDegree/ReachableStability.lean:134:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HiddenDegree/ReachableStability.lean:143:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HiddenDegree/ReachableStability.lean:153:30: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2304/2633] Replayed HiddenDegree.LadderTravel
+warning: HiddenDegree/LadderTravel.lean:44:13: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵N̵a̵t̵.̵s̵u̵c̵c̵_̵e̵q̵_̵a̵d̵d̵_̵o̵n̵e̵,̵d̵i̵s̵t̵a̵n̵c̵e̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵]̵[̲d̲i̲s̲t̲a̲n̲c̲e̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲]̲ at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/LadderTravel.lean:81:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HiddenDegree/LadderTravel.lean:109:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HiddenDegree/LadderTravel.lean:109:71: 'exact witness' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2305/2633] Replayed HiddenDegree.LadderTour
+warning: HiddenDegree/LadderTour.lean:95:39: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵m̵i̵s̵s̵i̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵s̵i̵n̵g̵l̵e̵t̵o̵n̵,̵N̵a̵t̵.̵z̵e̵r̵o̵_̵a̵d̵d̵]̵[̲e̲m̲i̲s̲s̲i̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲c̲o̲n̲s̲,̲ ̲N̲a̲t̲.̲z̲e̲r̲o̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/LadderTour.lean:103:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2308/2633] Replayed HiddenDegree.TurningPointMinimum
+warning: HiddenDegree/TurningPointMinimum.lean:18:54: This simp argument is unused:
+  derivative_C_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵,̵d̵e̵r̵i̵v̵a̵t̵i̵v̵e̵_̵C̵_̵m̵u̵l̵,̵d̵e̵r̵i̵v̵a̵t̵i̵v̵e̵_̵p̵o̵w̵]̵[̲q̲,̲ ̲d̲e̲r̲i̲v̲a̲t̲i̲v̲e̲_̲p̲o̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2315/2633] Replayed HiddenDegree.LeafColumns
+warning: HiddenDegree/LeafColumns.lean:73:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HiddenDegree/LeafColumns.lean:75:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2327/2633] Replayed HiddenDegree.MaskBlocksPacked
+warning: HiddenDegree/MaskBlocksPacked.lean:92:66: This simp argument is unused:
+  eq
+
+Hint: Omit it from the simp argument list.
+  simp [e̵q̵,̵Nat.testBit_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2335/2633] Replayed HiddenDegree.PrimitiveCertificateTree
+warning: HiddenDegree/PrimitiveCertificateTree.lean:28:7: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HiddenDegree/PrimitiveCertificateTree.lean:28:9: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2349/2633] Replayed HiddenDegree.CapsNineToTwelve
+warning: HiddenDegree/CapsNineToTwelve.lean:33:74: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:51:78: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:66:78: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:84:78: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:99:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:117:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsNineToTwelve.lean:132:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2350/2633] Replayed HiddenDegree.CapsThirteenToSixteen
+warning: HiddenDegree/CapsThirteenToSixteen.lean:20:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:35:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:53:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:68:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:86:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:101:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:119:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsThirteenToSixteen.lean:134:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2352/2633] Replayed HiddenDegree.CapsSeventeenToEighteen
+warning: HiddenDegree/CapsSeventeenToEighteen.lean:20:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsSeventeenToEighteen.lean:35:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsSeventeenToEighteen.lean:53:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: HiddenDegree/CapsSeventeenToEighteen.lean:68:79: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2355/2633] Replayed HiddenDegree.ElementaryDegreeBounds
+warning: HiddenDegree/ElementaryDegreeBounds.lean:96:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2363/2633] Replayed HiddenDegree.PathCoverDegrees
+warning: HiddenDegree/PathCoverDegrees.lean:38:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HiddenDegree/PathCoverDegrees.lean:41:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2370/2633] Replayed HiddenDegree.PoleTours
+warning: HiddenDegree/PoleTours.lean:55:39: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [or_assoc, ̲or_left_comm, ̲or_c̵o̵m̵m̵,̵o̵r̵_̵self_left, ̲or_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/PoleTours.lean:55:60: This simp argument is unused:
+  or_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵r̵_̵a̵s̵s̵o̵c̵,̵o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵o̵r̵_̵c̵o̵m̵m̵,̵o̵r̵_̵s̵e̵l̵f̵_̵l̵e̵f̵t̵,̵o̵r̵_̵s̵e̵l̵f̵]̵[̲o̲r̲_̲a̲s̲s̲o̲c̲,̲ ̲o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲,̲ ̲o̲r̲_̲c̲o̲m̲m̲,̲ ̲o̲r̲_̲s̲e̲l̲f̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/PoleTours.lean:57:39: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [or_assoc, ̲or_left_comm, ̲or_c̵o̵m̵m̵,̵o̵r̵_̵self_left, ̲or_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/PoleTours.lean:57:60: This simp argument is unused:
+  or_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵r̵_̵a̵s̵s̵o̵c̵,̵o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵o̵r̵_̵c̵o̵m̵m̵,̵o̵r̵_̵s̵e̵l̵f̵_̵l̵e̵f̵t̵,̵o̵r̵_̵s̵e̵l̵f̵]̵[̲o̲r̲_̲a̲s̲s̲o̲c̲,̲ ̲o̲r̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲,̲ ̲o̲r̲_̲c̲o̲m̲m̲,̲ ̲o̲r̲_̲s̲e̲l̲f̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2373/2633] Replayed HiddenDegree.CutBlocks
+warning: HiddenDegree/CutBlocks.lean:27:72: Try `simp at he` instead of `simpa using he`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2376/2633] Replayed HiddenDegree.CutParallelGates
+warning: HiddenDegree/CutParallelGates.lean:99:14: This simp argument is unused:
+  Nat.le_of_not_gt
+
+Hint: Omit it from the simp argument list.
+  simp_all [̵N̵a̵t̵.̵l̵e̵_̵o̵f̵_̵n̵o̵t̵_̵g̵t̵,̵f̵u̵l̵l̵_̵b̵i̵t̵[̲f̲u̲l̲l̲_̲b̲i̲t̲ hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/CutParallelGates.lean:101:14: This simp argument is unused:
+  Nat.le_of_not_gt
+
+Hint: Omit it from the simp argument list.
+  simp_all ̵[̵N̵a̵t̵.̵l̵e̵_̵o̵f̵_̵n̵o̵t̵_̵g̵t̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2401/2633] Replayed HiddenDegree.RootedPrefix0
+warning: HiddenDegree/RootedPrefix0.lean:13:21: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵e̵v̵e̵l̵_̵0̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵b̵l̵o̵c̵k̵_̵0̵_̵0̵_̵o̵k̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]̵[̲l̲e̲v̲e̲l̲_̲0̲,̲ ̲b̲l̲o̲c̲k̲_̲0̲_̲0̲_̲o̲k̲,̲ ̲B̲o̲o̲l̲.̲a̲n̲d̲_̲s̲e̲l̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HiddenDegree/RootedPrefix0.lean:13:50: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵e̵v̵e̵l̵_̵0̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵b̵l̵o̵c̵k̵_̵0̵_̵0̵_̵o̵k̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]̵[̲l̲e̲v̲e̲l̲_̲0̲,̲ ̲L̲i̲s̲t̲.̲a̲l̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲b̲l̲o̲c̲k̲_̲0̲_̲0̲_̲o̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2414/2633] Replayed HiddenDegree.ParallelCount
+warning: HiddenDegree/ParallelCount.lean:116:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (2633 jobs).
+target exit 0, elapsed 13.3s
+
+exit code 0
+elapsed 36715.1s

@@ -1,0 +1,47 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" shard "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\block-5.txt" "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\prior-5.txt" "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\external.txt"
+REPLAY {"event":"import","module":"HiddenDegree.CertificateLiteral"}
+REPLAY {"event":"import","module":"HiddenDegree.Walk"}
+REPLAY {"event":"import","module":"HiddenDegree.FiniteEnumeration"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialFibers"}
+REPLAY {"event":"import","module":"HiddenDegree.CriticalLevels"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialParity"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialOrientation"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialTails"}
+REPLAY {"event":"import","module":"HiddenDegree.BranchProfile"}
+REPLAY {"event":"import","module":"HiddenDegree.Parity"}
+REPLAY {"event":"import","module":"HiddenDegree.CriticalMatching"}
+REPLAY {"event":"import","module":"HiddenDegree.EventProfile"}
+REPLAY {"event":"import","module":"HiddenDegree.CriticalGapPolynomial"}
+REPLAY {"event":"import","module":"HiddenDegree.SimplexRealization"}
+REPLAY {"event":"import","module":"HiddenDegree.External.Scarf"}
+REPLAY {"event":"import","module":"HiddenDegree.External.Brouwer"}
+REPLAY {"event":"import","module":"HiddenDegree.GapRealization"}
+REPLAY {"event":"import","module":"HiddenDegree.CriticalValueRealization"}
+REPLAY {"event":"import","module":"HiddenDegree.OrderedRealization"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialMidpoint"}
+REPLAY {"event":"import","module":"HiddenDegree.CriticalJumps"}
+REPLAY {"event":"import","module":"HiddenDegree.PolynomialSweep"}
+REPLAY {"event":"import","module":"HiddenDegree.WalkRealization"}
+REPLAY {"event":"import","module":"HiddenDegree.CappedTerminal"}
+REPLAY {"event":"import","module":"HiddenDegree.MaskClosure"}
+REPLAY {"event":"import","module":"HiddenDegree.WalkRealizability"}
+REPLAY {"event":"import","module":"HiddenDegree.UpwardEnumeration"}
+REPLAY {"event":"import","module":"HiddenDegree.TerminalBudgets"}
+REPLAY {"event":"import","module":"HiddenDegree.TerminalProjection"}
+REPLAY {"event":"import","module":"HiddenDegree.BitFamilies"}
+REPLAY {"event":"import","module":"HiddenDegree.PackedTransitions"}
+REPLAY {"event":"import","module":"HiddenDegree.ProjectedRecurrence"}
+REPLAY {"event":"import","module":"HiddenDegree.FiniteUpperCertificate"}
+REPLAY {"event":"import","module":"HiddenDegree.FiniteLowerCertificate"}
+REPLAY {"event":"import","module":"HiddenDegree.ProjectedCertificate"}
+REPLAY {"event":"import","module":"HiddenDegree.ComputedRows"}
+REPLAY {"event":"import","module":"HiddenDegree.RowCertificate"}
+REPLAY {"event":"import","module":"HiddenDegree.RowBlocks"}
+REPLAY {"event":"import","module":"HiddenDegree.CachedTransitions"}
+REPLAY {"event":"import","module":"HiddenDegree.CandidateSlice"}
+REPLAY {"copy":false,"event":"declaration","module":"HiddenDegree.Cap25Data14","name":"HiddenDegree.Enumeration.Projected.CapTwentyFive.block14","position":0}
+REPLAY {"axioms":[],"checked":1,"event":"module","module":"HiddenDegree.Cap25Data14","skipped":0}
+REPLAY {"copy":false,"event":"declaration","module":"HiddenDegree.Cap25Data21","name":"HiddenDegree.Enumeration.Projected.CapTwentyFive.block21","position":0}
+REPLAY {"axioms":[],"checked":1,"event":"module","module":"HiddenDegree.Cap25Data21","skipped":0}
+
+exit code 0

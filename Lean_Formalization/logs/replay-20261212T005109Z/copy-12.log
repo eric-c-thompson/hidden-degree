@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" compare HiddenDegree.Dilation 0 HiddenDegree.CappedTerminal 1
+REPLAY {"event":"copy","first":"HiddenDegree.Dilation","name":"HiddenDegree.Walk.OddAdmissible.eq_1","second":"HiddenDegree.CappedTerminal"}
+
+exit code 0

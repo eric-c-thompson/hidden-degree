@@ -1,0 +1,6 @@
+2026-12-11T14:21:12.466260+00:00
+$ lake --version
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
+
+exit code 0
+elapsed 0.1s

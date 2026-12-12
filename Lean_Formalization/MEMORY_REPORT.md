@@ -1,0 +1,7 @@
+# Memory and serial verification
+
+The guarded Windows run scheduled Lean serially on a 12 GB computer. The highest recorded working set for an individual Lean process was 2,894,647,296 bytes (2.70 GiB). Peak private commit was 2,740,932,608 bytes. The lowest sampled available physical memory was 519,733,248 bytes. The guard recorded 0 interrupted process records. [Measurements](logs/windows-memory.tsv)
+
+The guard tracks only the verifier’s own job. It sets `LEAN_NUM_THREADS=1`, adjusts compiler residency to preserve about 1,408 MiB of available RAM when possible and stops the job if more than one compiler runs concurrently. Under low physical headroom the guard first asks Windows to evict cold pages. Sustained availability below 640 MiB, immediate availability below 320 MiB or compiler commit above 4 GiB triggers a stop. A stopped job must finish a subsequent checked run before the release is accepted. The log contains process peaks and sampled availability. The time series covers the actual host workload.
+
+The cut and enumeration proofs are split into small Lean modules. SHA-256 reads use a sequential-access hint on Windows. The proof replay processes up to 70 modules at a time with a 360 MiB object target. Windows also maps imported libraries and needs space for the elaborator and kernel. [Serial builder](scripts/serial_build.py) · [Windows guard](scripts/windows_verify.py) · [Replay driver](scripts/replay_shards.py)

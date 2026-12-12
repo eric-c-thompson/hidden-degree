@@ -1,0 +1,10 @@
+Literal correspondence audit. This is separate from the Lean proof and replay status.
+Input archive SHA-256 1733318b036eb6b3195f4d1b3f203140e964998d1c9a21882d50ba9255647e16
+SHA-256 c7762a4530f7a06d932480a6290e16d064fc05bbf66c4176b2542b5ac110229f  expected/certificates.txt
+SHA-256 22331b62fe152c5d96b15e1dbbfd0e4de0605207d35909f4d2be7a638227f936  expected/cut_extrema.csv
+SHA-256 f9ea82a2754dcec6b24ab412ae3ed90b879b16a6c0f1780455064cd969986042  expected/enumeration.csv
+SHA-256 7763cff4e65140e0a0b3e29d63d76f9d6dc462fa1d79c32eb714161f33056d42  expected/independent.txt
+SHA-256 4e298f68a30c7ad58b0f794c883ce3172b81a030cbec44f47bff42d1f43df42c  expected/witnesses.txt
+Matched 96 numerical rows across all five files. Two column headers and three qualitative pass lines were excluded.
+The 22 rows of witness masks establish the recorded candidate values. Universal upper bounds are tracked separately.
+Table SHA-256 ec8537cabd9c50b7996795ca93433ae460b36198aa752c83b85fa581408a841b

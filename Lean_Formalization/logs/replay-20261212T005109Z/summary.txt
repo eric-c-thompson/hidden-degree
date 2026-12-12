@@ -1,0 +1,2 @@
+Kernel replay accepted 10047 distinct project constants and 17 additional generated theorem copies in 17 ordered blocks covering 444 modules. Transitive axioms: ['Classical.choice', 'Quot.sound', 'propext'].
+exit code 0

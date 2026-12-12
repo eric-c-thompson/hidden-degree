@@ -1,0 +1,4 @@
+$ lake env lean -j1 --run "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\scripts\ReplayShard.lean" imports "I:\Physics\Hidden Degree in Real Polynomial Solution Spectra\Hidden_Degree_Lean\Lean_Formalization\logs\replay-20261212T005109Z\block-12.txt"
+REPLAY {"event":"header","imports":["Init","HiddenDegree.RowSlice"],"logical":1,"module":"HiddenDegree.Cap26Data4","total":1}
+
+exit code 0
