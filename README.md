@@ -4,7 +4,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-Zenodo-blue)](https://zenodo.org/records/24839196)
 ![Research](https://img.shields.io/badge/Research-Mathematics-blue)
-![Lean 4](https://img.shields.io/badge/Lean_4-Formalization_in_progress-orange)
+![Lean 4](https://img.shields.io/badge/Lean_4-Formalization_complete-brightgreen)
 
 ## Formal Verification — Lean 4
 
